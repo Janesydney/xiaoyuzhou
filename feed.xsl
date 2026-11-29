@@ -47,7 +47,7 @@
     <a class="item" href="{link}">
       <div class="date">
         <xsl:value-of select="substring(pubDate,6,11)"/>
-        &nbsp;·&nbsp;
+        &#160;·&#160;
         <xsl:call-template name="dur"><xsl:with-param name="s" select="itunes:duration"/></xsl:call-template>
       </div>
       <h2><xsl:value-of select="title"/></h2>
