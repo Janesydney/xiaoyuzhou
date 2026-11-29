@@ -10,7 +10,7 @@
   <description>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</description>
   <language>zh-cn</language>
   <copyright>© 2026 Web2.5_Compliance</copyright>
-  <lastBuildDate>Sun, 29 Nov 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0000</lastBuildDate>
   <itunes:author>Web2.5_Compliance</itunes:author>
   <itunes:subtitle>稳定币、跨境支付与反洗钱的每日监管解读</itunes:subtitle>
   <itunes:summary>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</itunes:summary>
@@ -20,6 +20,48 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>no</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>美国稳定币规则定稿，平台别只盯二〇二八</title>
+    <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-11-30.html</link>
+    <guid isPermaLink="false">xiaoyuzhou-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+    <description>美国货币监理署稳定币发行人规则定稿，明年一月生效；司法部宣布史上最大规模加密诈骗执法；欧盟反洗钱局就罚款计算方法征求意见。</description>
+    <content:encoded><![CDATA[<h2>小宇宙 · 2026-11-30</h2>
+<p><strong>一句话摘要</strong>：美国稳定币发行人联邦规则定稿、司法部展开史上最大规模加密诈骗执法、欧盟反洗钱局启动罚款计算征求意见——三条线共同指向加密合规从原则走向可计算。</p>
+<h3>三条主线</h3>
+<h4>1. 美国稳定币发行人规则定稿</h4>
+<ul>
+<li>10月21日，美国货币监理署（OCC）发布《天才法案》最终规则，新增专门条例并修改现行规定，2027年1月18日与法案同步生效。</li>
+<li>规则覆盖受 OCC 监管的美元支付稳定币发行人，涉及审批、储备、赎回与风险管理；此前于3月2日发布征求意见稿。</li>
+<li>平台侧义务仍在财政部提案中；2028年7月18日只是针对未获准发行人的节点，外国发行人相关限制更早。据 Bloomberg Law 11月27日分析。</li>
+</ul>
+<h4>2. 司法部史上最大规模加密诈骗执法</h4>
+<ul>
+<li>据 The Block 11月25日报道，美国司法部11月24日宣布行动针对800多名被告，协助近12个国家执法部门突袭诈骗呼叫中心和园区，瞄准数十亿美元加密诈骗所得。</li>
+<li>目前公开报道未披露完整名单、起诉罪名与资产追回金额。</li>
+</ul>
+<h4>3. 欧盟反洗钱局罚款计算征求意见</h4>
+<ul>
+<li>11月25日启动，2027年2月25日截止。</li>
+<li>拟统一罚款起点计算方法：违规严重程度、实体类别与法律形式、营业额等财务指标，并保留个案调整。</li>
+<li>背景：成员国平均罚款从1.5万欧元到1000万欧元不等；2027年7月10日起统一条例取代27国规则。</li>
+</ul>
+<h3>信息来源</h3>
+<ul>
+<li>Zagdim — OCC Finalizes Rule for US Dollar Payment Stablecoins Under the GENIUS Act — 2026-11-28 — <a href="https://zagdim.com/en/real-estate-economic-news/us-occ-genius-act-stablecoin-final-rule">https://zagdim.com/en/real-estate-economic-news/us-occ-genius-act-stablecoin-final-rule</a></li>
+<li>Bloomberg Law — Stablecoin Platforms Face a GENIUS Act Test in January, Not 2028 — 2026-11-27 — <a href="https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/stablecoin-platforms-face-a-genius-act-test-in-january-not-2028">https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/stablecoin-platforms-face-a-genius-act-test-in-january-not-2028</a></li>
+<li>The Block — Justice Department takes aim at billions in crypto fraud proceeds in historic &#x27;largest ever crackdown&#x27; — 2026-11-25 — <a href="https://www.theblock.co/news/regulation/2026-11-25-justice-department-takes-aim-billions-crypto-fraud-proceeds-largest-ever-crackdown-446711">https://www.theblock.co/news/regulation/2026-11-25-justice-department-takes-aim-billions-crypto-fraud-proceeds-largest-ever-crackdown-446711</a></li>
+<li>Fincrime Central — AMLA Proposes a Common Starting Point for EU AML/CFT Fines — 2026-11-26 — <a href="https://fincrimecentral.com/amla-consultation-aml-fine-base-amount-rules">https://fincrimecentral.com/amla-consultation-aml-fine-base-amount-rules</a></li>
+<li>Stablecoin Insider — EU AMLA and the Single AML Rulebook Explained (2026) — 2026-11-26 — <a href="https://stablecoininsider.org/eu-amla-single-aml-rulebook">https://stablecoininsider.org/eu-amla-single-aml-rulebook</a></li>
+<li>Didit — EU crypto Travel Rule threshold: no minimum amount in 2026 — 2026-11-26 — <a href="https://didit.me/zh/blog/eu-crypto-travel-rule-thresholds">https://didit.me/zh/blog/eu-crypto-travel-rule-thresholds</a></li>
+</ul>]]></content:encoded>
+    <enclosure url="https://janesydney.github.io/xiaoyuzhou/episodes/2026-11-30.m4a" length="4625795" type="audio/mp4"/>
+    <itunes:duration>590.3</itunes:duration>
+    <itunes:author>Web2.5_Compliance</itunes:author>
+    <itunes:summary>美国货币监理署稳定币发行人规则定稿，明年一月生效；司法部宣布史上最大规模加密诈骗执法；欧盟反洗钱局就罚款计算方法征求意见。</itunes:summary>
+    <itunes:image href="https://janesydney.github.io/xiaoyuzhou/episodes/2026-11-30.png"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>稳定币合规的真正截止日，不是2028</title>
     <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-11-29.html</link>

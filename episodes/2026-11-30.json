@@ -1,0 +1,64 @@
+{
+ "title": "美国稳定币规则定稿，平台别只盯二〇二八",
+ "subtitle": "稳定币规则定稿，诈骗执法收网，欧盟罚则求统一",
+ "summary": "美国货币监理署稳定币发行人规则定稿，明年一月生效；司法部宣布史上最大规模加密诈骗执法；欧盟反洗钱局就罚款计算方法征求意见。",
+ "script": "今天是二零二六年十一月三十号，欢迎收听《小宇宙》。今天十分钟，三条线：美国货币监理署把美元稳定币发行人的联邦规则定稿，明年一月十八号生效；美国司法部上周二宣布被称为史上最大规模的加密诈骗执法行动，八百多名被告、将近十二个国家；欧盟反洗钱局十一月二十五号启动罚款计算方法的公开征求意见，要给二十七个成员国一个共同起点。三件事分别发生在美国和欧盟，落点却都在同一条链上：稳定币、诈骗资金和罚款，最后都要求机构拿得出可核查的数据。\n\n先看美国。十月二十一号，美国货币监理署发布最终规则，落实《指导与建立美国稳定币国家创新法案》，也就是常说的《天才法案》。这套规则管的是受货币监理署监管的美元支付稳定币发行人：谁可以合法发行，发行之后要满足什么审批、储备、赎回和风险管理要求。规则新增了一部专门条例，同时修改了现行监管规定中的若干部分，明年一月十八号与法案本身同步生效。这份规则此前在三月二号发布过征求意见稿。从提案到定稿，货币监理署要回答的核心问题只有一个：美元稳定币的发行，由谁监管、按什么标准监管。最终规则给出的答案是，只要在货币监理署的监管范围内发行，发行人就必须持续满足审批、储备、赎回和风险管理四类要求，而不是发完就算。\n\n这里有一个很容易被误读的时间差。据彭博法律十一月二十七号的分析，货币监理署的规则主要针对它自己监管的发行人；而交易平台这些提供稳定币服务的机构，义务写在财政部的一份提案里，还没有定稿。法案本身设了一个二〇二八年七月十八号的节点：从那一天起，数字资产服务商不得向美国境内的人提供或出售非获准发行人发行的支付稳定币。但还有第二项禁令，针对外国发行人发行的稳定币，启动时间更早。财政部八月已经就这部分发布提案，具体时点要看那份提案，不能按二〇二八年倒推。所以市场上流传的二〇二八年才执行并不完整，平台要盯的是更早的那个开关。\n\n我的判断是，这条规则真正的变化不在允不允许发，而在赎回权写进了联邦规则。过去稳定币的储备和赎回更多靠发行人自己承诺，现在受货币监理署监管的发行人，持有人能不能把币换成现金、按什么条件换，要按联邦规则来。对交易所和支付机构来说，上币和清结算时，发行人的牌照状态、储备构成、赎回条款，会从商业尽调变成可核查的合规项。尤其是把稳定币当结算工具的支付公司，赎回条款直接决定流动性管理。明年一月十八号之前，这是一张必须重新过一遍的清单。\n\n第二条线，执法。据区块链媒体十一月二十五号的报道，美国司法部上周二，也就是十一月二十四号宣布，对加密货币诈骗展开被称为史上最大规模的打击行动。司法部说，行动针对八百多名被告，并协助将近十二个国家的执法部门突袭诈骗呼叫中心和诈骗园区。报道用的说法是，司法部瞄准的是数十亿美元的加密诈骗所得。报道没有披露突袭的具体时间，但明确说行动覆盖诈骗呼叫中心和园区。\n\n这条新闻的信息量不在抓了多少人，而在结构。诈骗呼叫中心和园区，是典型的跨国有组织犯罪：话术团队在一国，资金归集在另一国，最后通过交易所、场外柜台、支付网关和稳定币把赃款洗出来。八百多名被告、将近十二个国家，意味着执法不再只抓末端取款人，而是沿着资金链和人员链同时下手。对合规从业者来说，这直接对应三个控制点：开户时的身份与地理位置核验，交易时的链上地址风险识别，判断对手方地址是否与已知诈骗资金有关，以及跨境资金快进快出时的可疑交易报告。\n\n我的判断是，这类行动会把压力传导到持牌机构。执法部门要证明资金流向，最方便的入口就是交易所和支付机构的客户记录与链上数据。未来一段时间，涉及诈骗园区和呼叫中心的账户，会被监管和执法同时盯上。机构如果还把链上分析当成加分项，而不是开户和持续监控的必需项，风险敞口会很大。对银行来说，代理行关系里如果出现这类资金流，同样会触发强化尽调。这里也要说清楚：目前公开报道只提到行动规模和国家数量，具体名单、起诉罪名和资产追回金额还没有完整披露，后续要看司法部的正式文件。\n\n第三条线，罚则。十一月二十五号，欧盟反洗钱局启动公开征求意见，主题是监管机构怎么计算反洗钱和反恐融资违规罚款的起点金额。征求意见稿提出一套共同方法：先看违规的严重程度，再看实体的类别和法律形式，然后取一个相关的财务指标，比如营业额，算出起点；到了具体案件，监管机构仍然可以根据情节上下调整。这套方法同时面向金融监管机构和非金融行业的监管机构。换句话说，它不直接规定罚多少，而是先给一个可比较的起点，再允许监管机构按情节调整。征求意见到明年二月二十五号欧洲中部时间二十三点五十九分截止。\n\n为什么这件事重要？因为在此之前，二十七个成员国的罚款尺度差异极大。据反洗钱局披露、稳定币内幕网十一月二十六号引用的数据，各成员国反洗钱违规的平均罚款，低的只有一万五千欧元，高的达到一千万欧元。同一个违规行为，在甲国可能是一张小罚单，在乙国可能是足以致命的数字。反洗钱局要做的，是把监管发现翻译成金额的那一步统一起来。按照目前的安排，二〇二七年七月十号起，一部统一的欧盟反洗钱条例将取代二十七个国家各自的规则，反洗钱局则负责把罚款方法做成指引。\n\n需要强调，现在只是征求意见，不是已经生效的规则，最终文本还可能调整。但方向很清楚：欧盟不再满足于有反洗钱法，而是要回答违反之后罚多少、按什么算。对在欧盟有业务的交易所、支付机构和托管商，这意味着两件事。第一，罚款不再是可以按国别做监管套利的变量，同样的控制缺陷，在任何一个成员国都可能被按同一套逻辑定价。第二，起点金额和营业额挂钩，规模越大，起点越高，合规预算不能再按小罚单来测算。\n\n我的判断是，真正的压力会在二〇二七年下半年出现：统一规则生效、罚款方法落地，再加上现行的欧盟资金转移规则要求每一笔加密转账都携带发起人和受益人信息，没有最低金额门槛，欧盟对加密机构的合规要求会从原则导向变成可计算、可比较、可执法。现在还在用国别差异做布局的机构，需要重新算一遍账。",
+ "shownotes": "# 小宇宙 · 2026-11-30\n\n**一句话摘要**：美国稳定币发行人联邦规则定稿、司法部展开史上最大规模加密诈骗执法、欧盟反洗钱局启动罚款计算征求意见——三条线共同指向加密合规从原则走向可计算。\n\n## 三条主线\n\n### 1. 美国稳定币发行人规则定稿\n- 10月21日，美国货币监理署（OCC）发布《天才法案》最终规则，新增专门条例并修改现行规定，2027年1月18日与法案同步生效。\n- 规则覆盖受 OCC 监管的美元支付稳定币发行人，涉及审批、储备、赎回与风险管理；此前于3月2日发布征求意见稿。\n- 平台侧义务仍在财政部提案中；2028年7月18日只是针对未获准发行人的节点，外国发行人相关限制更早。据 Bloomberg Law 11月27日分析。\n\n### 2. 司法部史上最大规模加密诈骗执法\n- 据 The Block 11月25日报道，美国司法部11月24日宣布行动针对800多名被告，协助近12个国家执法部门突袭诈骗呼叫中心和园区，瞄准数十亿美元加密诈骗所得。\n- 目前公开报道未披露完整名单、起诉罪名与资产追回金额。\n\n### 3. 欧盟反洗钱局罚款计算征求意见\n- 11月25日启动，2027年2月25日截止。\n- 拟统一罚款起点计算方法：违规严重程度、实体类别与法律形式、营业额等财务指标，并保留个案调整。\n- 背景：成员国平均罚款从1.5万欧元到1000万欧元不等；2027年7月10日起统一条例取代27国规则。\n\n## 信息来源\n- Zagdim — OCC Finalizes Rule for US Dollar Payment Stablecoins Under the GENIUS Act — 2026-11-28 — https://zagdim.com/en/real-estate-economic-news/us-occ-genius-act-stablecoin-final-rule\n- Bloomberg Law — Stablecoin Platforms Face a GENIUS Act Test in January, Not 2028 — 2026-11-27 — https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/stablecoin-platforms-face-a-genius-act-test-in-january-not-2028\n- The Block — Justice Department takes aim at billions in crypto fraud proceeds in historic 'largest ever crackdown' — 2026-11-25 — https://www.theblock.co/news/regulation/2026-11-25-justice-department-takes-aim-billions-crypto-fraud-proceeds-largest-ever-crackdown-446711\n- Fincrime Central — AMLA Proposes a Common Starting Point for EU AML/CFT Fines — 2026-11-26 — https://fincrimecentral.com/amla-consultation-aml-fine-base-amount-rules\n- Stablecoin Insider — EU AMLA and the Single AML Rulebook Explained (2026) — 2026-11-26 — https://stablecoininsider.org/eu-amla-single-aml-rulebook\n- Didit — EU crypto Travel Rule threshold: no minimum amount in 2026 — 2026-11-26 — https://didit.me/zh/blog/eu-crypto-travel-rule-thresholds",
+ "sources": [
+  {
+   "name": "Zagdim",
+   "title": "OCC Finalizes Rule for US Dollar Payment Stablecoins Under the GENIUS Act",
+   "date": "2026-11-28",
+   "url": "https://zagdim.com/en/real-estate-economic-news/us-occ-genius-act-stablecoin-final-rule"
+  },
+  {
+   "name": "Bloomberg Law",
+   "title": "Stablecoin Platforms Face a GENIUS Act Test in January, Not 2028",
+   "date": "2026-11-27",
+   "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/stablecoin-platforms-face-a-genius-act-test-in-january-not-2028"
+  },
+  {
+   "name": "The Block",
+   "title": "Justice Department takes aim at billions in crypto fraud proceeds in historic 'largest ever crackdown'",
+   "date": "2026-11-25",
+   "url": "https://www.theblock.co/news/regulation/2026-11-25-justice-department-takes-aim-billions-crypto-fraud-proceeds-largest-ever-crackdown-446711"
+  },
+  {
+   "name": "Fincrime Central",
+   "title": "AMLA Proposes a Common Starting Point for EU AML/CFT Fines",
+   "date": "2026-11-26",
+   "url": "https://fincrimecentral.com/amla-consultation-aml-fine-base-amount-rules"
+  },
+  {
+   "name": "Stablecoin Insider",
+   "title": "EU AMLA and the Single AML Rulebook Explained (2026)",
+   "date": "2026-11-26",
+   "url": "https://stablecoininsider.org/eu-amla-single-aml-rulebook"
+  },
+  {
+   "name": "Didit",
+   "title": "EU crypto Travel Rule threshold: no minimum amount in 2026",
+   "date": "2026-11-26",
+   "url": "https://didit.me/zh/blog/eu-crypto-travel-rule-thresholds"
+  }
+ ],
+ "tags": [
+  "稳定币监管",
+  "GENIUS法案",
+  "反洗钱执法",
+  "欧盟AMLA",
+  "跨境支付"
+ ],
+ "confidence": "medium",
+ "date": "2026-11-30",
+ "char_count": 2197,
+ "generated_at": "2026-11-30T07:01:18+08:00",
+ "item_count": 29,
+ "audio_file": "episodes/2026-11-30.m4a",
+ "duration_seconds": 590.3,
+ "duration_display": "9:50",
+ "bytes": 4625795,
+ "cover": "episodes/2026-11-30.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-11-30.html",
+ "episode_no": 2
+}
