@@ -8,12 +8,12 @@
   <atom:link href="https://janesydney.github.io/xiaoyuzhou/feed.xml" rel="self" type="application/rss+xml"/>
   <description>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</description>
   <language>zh-cn</language>
-  <copyright>© 2026 Payment_Compliance</copyright>
+  <copyright>© 2026 Web2.5_Compliance</copyright>
   <lastBuildDate>Sun, 29 Nov 2026 07:00:00 +0000</lastBuildDate>
-  <itunes:author>Payment_Compliance</itunes:author>
+  <itunes:author>Web2.5_Compliance</itunes:author>
   <itunes:subtitle>Web3 × 资金合规，每天十分钟</itunes:subtitle>
   <itunes:summary>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</itunes:summary>
-  <itunes:owner><itunes:name>Payment_Compliance</itunes:name>
+  <itunes:owner><itunes:name>Web2.5_Compliance</itunes:name>
     <itunes:email>56243577+Janesydney@users.noreply.github.com</itunes:email></itunes:owner>
   <itunes:image href="https://janesydney.github.io/xiaoyuzhou/assets/cover.png"/>
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
@@ -54,7 +54,7 @@
 </ul>]]></content:encoded>
     <enclosure url="https://janesydney.github.io/xiaoyuzhou/episodes/2026-11-29.m4a" length="4990257" type="audio/mp4"/>
     <itunes:duration>606.9</itunes:duration>
-    <itunes:author>Payment_Compliance</itunes:author>
+    <itunes:author>Web2.5_Compliance</itunes:author>
     <itunes:summary>美国稳定币法案的平台义务常被误读成2028年到期，欧盟要给反洗钱罚款定统一公式，香港要求银行托管客户加密资产先获批准。三条线，三个日期。</itunes:summary>
     <itunes:image href="https://janesydney.github.io/xiaoyuzhou/episodes/2026-11-29.png"/>
     <itunes:explicit>no</itunes:explicit>
