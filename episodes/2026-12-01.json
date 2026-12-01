@@ -1,0 +1,64 @@
+{
+ "title": "稳定币合规，别等二零二八年",
+ "subtitle": "美国一月、欧盟七月、尼日利亚已开始：三条合规时钟",
+ "summary": "美国稳定币法案配套规则定档明年一月，欧盟启动统一反洗钱罚款算法，尼日利亚要求虚拟资产服务商税务登记：三个辖区，三个合规时钟。",
+ "script": "今天是二零二六年十二月一日，欢迎收听小宇宙。今天三条新闻放在一起看，有一个共同点：合规的时钟在往前拨。美国稳定币法案配套的最终规则，把发行人的关键节点定在明年一月十八日；欧盟反洗钱局就统一罚款的计算方法启动征求意见，拟从二零二七年七月起适用；尼日利亚则已经在十一月二十日，要求虚拟资产服务商到税务门户登记。三条线，三个时区，讲的是同一件事：监管正在从立规矩，走向开罚单。\n\n先说美国。彭博法律十一月二十七日刊出一篇分析，标题很直接：稳定币平台的考试在一月，不在二零二八年。背景是，美国货币监理署针对稳定币法案，也就是 GENIUS 法案，发布的最终规则，将在二零二七年一月十八日，和法案本身同一天生效。这份最终规则主要管监理署辖下的发行人，覆盖批准、储备、赎回和风险管理。换句话说，从明年一月十八日起，想在美国的监管框架下发行支付型稳定币，储备怎么摆、赎回怎么做、风控怎么建，都有了一套可以执行的尺度。据另一家美国律所的解读，这份规则给了监理署辖下机构一套灵活、容易套用的框架，但把最难的问题，留给了接下来一单一单的审批和监管判断。这句话值得琢磨：框架越灵活，个案裁量的分量就越重。\n\n真正容易被误读的是平台这一侧。很多人记住的是二零二八年七月十八日，因为法案规定，从那天起，数字资产服务商不得向美国人提供或者出售，不是由获准发行人发行的支付型稳定币。但报道提醒，这只是其中一条禁令。还有一条针对外国发行人稳定币的禁令，启动得更早。换句话说，如果你的稳定币来自境外发行人，需要调整的时间，可能比二零二八年更短。至于平台自己要承担哪些义务，目前写在财政部的一份提案里，还没有变成最终规则。财政部在八月提出过相关安排，但这份提案目前还没有定稿，具体时间表要看后续安排。\n\n我的判断是，做稳定币分发、钱包和交易平台的团队，不能把二零二八年当成起跑线。一月十八日，法案和监理署规则同时生效，发行人端的门槛先立起来；平台端如果继续上架来源不清的稳定币，风险敞口会比义务更早出现。合规部门现在就该做一件事：把每一个上架的稳定币，对应到它背后的发行人资质，而不是等财政部把平台规则定稿再动手。另外，据一份面向美国社区银行的数字资产规则指南，各家监管机构在风险为本的监管和资产保管上方向一致，但在审批口径和代币化存款的定性上并不统一。这意味着跨机构展业的平台，要按牌照逐一核对，一套材料走不了天下。\n\n第二条线看欧盟。欧盟反洗钱局在十一月二十五日发布新闻稿，启动公开征求意见，主题是反洗钱罚款的基数到底怎么算。稳定币内幕网和另一家合规资讯站在十一月底做了梳理。这件事听起来技术，方向却很清楚：把各成员国各算各的罚款，收拢成一套方法。所谓基数，就是罚款计算的第一块砖。基数定高了，后面再怎么打折，罚单也不会小。\n\n按照披露的草案，今后每一家欧盟反洗钱监管机构，都用同一个四步法来确定罚款的基数。起点是机构全年营业额的一个百分比；如果罚的是个人，就是个人全年总收入的一个百分比。针对最严重的两类违规，草案给出的区间是：机构按营业额的百分之零点五到百分之五，个人按收入的百分之一到百分之十。这套指引拟从二零二七年七月十日起适用。同样据稳定币内幕网报道，从这一天起，一部统一的欧盟反洗钱条例，将取代二十七个国家层面的规则体系。这套四步法面向所有欧盟反洗钱监管机构，目标是让同一类违规，在不同国家得到相近的处理。过去二十七个国家各有一套规则，同一家集团在任意两个成员国，可能面对完全不同的算法。\n\n基数为什么重要？因为它决定罚款的量级。欧盟反洗钱局自己的数据说，目前各成员国反洗钱违规的平均罚款，低的只有一万五千欧元，高的能到一千万欧元，差距悬殊。同一个集团在不同国家犯同样的错，罚单可能天差地别。统一方法之后，监管机构的裁量空间会被压缩；对被监管机构来说，可预期性提高，罚款预算也更容易做。另外，把个人收入单独作为基数，意味着个人责任被单独计量，管理层不能再把罚款当成公司账上的一笔支出。\n\n有两点要讲清楚。第一，现在还是征求意见阶段，草案不是最终文本，意见征集仍在进行，区间还可能调整。第二，这套方法解决的是起点，不是终点，最后罚多少，还要看加重和减轻情节。我的判断是，在欧盟有实体的加密和支付机构，应该提前把三个口径理清：机构营业额口径、集团合并口径、个人责任口径。等到二零二七年七月规则落地再补课，成本会高得多。\n\n第三条线在尼日利亚，时间离我们最近。据尼日利亚一家律师事务所十一月底的解读，十一月二十日，尼日利亚税务局会同联合税收委员会发布公告，要求所有在尼日利亚提供虚拟资产服务、或者向尼日利亚居民提供虚拟资产服务的主体，在一个新上线的虚拟资产服务商税务门户上登记。这个要求的法律基础，是二零二五年的尼日利亚税收法和税收管理法，这两部法律确立了虚拟资产交易的征税和管理框架。\n\n这条新闻的信息量在三点。第一，范围是属地加属人。不仅境内做业务的主体要登记，只要客户是尼日利亚居民，也在范围内。第二，这是一张税务门户，不是牌照，但效果类似一份可见性清单。登记之后，谁在提供服务、交易规模多大、资金往哪里走，税务部门有了抓手。第三，时间点很近，公告是十一月二十日发布的，到今天不过十天出头。\n\n目前这份解读里，没有提到登记的截止时间，也没有说明不登记会有什么后果，这两点要等后续细则或者官方问答来确认。我的判断是，尼日利亚这一步，是先让虚拟资产服务商进入税务视野，再谈反洗钱和牌照。税务登记和牌照监管是两套体系，前者看收入和申报，后者看客户和资金来源，但两套数据一旦打通，监管者对一家平台的画像会更完整。对在非洲有业务的交易所和支付公司来说，这意味着除了客户和交易层面的合规，还要再加一套税务申报的义务。谁先把登记和申报的口径理顺，谁在下一轮监管收紧的时候就少挨一刀。\n\n最后收一下。美国把发行人的门槛提前到一月十八日，欧盟把罚款的算法统一到二零二七年七月，尼日利亚把服务商拉进税务门户。三个辖区、三个日期，共同信号是：监管的注意力，正在从有没有规则，转向能不能执行。我的建议很具体：把合规日历按辖区拆开，不要用一个日期去规划所有市场；同时把每一个产品、每一个上架资产，对应到具体辖区的具体义务。如果只能记一句话，就记这个：一月的美国、七月的欧盟、已经开始的尼日利亚，没有一个时区，可以等到明年再说。规则会晚到，但风险不会。今天的小宇宙就到这里，明天见。",
+ "shownotes": "# 稳定币合规，别等二零二八年\n\n**一句话摘要：** 美国稳定币法案配套最终规则明年一月生效，欧盟启动统一反洗钱罚款算法，尼日利亚要求虚拟资产服务商税务登记——三个辖区，三个合规时钟。\n\n## 主线一：美国——一月十八日，不是二零二八年\n\n- 美国货币监理署实施稳定币法案的最终规则，与法案同日于 2027 年 1 月 18 日生效，主要覆盖 OCC 辖下发行人的批准、储备、赎回与风险管理。\n- 业内常引用的 2028 年 7 月 18 日，只是「不得向美国人提供非获准发行人稳定币」这一条禁令；针对外国发行人稳定币的禁令启动更早。\n- 平台侧义务写在财政部提案中，尚未定稿；面向社区银行的指南提示，各监管机构在风险为本监管与资产保管上方向一致，但在审批口径、代币化存款定性上并不统一。\n\n## 主线二：欧盟——罚款基数怎么算\n\n- AMLA 于 2026 年 11 月 25 日就罚款基数指引公开征求意见，拟统一四步法，指引拟自 2027 年 7 月 10 日起适用。\n- 最严重两类违规的起点区间：机构为年营业额的 0.5%–5%，个人为年总收入的 1%–10%。\n- 据 AMLA 数据，各成员国反洗钱平均罚款从约 1.5 万欧元到 1000 万欧元不等；统一的欧盟规则将取代 27 套国家层面规则。\n\n## 主线三：尼日利亚——税务门户登记\n\n- 2026 年 11 月 20 日，尼日利亚税务局会同联合税收委员会发布公告，要求在尼日利亚提供或向尼日利亚居民提供虚拟资产服务的主体，在新上线的 VASP 税务门户登记。\n- 法律基础为 2025 年尼日利亚税收法与税收管理法；公开解读中尚未明确登记截止时间与不登记的后果。\n\n## 信息来源\n\n- Bloomberg Law — Stablecoin Platforms Face a GENIUS Act Test in January, Not 2028 — 2026-11-27 — https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/stablecoin-platforms-face-a-genius-act-test-in-january-not-2028\n- Davis Wright Tremaine — Understanding the Impact of the OCC's Final Rule Implementing the GENIUS Act — 2026-11-24 — https://www.dwt.com/blogs/financial-services-law-advisor/2026/11/occ-final-rule-genius-act-stablecoin-issuers\n- PCBB — Navigating Digital Asset Rules: A Guide for Community Banks — 2026-11-30 — https://www.pcbb.com/bid/2026-11-30-navigating-digital-asset-rules-a-guide-for-community-banks\n- Stablecoin Insider — EU AMLA and the Single AML Rulebook Explained (2026) — 2026-11-26 — https://stablecoininsider.org/eu-amla-single-aml-rulebook\n- One Constellation — AMLA Consults on a Common Method for AML Fines — 2026-11-28 — https://one-constellation.com/news/amla-aml-fines-methodology-consultation\n- Pavestones — Nigeria's New Virtual Asset Service Providers Tax Compliance Framework — 2026-11-27 — https://pavestoneslegal.com/nigerias-new-virtual-asset-service-providers-tax-compliance-framework-registration-and-reporting-obligations-for-virtual-asset-service-providers",
+ "sources": [
+  {
+   "name": "Bloomberg Law",
+   "title": "Stablecoin Platforms Face a GENIUS Act Test in January, Not 2028",
+   "date": "2026-11-27",
+   "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/stablecoin-platforms-face-a-genius-act-test-in-january-not-2028"
+  },
+  {
+   "name": "Davis Wright Tremaine",
+   "title": "Understanding the Impact of the OCC's Final Rule Implementing the GENIUS Act",
+   "date": "2026-11-24",
+   "url": "https://www.dwt.com/blogs/financial-services-law-advisor/2026/11/occ-final-rule-genius-act-stablecoin-issuers"
+  },
+  {
+   "name": "PCBB",
+   "title": "Navigating Digital Asset Rules: A Guide for Community Banks",
+   "date": "2026-11-30",
+   "url": "https://www.pcbb.com/bid/2026-11-30-navigating-digital-asset-rules-a-guide-for-community-banks"
+  },
+  {
+   "name": "Stablecoin Insider",
+   "title": "EU AMLA and the Single AML Rulebook Explained (2026)",
+   "date": "2026-11-26",
+   "url": "https://stablecoininsider.org/eu-amla-single-aml-rulebook"
+  },
+  {
+   "name": "One Constellation",
+   "title": "AMLA Consults on a Common Method for AML Fines",
+   "date": "2026-11-28",
+   "url": "https://one-constellation.com/news/amla-aml-fines-methodology-consultation"
+  },
+  {
+   "name": "Pavestones",
+   "title": "Nigeria's New Virtual Asset Service Providers Tax Compliance Framework",
+   "date": "2026-11-27",
+   "url": "https://pavestoneslegal.com/nigerias-new-virtual-asset-service-providers-tax-compliance-framework-registration-and-reporting-obligations-for-virtual-asset-service-providers"
+  }
+ ],
+ "tags": [
+  "稳定币监管",
+  "GENIUS法案",
+  "欧盟反洗钱",
+  "尼日利亚VASP",
+  "合规日历"
+ ],
+ "confidence": "medium",
+ "date": "2026-12-01",
+ "char_count": 2354,
+ "generated_at": "2026-12-01T07:10:26+08:00",
+ "item_count": 25,
+ "audio_file": "episodes/2026-12-01.m4a",
+ "duration_seconds": 638.5,
+ "duration_display": "10:38",
+ "bytes": 5007613,
+ "cover": "episodes/2026-12-01.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-01.html",
+ "episode_no": 3
+}
