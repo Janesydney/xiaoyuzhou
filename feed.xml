@@ -10,7 +10,7 @@
   <description>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</description>
   <language>zh-cn</language>
   <copyright>© 2026 Web2.5_Compliance</copyright>
-  <lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0000</lastBuildDate>
   <itunes:author>Web2.5_Compliance</itunes:author>
   <itunes:subtitle>稳定币、跨境支付与反洗钱的每日监管解读</itunes:subtitle>
   <itunes:summary>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</itunes:summary>
@@ -20,6 +20,38 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>no</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>美国被列入强化跟进，稳定币新规倒计时</title>
+    <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-03.html</link>
+    <guid isPermaLink="false">xiaoyuzhou-2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 07:00:00 +0000</pubDate>
+    <description>FATF 对美评估将美国列入强化跟进，虚拟资产标准评为基本合规；稳定币法案临近生效而细则或迟到；香港虚拟资产服务修订草案进入首读。</description>
+    <content:encoded><![CDATA[<h2>小宇宙｜2026-12-03</h2>
+<p><strong>一句话</strong>：美国反洗钱被 FATF 列入强化后续跟进，虚拟资产标准评为基本合规；稳定币细则与香港牌照立法同时进入落地倒计时。</p>
+<p><strong>三条主线</strong></p>
+<ul>
+<li><strong>美国反洗钱评估</strong>：FATF 2026 年对美互评估认为，美国在预防措施和受益所有权透明度上的有效性低，将其列入强化后续跟进，并要求三年内完成关键整改；同一报告对美国虚拟资产标准评为“基本合规”，但旅行规则仅覆盖 3000 美元以上转账，门槛高于国际标准，VASP 是执法重点。</li>
+<li><strong>稳定币法案实施</strong>：GENIUS 法案将于 2027 年 1 月 18 日生效，美联储的鲍曼警告美联储细则可能赶不上，另有三家监管机构称按计划推进；FDIC 主席希尔主张存款保险基金不应覆盖无保险稳定币发行银行的倒闭，并呼吁国会修法；ABA 就稳定币认证审查委员会提交两封意见函。</li>
+<li><strong>香港牌照扩围</strong>：11 月 20 日刊宪的《虚拟资产服务立法》修订草案于 12 月 2 日进入立法会首读，新增交易、咨询、管理、托管四类受监管服务；现行 SFC 管虚拟资产交易平台、HKMA 管法币参考稳定币发行人的双轨格局不变。首读不等于生效。</li>
+</ul>
+<p><strong>信息来源</strong></p>
+<ul>
+<li>TokenPost — FATF Places U.S. Under Enhanced Follow-Up Over AML Gaps — 2026-12-02 — <a href="https://www.tokenpost.com/news/regulation/66827">https://www.tokenpost.com/news/regulation/66827</a></li>
+<li>PANews — FATF Assesses US Virtual Asset Regulation: Travel Rule Threshold Set Above Standard, VASPs a Law Enforcement Focus — 2026-12-02 — <a href="https://www.panewslab.com/en/articles/01a23628-587a-7222-a269-b7fa5a6cf5bb">https://www.panewslab.com/en/articles/01a23628-587a-7222-a269-b7fa5a6cf5bb</a></li>
+<li>KuCoin — FATF Report Rates U.S. Virtual Asset Standards as &#x27;Largely Compliant&#x27; — 2026-12-02 — <a href="https://www.kucoin.com/news/flash/fatf-report-rates-u-s-virtual-asset-standards-as-largely-compliant">https://www.kucoin.com/news/flash/fatf-report-rates-u-s-virtual-asset-standards-as-largely-compliant</a></li>
+<li>Cointelegraph — Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date — 2026-12-01 — <a href="https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date">https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date</a></li>
+<li>The Block — FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures — 2026-12-02 — <a href="https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003">https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003</a></li>
+<li>ABA Banking Journal — ABA offers recommendations for improving Genius Act implementation — 2026-11-30 — <a href="https://bankingjournal.aba.com/2026/11/aba-offers-recommendations-for-improving-genius-act-implementation">https://bankingjournal.aba.com/2026/11/aba-offers-recommendations-for-improving-genius-act-implementation</a></li>
+<li>Equilex — Hong Kong Crypto License: SFC Types A-E and the 2026 Bill — 2026-11-26 — <a href="https://www.equilex.co/insights/hong-kong-crypto-license">https://www.equilex.co/insights/hong-kong-crypto-license</a></li>
+<li>myLawCLE — Crypto Compliance Under the GENIUS Act and Post-CLARITY Act: Stablecoin Rules, FinCEN’s Reversal, and the New CFTC Framework — 2026-11-27 — <a href="https://mylawcle.com/core/classes/989">https://mylawcle.com/core/classes/989</a></li>
+</ul>]]></content:encoded>
+    <enclosure url="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-03.m4a" length="4647885" type="audio/mp4"/>
+    <itunes:duration>588.9</itunes:duration>
+    <itunes:author>Web2.5_Compliance</itunes:author>
+    <itunes:summary>FATF 对美评估将美国列入强化跟进，虚拟资产标准评为基本合规；稳定币法案临近生效而细则或迟到；香港虚拟资产服务修订草案进入首读。</itunes:summary>
+    <itunes:image href="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-03.png"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>稳定币规则恐赶不上明年一月大限</title>
     <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-02.html</link>
