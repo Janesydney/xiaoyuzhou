@@ -10,7 +10,7 @@
   <description>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</description>
   <language>zh-cn</language>
   <copyright>© 2026 Web2.5_Compliance</copyright>
-  <lastBuildDate>Sun, 06 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:00:00 +0000</lastBuildDate>
   <itunes:author>Web2.5_Compliance</itunes:author>
   <itunes:subtitle>稳定币、跨境支付与反洗钱的每日监管解读</itunes:subtitle>
   <itunes:summary>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</itunes:summary>
@@ -20,6 +20,53 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>no</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>FATF 将美国列入加强跟踪，加密合规面临补考</title>
+    <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-07.html</link>
+    <guid isPermaLink="false">xiaoyuzhou-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+    <description>FATF 将美国列入加强跟踪；美国证交会准备为代币化证券托管立规；欧盟第二十二轮对俄制裁点名加密与支付网络。三条线共同指向加密资金的责任归属。</description>
+    <content:encoded><![CDATA[<h2>小宇宙｜FATF 将美国列入加强跟踪，加密合规面临补考</h2>
+<p><strong>一句话摘要</strong>：FATF 2026 年互评估将美国列入加强跟踪；美国证交会准备为代币化证券托管立规；欧盟第二十二轮对俄制裁点名加密与支付网络。三条线共同指向加密资金的责任归属。</p>
+<h3>三条主线</h3>
+<h4>一、FATF 把美国列入加强跟踪</h4>
+<ul>
+<li>据 OneBullEx、TokenPost 12 月 2 日报道，FATF 2026 年互评估将美国列入加强跟踪，报告在全会通过并发布于官网。</li>
+<li>美国在反洗钱标准上被评为“大致合规”，但预防措施与受益所有权透明度的有效性被评为“低”。</li>
+<li>两家媒体对时间安排表述不同：一年报告时钟对三年整改期限；具体以 FATF 报告为准。</li>
+<li>美国财政部确认这一结果，并将其描述为对美国反洗钱与反恐融资体系有效性的认可。</li>
+</ul>
+<h4>二、美国证交会筹备代币化证券托管规则</h4>
+<ul>
+<li>据 Observatorio Blockchain 12 月 2 日报道，SEC 在 12 月 1 日晚间的监管计划说明中表示，拟就数字资产托管提出规则，覆盖分布式账本上的发行、交易与登记。</li>
+<li>背景：SEC 此前通过豁免为证券代币化打开通道，但缺乏长期框架。</li>
+<li>核心问题：链上记录、资产中介、过户代理、发行方之间的责任如何划分。</li>
+<li>相关动向：据 Cointelegraph 12 月 6 日报道，Payward 获 OCC 有条件批准，推进设立受联邦监管的全国性信托银行。</li>
+</ul>
+<h4>三、欧盟第二十二轮对俄制裁点名加密与支付网络</h4>
+<ul>
+<li>据乌克兰通讯社 12 月 4 日报道，欧盟正筹备第二十二轮对俄制裁；11 月 23 日冯德莱恩公布主要条款。</li>
+<li>措施包括约 60 家俄罗斯银行、加密与支付网络、70 多艘影子舰队船只、能源限制，以及协助规避的第三国。</li>
+<li>监管重心从单个被制裁企业转向资金与货物流动的基础设施。</li>
+<li>注意：仍是准备中的一揽子措施，尚未完成立法程序。</li>
+</ul>
+<h3>本期判断</h3>
+<p>评价标准正从“有没有规则”转向“有没有效果”；托管正从技术服务变成受监管的金融业务；制裁合规正从名单筛查转向路径分析。</p>
+<h3>信息来源</h3>
+<ul>
+<li>OneBullEx — FATF Puts US In Enhanced Follow-Up With One-Year Clock On Crypto AML Gaps — 2026-12-02 — <a href="https://www.onebullex.com/news/articles/fatf-puts-us-in-enhanced-follow-up-with-one-year-clock-on-crypto-aml-gaps">https://www.onebullex.com/news/articles/fatf-puts-us-in-enhanced-follow-up-with-one-year-clock-on-crypto-aml-gaps</a></li>
+<li>TokenPost — FATF Places U.S. Under Enhanced Follow-Up Over AML Gaps — 2026-12-02 — <a href="https://www.tokenpost.com/news/regulation/66827">https://www.tokenpost.com/news/regulation/66827</a></li>
+<li>Observatorio Blockchain — The SEC prepares custody rules for tokenized cryptoassets — 2026-12-02 — <a href="https://observatorioblockchain.com/en/regulation-cbdc/sec-reglas-custodia-criptoactivos-tokenizados">https://observatorioblockchain.com/en/regulation-cbdc/sec-reglas-custodia-criptoactivos-tokenizados</a></li>
+<li>Cointelegraph — Payward wins conditional OCC approval for US national trust bank — 2026-12-06 — <a href="https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound">https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</a></li>
+<li>Ukrainian News Agency — The 22nd Sanctions Package: How to Cut Off Russia&#x27;s Financial Infrastructure for War — 2026-12-04 — <a href="https://ukranews.com/en/publication/4837-the-22nd-round-of-sanctions-how-to-disrupt-russias-financial-infrastructure-for-war">https://ukranews.com/en/publication/4837-the-22nd-round-of-sanctions-how-to-disrupt-russias-financial-infrastructure-for-war</a></li>
+</ul>]]></content:encoded>
+    <enclosure url="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-07.mp3" length="9336833" type="audio/mpeg"/>
+    <itunes:duration>583.5</itunes:duration>
+    <itunes:author>Web2.5_Compliance</itunes:author>
+    <itunes:summary>FATF 将美国列入加强跟踪；美国证交会准备为代币化证券托管立规；欧盟第二十二轮对俄制裁点名加密与支付网络。三条线共同指向加密资金的责任归属。</itunes:summary>
+    <itunes:image href="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-07.png"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>美国反洗钱被列入强化后续评估</title>
     <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-06.html</link>
