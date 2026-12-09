@@ -1,0 +1,88 @@
+{
+ "title": "美国证监会拟把加密资产纳入券商托管规则",
+ "subtitle": "加密商品扣两成、稳定币扣百分之二，行业呼吁别牺牲投资者保护",
+ "summary": "美国证监会提案把加密资产纳入券商托管与资本规则；欧盟对库币祭出停业与交易禁令提议；香港扩围虚拟资产发牌，稳定币三十六进二。",
+ "script": "今天是二零二六年十二月九日，欢迎收听小宇宙，我是今天的主播。今天三条线，都跟钱放在哪、谁能碰有关。美国证监会提出一揽子规则，准备让券商在同一家公司里替客户保管股票、代币化证券和比特币这类非证券类加密资产；欧洲对库币动手，奥地利监管机构先令其当地实体停业，欧盟委员会又提议在新一轮对俄制裁里禁止与库币交易；香港这边，立法会正在审议扩大虚拟资产服务发牌范围的法案，而今年四月稳定币发牌三十六进二的结果，已经把门槛摆在了桌面上。\n\n先说美国。十二月八日，周二，美国证监会公布了一揽子规则提案。核心一句话：注册券商以后可以在同一家公司里，替客户持有股票、代币化证券，以及比特币这类不属于证券的加密资产。据比特币杂志报道，这是第一次把加密资产正式写进华尔街券商的资本与托管规则。具体改什么？证监会要修订净资本、客户保护、账簿与记录、报告、通知和证券盘点这几套规则，同时新增一条专门针对非证券类加密资产的客户保护规则。提案里还有一个关键数字：加密商品适用百分之二十的资本扣减，支付类稳定币适用百分之二。所谓资本扣减，可以理解成券商每持有一定市值的这类资产，就要按比例扣掉自有资本，资产波动越大，扣得越多。百分之二十对百分之二，监管对这两类资产的风险判断，差别一目了然。\n\n再往下拆一层。净资本规则管的是券商有没有足够的自有资本吸收损失，客户保护规则管的是客户资产能不能和公司自有资产分开。把这两套规则延伸到加密资产，等于要求券商用对待股票和债券的方式，对待比特币这类资产。对券商来说，持有这些资产会带来资本占用，资产负债表和产品定价都要重算；对机构客户来说，托管和结算可以在同一家机构完成，效率提高，但对单一机构的依赖也更深。\n\n证监会主席保罗·阿特金斯说，非证券类加密资产将占数字资产的大多数。证监会的说法是，这些修改会减少此前可能让市场参与者望而却步的监管不确定性，同时促进客户保护。但要注意，这是提案，不是生效规则，还要走公开征求意见和最终表决的程序。对市场来说，提案本身已经足够改变预期，托管业务的门槛、收费和竞争格局，都会提前开始调整。\n\n行业这边马上有反应。美国银行家协会、银行政策研究所和全球托管人协会三家提交联名信，意思很明确：加密托管可以搞，但要把其他投资品种已经有的保障复制过来，包括防止客户资产被挪用的强保护，以及清晰的财产权归属。他们还提醒证监会，投资者保护是证监会的根本使命，不能因为拥抱新技术就打折。对客户来说，一个账户里同时放三类资产，操作更方便，但对手方风险也更集中。我的判断是，这套提案真正改变的不是能不能托管，而是用什么成本托管。百分之二十的扣减会把这些业务推向资本雄厚的大机构，中小券商很难自己扛；稳定币只扣百分之二，等于监管把它当成接近现金的资产。托管赛道会更快地向银行和头部券商集中。\n\n第二条线，欧盟和库币。本周一，十二月七日，奥地利的金融监管机构表示，已经命令库币的奥地利实体停止运营，理由是确保符合欧盟制裁。第二天，十二月八日，欧盟委员会表态，说库币一直在严重妨碍制裁。据媒体报道，欧盟委员会在最新一轮对俄制裁方案里提议禁止与库币进行交易。这里要把两件事分开：奥地利监管机构的停业命令已经下了；欧盟层面的交易禁令还只是制裁方案里的提议，目前没有生效。两件事一前一后，方向一致：监管机构先停掉本地实体，欧盟层面再把库币放进下一轮制裁方案的交易禁令。我的判断是，这种前后夹击，对交易所的实际影响比单纯点名更大。\n\n为什么这件事值得单独讲？因为它展示了制裁执法的一个新抓手。监管机构盯住的不再只是名单上的名字，而是交易所在欧盟境内的持牌实体，用停业命令直接切断它的本地运营。对一家全球交易所来说，欧盟实体往往承担着在欧盟市场获客、接入银行和支付通道的功能，这个口子一关，影响的不只是本地用户，还有它的银行关系、流动性伙伴和法币出入金。能确认的是，奥地利的命令针对的是库币的奥地利实体，不是库币全球平台；欧盟层面的禁令也还没有落地。这两点决定了影响的范围和节奏。库币目前会怎么应对，素材里没有更多信息，我们不做推测。\n\n我的判断是，这会加速两类动作。一类是交易所的制裁合规改造，客户和钱包的筛查、可疑交易报告，这些从最好有变成必须有；另一类是银行和支付机构的去风险化，只要一家交易所被点名严重妨碍制裁，给它提供法币通道的机构就会重新评估关系。对在欧盟有实体、但客户和结算在别处的平台，这次是一个很清楚的信号：本地实体不是壳，它是监管最容易捏住的地方。\n\n第三条线，香港。这里有两件事，时间要分开说。\n\n先说正在发生的。据媒体报道，十二月初，香港立法会正在审议一项法案，准备把虚拟资产服务的发牌或注册要求，从交易平台扩展到更宽的范围：在香港经营加密交易、投资建议、资产管理、托管这几类业务的公司，都可能要拿牌或者注册；银行和部分储值支付工具运营商，也要面对注册要求。法案还在审议，没有通过，具体适用范围要以最终文本为准。但方向很清楚：香港不想只管交易所，而是把整条服务链纳入监管。这里要区分发牌和注册两种入口，法案对不同机构安排不同路径，但共同点是，只要在香港提供这几类服务，就不能再置身牌照体系之外。\n\n再说今年四月十日。那一天，香港金管局根据稳定币条例，发出首批两个稳定币发行人牌照。拿到牌照的，一个是汇丰银行，另一个是由渣打银行香港、香港电讯和 Animoca 合资的 Anchorpoint。金管局事前就打过招呼，说这一轮会很小。回头看申请端：截至去年九月三十日，金管局一共收到三十六份申请，审查了六个月，最后只发两张，通过率大约百分之五点六。结果确实很小。两家获牌机构都和银行体系有关，汇丰本身就是银行，Anchorpoint 的股东里有渣打银行香港。从结果看，金管局在第一轮更愿意把牌照交给有银行背景、能做审慎管理的机构。\n\n把这两件事放在一起看，香港的路线就出来了：先把规则立起来，再发少量牌照，宁少勿滥。从结果看，香港把稳定币发行当成高门槛的审慎业务，能过门槛的自然是银行和银行参与的合资体。对做支付和跨境结算的公司来说，这意味着一个现实约束：想用香港合规发行的稳定币做结算，目前可选的发行方只有两家，议价空间和产品选择都很有限。这也和另一条消息对得上：塞舌尔金融服务管理局今年十月二十七日发了一份通函，明确说塞舌尔的虚拟资产服务牌照只覆盖塞舌尔境内的运营，谁在别的司法辖区展业，就要遵守当地规则。我的判断是，香港接下来更可能稳步加牌，而不是批量放行；法案如果通过，虚拟资产服务链的持牌成本会明显上升，中小平台在香港展业的合规成本会水涨船高。\n\n最后收一下。今天这三条线，表面看各说各的，其实都在回答同一个问题：加密资产由谁管、在哪儿管、管到什么程度。美国把托管写进券商的资本规则，是用资本金来约束风险；欧盟用制裁把一家交易所挡在门外，是用准入来执行外交政策；香港用发牌把稳定币发行收进审慎监管，是用牌照来控制谁能印钱。我的判断是，二零二六年底真正的变化，不是监管有没有来，而是监管开始分工：证券监管管托管和资本，制裁与反洗钱管跨境通道，本地牌照管准入。三条线同时收紧，受挤压最大的，是那种牌照在甲地、客户在乙地、结算在链上的套利结构。对从业者来说，接下来要盯的不是新闻标题，而是自己所在机构同时踩在哪几条线上。能同时满足三条线的机构，会拿到更低的合规摩擦和更多的机构客户。今天就到这里，我们明天见。",
+ "shownotes": "**一句话摘要**\n美国证监会提案把非证券类加密资产纳入券商托管与资本规则；欧盟以制裁为由对库币施压；香港扩大虚拟资产服务发牌范围，稳定币牌照三十六进二。\n\n**三条主线**\n\n1. **美国：券商托管加密资产的门槛与成本**\n十二月八日，美国证监会公布提案，拟允许注册券商在同一家公司内为客户持有股票、代币化证券和非证券类加密资产，并修订净资本、客户保护等规则。提案对加密商品设百分之二十的资本扣减，对支付类稳定币设百分之二。美国银行家协会等三家机构联名呼吁保留投资者保护。这是提案，尚未生效。\n\n2. **欧盟：库币遭遇停业与交易禁令提议**\n十二月七日，奥地利金融监管机构命令库币的奥地利实体停止运营，理由是确保符合欧盟制裁。十二月八日，欧盟委员会称库币严重妨碍制裁；据媒体报道，欧盟在最新一轮对俄制裁方案中提议禁止与库币交易。停业命令已下，欧盟层面的禁令仍是提议。\n\n3. **香港：发牌扩围与稳定币的高门槛**\n据媒体报道，香港立法会正在审议法案，拟将虚拟资产服务的发牌或注册要求扩展至交易、建议、资产管理和托管，银行及部分储值支付工具运营商也须注册。今年四月十日，金管局发出首批两张稳定币发行人牌照给汇丰银行和 Anchorpoint；三十六份申请仅两张获批，通过率约百分之五点六。塞舌尔金融服务管理局十月二十七日通函则提醒，离岸牌照不覆盖境外活动。\n\n**信息来源**\n- Bitcoin Magazine — SEC Proposes Rules Letting Broker-Dealers Custody Crypto — 2026-12-08 — https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers\n- The Block — SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut — 2026-12-08 — https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551\n- WealthManagement.com — SEC Proposes Tweaks for Brokers to Custody More Cryptoassets — 2026-12-08 — https://www.wealthmanagement.com/regulation-compliance/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets\n- ABA Banking Journal — ABA, associations seek stronger investor protections in SEC crypto custody rules — 2026-12-08 — https://bankingjournal.aba.com/2026/12/aba-associations-seek-stronger-investor-protections-in-sec-crypto-custody-rules\n- Decrypt — EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report — 2026-12-08 — https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report\n- Cointelegraph — EU weighs KuCoin transaction ban in new Russia sanctions package — 2026-12-08 — https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package\n- TokenPost — Hong Kong Bill Would Require Licensing or Registration for Crypto Services — 2026-12-04 — https://www.tokenpost.com/news/regulation/68034\n- Spark — Hong Kong Stablecoin Licensing: First Approvals and the Architecture of Asia's Crypto Hub — 2026-12-05 — https://www.spark.money/research/stablecoin-hong-kong-licensing-regime-2026\n- OSL — Hong Kong Picked Just 2 Stablecoin Issuers From 36 — And Both Print Its Cash — 2026-12-07 — https://www.osl.com/hk-en/bits/article/hong-kong-stablecoin-licences-note-issuing-banks-2026\n- Appleby — Your Seychelles VASP Licence Does Not Travel: FSA Circular No. 6 of 2026 on Cross-Border Activity — 2026-12-02 — https://www.applebyglobal.com/publications/your-seychelles-vasp-licence-does-not-travel-fsa-circular-no-6-of-2026-on-cross-border-activity",
+ "sources": [
+  {
+   "name": "Bitcoin Magazine",
+   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Crypto",
+   "date": "2026-12-08",
+   "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers"
+  },
+  {
+   "name": "The Block",
+   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+   "date": "2026-12-08",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
+  },
+  {
+   "name": "WealthManagement.com",
+   "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
+   "date": "2026-12-08",
+   "url": "https://www.wealthmanagement.com/regulation-compliance/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets"
+  },
+  {
+   "name": "ABA Banking Journal",
+   "title": "ABA, associations seek stronger investor protections in SEC crypto custody rules",
+   "date": "2026-12-08",
+   "url": "https://bankingjournal.aba.com/2026/12/aba-associations-seek-stronger-investor-protections-in-sec-crypto-custody-rules"
+  },
+  {
+   "name": "Decrypt",
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "date": "2026-12-08",
+   "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report"
+  },
+  {
+   "name": "Cointelegraph",
+   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+   "date": "2026-12-08",
+   "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package"
+  },
+  {
+   "name": "TokenPost",
+   "title": "Hong Kong Bill Would Require Licensing or Registration for Crypto Services",
+   "date": "2026-12-04",
+   "url": "https://www.tokenpost.com/news/regulation/68034"
+  },
+  {
+   "name": "Spark",
+   "title": "Hong Kong Stablecoin Licensing: First Approvals and the Architecture of Asia's Crypto Hub",
+   "date": "2026-12-05",
+   "url": "https://www.spark.money/research/stablecoin-hong-kong-licensing-regime-2026"
+  },
+  {
+   "name": "OSL",
+   "title": "Hong Kong Picked Just 2 Stablecoin Issuers From 36 — And Both Print Its Cash",
+   "date": "2026-12-07",
+   "url": "https://www.osl.com/hk-en/bits/article/hong-kong-stablecoin-licences-note-issuing-banks-2026"
+  },
+  {
+   "name": "Appleby",
+   "title": "Your Seychelles VASP Licence Does Not Travel: FSA Circular No. 6 of 2026 on Cross-Border Activity",
+   "date": "2026-12-02",
+   "url": "https://www.applebyglobal.com/publications/your-seychelles-vasp-licence-does-not-travel-fsa-circular-no-6-of-2026-on-cross-border-activity"
+  }
+ ],
+ "tags": [
+  "美国证监会",
+  "加密托管",
+  "欧盟制裁",
+  "香港稳定币",
+  "虚拟资产牌照"
+ ],
+ "confidence": "medium",
+ "date": "2026-12-09",
+ "char_count": 2703,
+ "generated_at": "2026-12-09T20:02:21+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-09.mp3",
+ "duration_seconds": 615.5,
+ "duration_display": "10:15",
+ "bytes": 9849251,
+ "cover": "episodes/2026-12-09.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-09.html",
+ "episode_no": 9
+}
