@@ -1,0 +1,83 @@
+{
+ "title": "美国稳定币细则迎来表决日",
+ "subtitle": "美国投票、全球审查、香港发牌，稳定币进入执行年",
+ "summary": "美国稳定币细则今日投票，FATF 因币安被盗启动全球审查，香港首批牌照后汇丰推出银行稳定币。三条线看稳定币监管从立法走向执行。",
+ "script": "今天是二零二六年十二月十日，欢迎收听《小宇宙》。今天三条线，其实指向同一件事：稳定币监管正在从立法文本走进执行现场。美国这边，联邦存款保险公司董事会今天开会，可能就落实《GENIUS法案》的监管细则投票；全球层面，金融行动特别工作组因为十月下旬那起币安被盗事件，启动了对落后辖区的审查；香港这边，首批稳定币牌照发出八个月后，汇丰把银行发行的稳定币推到了台前。规则怎么写是一回事，谁来执行、执行到什么程度，是另一回事。今天我们逐条拆。\n\n先说美国。按联邦存款保险公司的公告，董事会将在十二月十日，也就是今天，东部时间上午十点开会，就可能进行的表决处理两类事项：一类是银行资本规则，另一类是落实《GENIUS法案》的稳定币监管细则。同一时间，美联储理事会也安排了公开会议，可能就相关规则投票。需要注意，公告用的是可能投票，截至这期节目录制，结果还没有公布，所以今天我们能确认的是议程和时间，不是结论。这类规则一旦定稿，银行持有、发行和托管稳定币的资本占用与合规路径就会具体化，不再停留在原则层面。\n\n把背景接上。今年三月，联邦存款保险公司、货币监理署和美联储曾经联合提出一揽子银行资本规则改革，内容包括落实巴塞尔协议三的终局方案、调整全球系统重要性银行附加费的计算方法，以及改变标准化方法下部分资产的风险权重。今天的会议和这套资本规则改革放在同一张议程上，说明稳定币细则不是孤立的技术文件，它要和银行资本、流动性、风险权重一起看。\n\n时间表也很关键。据行业机构十二月初的梳理，去年通过的《GENIUS法案》建立的联邦支付稳定币制度，要到明年一月十八日才生效。但要注意，银行保密法和制裁规则现在已经适用于相关机构，稳定币发行和流通并不是等到明年才有合规义务。换句话说，明年一月十八日不是从零到一，而是把发行与要约规则、反洗钱和旅行规则义务正式接上。\n\n支付基础设施也在同步变化。据一家国际律师事务所十二月初的解读，美联储最新修订的资金转账规则，允许即时支付系统 FedNow 的参与机构，把 FedNow 用于国际转账的美国段，实现全天候结算。这件事不直接改稳定币规则，但它把央行货币的即时结算接进了跨境支付，会给银行、金融科技公司和数字资产公司设计新产品留下空间。对做跨境业务的人来说，稳定币和银行即时通道不再是二选一，而是可能被组合进同一个产品。\n\n市场已经开始抢跑。银行政策研究所、美国银行家协会和全球托管人协会近日向美国证交会提交联合意见信，核心主张只有一句：不管传统托管机构还是非传统托管机构，只要提供数字资产托管，就应该适用同样高的监管标准。意见信里说，新资产类别的出现，不会改变托管风险的基本性质，也不会降低投资者保护的必要性。这不是规则，是行业在规则定稿前争夺标准制定权。\n\n我的判断是，美国这条线的看点不在有没有法，而在法怎么落地。稳定币发行、银行资产负债表、托管安排、跨境支付，四件事被同一套资本和合规规则串起来。今天投不投、投出什么版本，会决定明年一月之后，银行是稳定币的通道，还是稳定币的竞争者。\n\n第二条线，全球执法和监管协调。据路透社报道，金融行动特别工作组主席贾尔斯·汤姆森表示，工作组已经启动一项时间很短、力度很大的审查，专门针对那些还没有落实加密资产反洗钱标准的国家。他提到，十月下旬币安遭到黑客攻击，据报道这起事件的规模高达六十三亿美元，攻击被指与朝鲜黑客有关，这件事让工作组认为不能再等。除了审查落后辖区，工作组还会评估现有的国别评估是否对欺诈问题给了足够权重，并计划公布相关发现。这项审查的重点不是另起一套新标准，而是看现有标准到底有没有被执行。\n\n这里要分清两个层面。金融行动特别工作组不直接对交易所开罚单，它做的是国别评估和点名，压力传导到成员国，再由成员国落到持牌机构。所以这项审查真正影响的，是那些加密业务规模不小、但反洗钱规则迟迟没有落地的辖区，以及在这些辖区注册或展业的虚拟资产服务商。对它们来说，接下来的问题不是要不要合规，而是能不能在评估结果公布前把制度补齐。\n\n执法端同步在追钱。十一月二十三日，美国司法部宣布提起民事没收之诉，寻求没收超过十一亿美元的美元稳定币，发行方是 Circle 公司。司法部称，涉案资产包括从币安窃取的资金，以及用于清洗这些资金的资产；法院此前已经通过命令限制了对相关资产的访问。另一起在马萨诸塞州的案件里，检方十一月九日宣布寻求追回与婚恋和投资欺诈相关的加密货币。两起案件放在一起看，信号很清楚：链上资金流可以被追踪，跨境也可以被冻结，稳定币并不能天然躲开执法视野。\n\n我的判断是，金融行动特别工作组的审查和司法部的没收，是一个问题的两端。前者管的是辖区有没有制度，后者管的是具体资产能不能追回。对交易所和支付机构来说，真正要准备的不是一份迎检材料，而是能回答三个问题：客户是谁、资金从哪来、跨境时旅行规则要求的信息有没有传到位。公开报道没有说明这项审查什么时候出结果，目前能确认的只有已经启动和计划公布，所以别把它当成已经落地的处罚。\n\n第三条线，香港。据一家香港虚拟资产研究机构十二月初的梳理，今年四月十日，香港金管局依据《稳定币条例》发出首批两张发行人牌照，一张给汇丰，一张给 Anchorpoint，三十六份申请只批出两份，通过率约百分之五点六。换句话说，牌照不是开放申请就自动进入市场，说明监管者保留了很强的筛选权。\n\n南华早报十二月初报道，汇丰近期推出了香港首个由银行发行的稳定币，名字叫 RedCoin。报道描述的使用场景很日常，不是大额交易，也不是交易所里的套利，而是买一杯咖啡这样的支付。报道没有给出确切的上线日期，只说是在近期推出；可以确认的是，汇丰四月拿到牌照，年底前产品已经面世。从拿牌到产品落地，中间隔了大半年，这个节奏本身就说明持牌发行不是一纸批文那么简单。\n\n这条线对从业者的意义在哪？第一，银行发稳定币，意味着发行主体是受审慎监管的银行，客户对赎回和信用的预期会不一样。第二，持牌银行做稳定币，反洗钱和客户尽职调查会被放在银行监管框架下看，合规成本高，但通道更稳。第三，香港的选择是用高门槛换可信度，代价是发牌慢、玩家少，短期内不会出现几十家发行人的竞争格局。\n\n我的判断是，香港和美国走的是两条不同的路。美国先把联邦规则写出来，再让银行和发行人去适配；香港先把牌照发得很少，再用银行产品去验证场景。哪条路更好，现在下结论太早，但有一点已经清楚：稳定币的竞争，接下来不只是技术和场景的竞争，更是牌照和合规能力的竞争。\n\n最后给一句判断。今天这三条线放在一起，稳定币监管的关键词已经从立法变成执行：美国在投票，金融行动特别工作组在点名，香港在发牌。对机构来说，明年最重要的能力不是讲清稳定币能做什么，而是证明每一笔钱从哪里来、经过谁、到哪里去。规则越清晰，灰色空间越小，这才是这个行业真正的分水岭。对听众里的合规和支付从业者来说，接下来值得盯的不是新闻标题，而是三件事：美国的落地规则、工作组的评估发现，以及香港持牌发行人的落地进展。明天见。",
+ "shownotes": "# 小宇宙｜2026-12-10\n\n**一句话摘要**：美国稳定币细则进入表决、FATF 因币安被盗启动落后辖区审查、香港首批牌照后汇丰推出银行稳定币——三条线看稳定币监管从立法走向执行。\n\n## 三条主线\n\n### 1. 美国：GENIUS 法案细则与银行资本规则同日表决\n- 联邦存款保险公司董事会于 12 月 10 日东部时间上午 10 点开会，可能就银行资本规则和落实《GENIUS 法案》的稳定币细则投票；美联储理事会同日安排公开会议。\n- 今年 3 月，FDIC、OCC 与美联储曾联合提出银行资本规则改革，包括巴塞尔协议三终局方案、全球系统重要性银行附加费计算和标准化方法下的风险权重。\n- 据行业机构梳理，GENIUS 法案建立的联邦支付稳定币制度将于 2027 年 1 月 18 日生效；银行保密法与制裁规则目前已适用。\n- 银行政策研究所、美国银行家协会、全球托管人协会联合致信 SEC，主张对所有数字资产托管机构适用同样高的标准。\n\n### 2. FATF：币安被盗后的“短而尖锐”审查\n- FATF 主席 Giles Thomson 对路透社表示，已启动针对未落实加密资产反洗钱标准国家的“short, sharp review”。\n- 触发因素是 10 月下旬币安被盗事件，据报道规模 63 亿美元，被指与朝鲜黑客有关；FATF 还将评估国别评估对欺诈的关注度，并计划公布发现。\n- 美国司法部 11 月 23 日提起民事没收之诉，寻求没收逾 11 亿美元 USDC（Circle 发行），涉及从币安窃取及洗白的资金；马萨诸塞州检方 11 月 9 日另案追回与婚恋、投资欺诈相关的加密资产。\n\n### 3. 香港：首批牌照与汇丰 RedCoin\n- 2026 年 4 月 10 日，香港金管局依据《稳定币条例》发出首批两张发行人牌照，予汇丰与 Anchorpoint；36 份申请仅批 2 份，通过率约 5.6%。\n- 南华早报 12 月初报道，汇丰近期推出香港首个银行发行稳定币 RedCoin，场景包括日常咖啡支付；确切上线日期未披露。\n- 观察点：持牌银行稳定币的合规成本、赎回预期与落地进展。\n\n## 信息来源\n- ABA Banking Journal — FDIC Board to meet Thursday for votes on capital rules, stablecoin regulation — 2026-12-08 — https://bankingjournal.aba.com/2026/12/fdic-board-to-meet-thursday-for-votes-on-capital-rules-stablecoin-regulation\n- TRW Insight — Stablecoin Cross-Border Payments: Free Essential 2026 Guide — 2026-12-08 — https://trw.co/stablecoin-cross-border-payments-us-bangladesh\n- Bank Policy Institute — Banking Groups Call for High Standards in Digital Asset Custody — 2026-12-08 — https://bpi.com/banking-groups-call-for-high-standards-in-digital-asset-custody\n- Sidley Austin — Federal Reserve Expands FedNow’s Capabilities — 2026-12-03 — https://www.sidley.com/en/insights/newsupdates/2026/12/federal-reserve-expands-fednows-capabilities-implications\n- Decrypt — Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF — 2026-12-09 — https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf\n- PrimeXBT — FATF Launches Review of Countries Lagging on Crypto Rules After Binance Hack — 2026-12-09 — https://primexbt.com/news/fatf-launches-review-of-countries-lagging-on-crypto-rules-after-binance-hack\n- Government Enforcement Report — From Seizure to Recovery: Recent DOJ Forfeiture Actions Involving Digital Assets — 2026-12-07 — https://www.governmentenforcementreport.com/2026/12/from-seizure-to-recovery-recent-doj-forfeiture-actions-involving-digital-assets\n- Spark — Hong Kong Stablecoin Licensing: First Approvals and the Architecture of Asia's Crypto Hub — 2026-12-05 — https://www.spark.money/research/stablecoin-hong-kong-licensing-regime-2026\n- South China Morning Post — HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin — 2026-12-04 — https://www.scmp.com/postmag/native/topics/new-digital-currency/article/3376690/hsbc-brings-digital-currency-masses-hong-kongs-first-bank-issued-stablecoin",
+ "sources": [
+  {
+   "name": "ABA Banking Journal",
+   "title": "FDIC Board to meet Thursday for votes on capital rules, stablecoin regulation",
+   "date": "2026-12-08",
+   "url": "https://bankingjournal.aba.com/2026/12/fdic-board-to-meet-thursday-for-votes-on-capital-rules-stablecoin-regulation"
+  },
+  {
+   "name": "TRW Insight",
+   "title": "Stablecoin Cross-Border Payments: Free Essential 2026 Guide",
+   "date": "2026-12-08",
+   "url": "https://trw.co/stablecoin-cross-border-payments-us-bangladesh"
+  },
+  {
+   "name": "Bank Policy Institute",
+   "title": "Banking Groups Call for High Standards in Digital Asset Custody",
+   "date": "2026-12-08",
+   "url": "https://bpi.com/banking-groups-call-for-high-standards-in-digital-asset-custody"
+  },
+  {
+   "name": "Sidley Austin",
+   "title": "Federal Reserve Expands FedNow’s Capabilities: Implications for Cross-Border Payments, Fintechs, and Stablecoin Infrastructure",
+   "date": "2026-12-03",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/federal-reserve-expands-fednows-capabilities-implications"
+  },
+  {
+   "name": "Decrypt",
+   "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+   "date": "2026-12-09",
+   "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf"
+  },
+  {
+   "name": "PrimeXBT",
+   "title": "FATF Launches Review of Countries Lagging on Crypto Rules After Binance Hack",
+   "date": "2026-12-09",
+   "url": "https://primexbt.com/news/fatf-launches-review-of-countries-lagging-on-crypto-rules-after-binance-hack"
+  },
+  {
+   "name": "Government Enforcement Report",
+   "title": "From Seizure to Recovery: Recent DOJ Forfeiture Actions Involving Digital Assets",
+   "date": "2026-12-07",
+   "url": "https://www.governmentenforcementreport.com/2026/12/from-seizure-to-recovery-recent-doj-forfeiture-actions-involving-digital-assets"
+  },
+  {
+   "name": "Spark",
+   "title": "Hong Kong Stablecoin Licensing: First Approvals and the Architecture of Asia's Crypto Hub",
+   "date": "2026-12-05",
+   "url": "https://www.spark.money/research/stablecoin-hong-kong-licensing-regime-2026"
+  },
+  {
+   "name": "South China Morning Post",
+   "title": "HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin",
+   "date": "2026-12-04",
+   "url": "https://www.scmp.com/postmag/native/topics/new-digital-currency/article/3376690/hsbc-brings-digital-currency-masses-hong-kongs-first-bank-issued-stablecoin"
+  }
+ ],
+ "tags": [
+  "稳定币",
+  "FATF",
+  "GENIUS法案",
+  "香港金管局",
+  "反洗钱",
+  "跨境支付"
+ ],
+ "confidence": "medium",
+ "date": "2026-12-10",
+ "char_count": 2537,
+ "generated_at": "2026-12-10T07:02:25+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-10.mp3",
+ "duration_seconds": 583.0,
+ "duration_display": "9:43",
+ "bytes": 9328474,
+ "cover": "episodes/2026-12-10.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-10.html",
+ "episode_no": 10
+}

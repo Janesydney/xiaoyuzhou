@@ -10,7 +10,7 @@
   <description>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</description>
   <language>zh-cn</language>
   <copyright>© 2026 Web2.5_Compliance</copyright>
-  <lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0000</lastBuildDate>
   <itunes:author>Web2.5_Compliance</itunes:author>
   <itunes:subtitle>稳定币、跨境支付与反洗钱的每日监管解读</itunes:subtitle>
   <itunes:summary>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</itunes:summary>
@@ -20,6 +20,53 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>no</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>美国稳定币细则迎来表决日</title>
+    <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-10.html</link>
+    <guid isPermaLink="false">xiaoyuzhou-2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
+    <description>美国稳定币细则今日投票，FATF 因币安被盗启动全球审查，香港首批牌照后汇丰推出银行稳定币。三条线看稳定币监管从立法走向执行。</description>
+    <content:encoded><![CDATA[<h2>小宇宙｜2026-12-10</h2>
+<p><strong>一句话摘要</strong>：美国稳定币细则进入表决、FATF 因币安被盗启动落后辖区审查、香港首批牌照后汇丰推出银行稳定币——三条线看稳定币监管从立法走向执行。</p>
+<h3>三条主线</h3>
+<h4>1. 美国：GENIUS 法案细则与银行资本规则同日表决</h4>
+<ul>
+<li>联邦存款保险公司董事会于 12 月 10 日东部时间上午 10 点开会，可能就银行资本规则和落实《GENIUS 法案》的稳定币细则投票；美联储理事会同日安排公开会议。</li>
+<li>今年 3 月，FDIC、OCC 与美联储曾联合提出银行资本规则改革，包括巴塞尔协议三终局方案、全球系统重要性银行附加费计算和标准化方法下的风险权重。</li>
+<li>据行业机构梳理，GENIUS 法案建立的联邦支付稳定币制度将于 2027 年 1 月 18 日生效；银行保密法与制裁规则目前已适用。</li>
+<li>银行政策研究所、美国银行家协会、全球托管人协会联合致信 SEC，主张对所有数字资产托管机构适用同样高的标准。</li>
+</ul>
+<h4>2. FATF：币安被盗后的“短而尖锐”审查</h4>
+<ul>
+<li>FATF 主席 Giles Thomson 对路透社表示，已启动针对未落实加密资产反洗钱标准国家的“short, sharp review”。</li>
+<li>触发因素是 10 月下旬币安被盗事件，据报道规模 63 亿美元，被指与朝鲜黑客有关；FATF 还将评估国别评估对欺诈的关注度，并计划公布发现。</li>
+<li>美国司法部 11 月 23 日提起民事没收之诉，寻求没收逾 11 亿美元 USDC（Circle 发行），涉及从币安窃取及洗白的资金；马萨诸塞州检方 11 月 9 日另案追回与婚恋、投资欺诈相关的加密资产。</li>
+</ul>
+<h4>3. 香港：首批牌照与汇丰 RedCoin</h4>
+<ul>
+<li>2026 年 4 月 10 日，香港金管局依据《稳定币条例》发出首批两张发行人牌照，予汇丰与 Anchorpoint；36 份申请仅批 2 份，通过率约 5.6%。</li>
+<li>南华早报 12 月初报道，汇丰近期推出香港首个银行发行稳定币 RedCoin，场景包括日常咖啡支付；确切上线日期未披露。</li>
+<li>观察点：持牌银行稳定币的合规成本、赎回预期与落地进展。</li>
+</ul>
+<h3>信息来源</h3>
+<ul>
+<li>ABA Banking Journal — FDIC Board to meet Thursday for votes on capital rules, stablecoin regulation — 2026-12-08 — <a href="https://bankingjournal.aba.com/2026/12/fdic-board-to-meet-thursday-for-votes-on-capital-rules-stablecoin-regulation">https://bankingjournal.aba.com/2026/12/fdic-board-to-meet-thursday-for-votes-on-capital-rules-stablecoin-regulation</a></li>
+<li>TRW Insight — Stablecoin Cross-Border Payments: Free Essential 2026 Guide — 2026-12-08 — <a href="https://trw.co/stablecoin-cross-border-payments-us-bangladesh">https://trw.co/stablecoin-cross-border-payments-us-bangladesh</a></li>
+<li>Bank Policy Institute — Banking Groups Call for High Standards in Digital Asset Custody — 2026-12-08 — <a href="https://bpi.com/banking-groups-call-for-high-standards-in-digital-asset-custody">https://bpi.com/banking-groups-call-for-high-standards-in-digital-asset-custody</a></li>
+<li>Sidley Austin — Federal Reserve Expands FedNow’s Capabilities — 2026-12-03 — <a href="https://www.sidley.com/en/insights/newsupdates/2026/12/federal-reserve-expands-fednows-capabilities-implications">https://www.sidley.com/en/insights/newsupdates/2026/12/federal-reserve-expands-fednows-capabilities-implications</a></li>
+<li>Decrypt — Binance Hack Pushed Crypto &#x27;Up the Agenda,&#x27; Says Global Watchdog FATF — 2026-12-09 — <a href="https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf">https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf</a></li>
+<li>PrimeXBT — FATF Launches Review of Countries Lagging on Crypto Rules After Binance Hack — 2026-12-09 — <a href="https://primexbt.com/news/fatf-launches-review-of-countries-lagging-on-crypto-rules-after-binance-hack">https://primexbt.com/news/fatf-launches-review-of-countries-lagging-on-crypto-rules-after-binance-hack</a></li>
+<li>Government Enforcement Report — From Seizure to Recovery: Recent DOJ Forfeiture Actions Involving Digital Assets — 2026-12-07 — <a href="https://www.governmentenforcementreport.com/2026/12/from-seizure-to-recovery-recent-doj-forfeiture-actions-involving-digital-assets">https://www.governmentenforcementreport.com/2026/12/from-seizure-to-recovery-recent-doj-forfeiture-actions-involving-digital-assets</a></li>
+<li>Spark — Hong Kong Stablecoin Licensing: First Approvals and the Architecture of Asia&#x27;s Crypto Hub — 2026-12-05 — <a href="https://www.spark.money/research/stablecoin-hong-kong-licensing-regime-2026">https://www.spark.money/research/stablecoin-hong-kong-licensing-regime-2026</a></li>
+<li>South China Morning Post — HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin — 2026-12-04 — <a href="https://www.scmp.com/postmag/native/topics/new-digital-currency/article/3376690/hsbc-brings-digital-currency-masses-hong-kongs-first-bank-issued-stablecoin">https://www.scmp.com/postmag/native/topics/new-digital-currency/article/3376690/hsbc-brings-digital-currency-masses-hong-kongs-first-bank-issued-stablecoin</a></li>
+</ul>]]></content:encoded>
+    <enclosure url="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-10.mp3" length="9328474" type="audio/mpeg"/>
+    <itunes:duration>583.0</itunes:duration>
+    <itunes:author>Web2.5_Compliance</itunes:author>
+    <itunes:summary>美国稳定币细则今日投票，FATF 因币安被盗启动全球审查，香港首批牌照后汇丰推出银行稳定币。三条线看稳定币监管从立法走向执行。</itunes:summary>
+    <itunes:image href="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-10.png"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>美国证监会拟把加密资产纳入券商托管规则</title>
     <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-09.html</link>
