@@ -1,0 +1,76 @@
+{
+ "title": "美国稳定币牌照开放申请，只剩五个星期",
+ "subtitle": "美国开始受理申请，奥地利转向查牌，被制裁交易所换第五个名字",
+ "summary": "美国稳定币牌照申请窗口开放，距法案生效只剩五周；奥地利监管明年从发牌转向查牌；被英国制裁的交易所换壳，搭起可替换门面。",
+ "script": "今天是二零二六年十二月十五日，星期二，欢迎收听《小宇宙》。今天三条线，其实是同一个转向：加密合规正在从拿牌照，转向拿牌之后怎么被盯。第一条，美国货币监理署十二月十四日开始受理申请，稳定币发行商要在大约五个星期内递交牌照申请或者豁免申请，因为《GENIUS Act》一月十八日生效，联邦存款保险公司的配套终版规则十二月十日已经先行发布。第二条，奥地利金融市场管理局公布二零二七年工作重点，从发牌转向查牌。第三条，被英国制裁的交易所 Cryptomus 换到第五个名字，还搭了一套随时可以把前台换成另一副样子的基础设施。\n先说美国。\n把时间线捋清楚：这几天报道很多，但很多细节其实早就在更早的文件里。《GENIUS Act》的生效日是一月十八日。按照美国货币监理署十二月十四日发布的公告，它从这一天开始接受稳定币牌照申请和豁免申请。据美国媒体 Decrypt 十二月十四日报道，乔纳森·古尔德领导的货币监理署在星期一正式开放申请，给了发行商大约五个星期的时间，从十二月十四日算到一月十八日，正好五周。The Block 同一天报道说，货币监理署在催促发行商在接下来几周内递交联邦牌照申请，节前这段时间会很挤。\n这里要分清两样东西。一样是牌照申请，针对的是想拿联邦稳定币牌照的发行商；另一样是临时豁免，据 Cointelegraph 十二月十四日报道，货币监理署给现有的稳定币发行商提供临时豁免，让它们在一月十八日法案生效以后还能继续经营。换句话说，来不及走完牌照流程的，至少还有一条过渡通道。报道没有细说豁免的条件和期限，这一点目前尚未明确。\n再看联邦存款保险公司这一头。据 Legal 500 十二月十一日报道，联邦存款保险公司在十二月十日发布了一份合并终版规则，用来落实《GENIUS Act》。适用对象很明确：参加存款保险的州立非成员银行，以及州立储蓄协会。规则设了一套审批程序，银行如果想通过子公司发行支付稳定币，就要走这套程序，这个子公司叫“获准支付稳定币发行商”。程序是这样：向所属的联邦存款保险公司地区办公室递交申请函；机构要在三十天内认定申请基本完整，一百二十天内作出决定；两个期限只要有一个没守住，申请就自动视为完整，或者自动视为获批。规则还设了审慎标准、托管要求、银行资本调整安排，并对存款保险如何适用作了澄清。\n据美国银行家报十二月十日的报道，这份规则是和货币监理署协调之后写的，大体上照着货币监理署二零二六年十月的终版规则来。报道还点出一个值得留意的口子：规则没有把收益类安排完全堵死，判断的关键是这个收益不能是“仅仅因为持有、使用或者保留支付稳定币”而支付的，言下之意，个案判断的空间还在。联邦存款保险公司主席特拉维斯·希尔还说，机构在继续考虑，就代币化存款是否需要额外的监管澄清或者指引，会不会有用。\n再补一句：按照货币监理署公告的表述，它同一天开放的不只是牌照申请，还有豁免申请的入口。对一家已经在美国市场运营的稳定币发行商来说，摆在面前的选择其实就两个：要么赶在一月十八日前把牌照申请交上去，要么申请临时豁免先留在场内。两条路都得排队，也都意味着不能再像以前那样在灰色地带里运营。\n我的判断是，美国这套做法已经很清楚了：法案定日期，两个机构分头写细则，一个管联邦牌照和存量豁免，一个管州立体系下的银行子公司。对发行商来说，最现实的约束不是能不能做稳定币，而是能不能在五个星期内，把手里那堆材料变成一份能被受理的申请。至于到期之后，既没有拿到豁免、也没有递交申请的存量发行商具体会怎么处理，公开公告里没有写死，这一点我们要继续看。\n第二条线，欧洲。奥地利金融市场管理局公布了二零二七年的工作重点，这条消息来自 Finance Magnates 十二月十一日经 TradingView 新闻发布的报道。\n它列了三项和加密直接相关的任务：第一，监督已经拿到授权的加密资产服务商在持续经营中的合规情况；第二，打击市场滥用；第三，对没有取得许可就提供服务的行为采取行动。它特别点出三个监督重点：交易控制、市场行为，以及用来执行制裁和反洗钱规则的系统。报道只把这三项列为加密相关的任务，发牌并不在其中；也就是说，二零二七年这家机构的角色要从发牌机关变成查牌机关。报道的原话说，它要从此前发放《加密资产市场监管条例》，也就是 MiCA 的牌照，转向监督企业拿到授权之后怎么运作。\n为什么现在转？看数据。金融市场管理局十一月公布的数据显示，受它监管的加密资产服务商，截至六月底有七百七十二万个注册账户，二零二五年底是六百七十万个；这些服务商持有的客户加密资产大约是三十四亿欧元。\n我的判断是，这个转向比数字本身更有意思。在 MiCA 的授权阶段，监管问的是你有没有资本、有没有治理结构、有没有合格人员；进了运营阶段，问的问题完全不一样了：交易监控是不是真的在运行，制裁名单的更新延迟是多少，市场滥用监测能不能抓住对倒和刷量，系统在压力下会不会漏报。考核项从事前准入变成了事中控制。对在奥地利拿牌或者打算拿牌的企业来说，二零二七年要多准备的是一份能证明控制持续有效的审计线索，不是一份申请文件。对没有牌照还在奥地利展业的服务，奥地利金融市场管理局已经把“采取行动”写进了明年的任务清单。\n第三条线，制裁和换壳。这件事发生在今年十月，新闻则是十二月十一日由安全研究网站克雷布斯爆出来的。\n先说来龙去脉。今年十月八日，英国对 Cryptomus 实施制裁。据克雷布斯安全网的报道，英国给出的理由是，这家交易所处理的交易额达到数十亿美元，这些交易让俄罗斯政府和它的金融机构受益。制裁的后果是，Cryptomus 在英国银行的资产被冻结。报道还提到它的旧名字：此前它叫 Xeltox Enterprises，也叫 Certa Payments。\n然后是制裁之后发生的事。报道说，Cryptomus 正在把品牌过渡到一个新名字，叫 Enigmoss，报道称这是它的第五次转世。更值得注意的是它的基础设施：报道说，在英国制裁之后的几个星期里，这家交易所采用了一套类似僵尸网络的结构，可以在它的域名被查封或者被制裁的时候，迅速换上一个新的面向客户的门面和品牌。也就是说，它不只是换一个域名，而是把整套前端做成了可以随时替换的模块。对一家交易所来说，域名和门面是它接触客户的唯一入口，把入口做成可替换的，等于把被查封带来的停业损失压到最低。\n我的判断是，这条线对做合规的人有两个提示。第一，制裁名单的生命周期比很多人想的要短。一家被英国制裁的交易所，几个星期就能换名字、换门面接着做，所以做客户和对手方尽职调查时，只看名称和域名远远不够，要看背后的控制人、支付通道和资金流向。第二，这套随时换壳的设计本身，就是监管和执法要面对的问题：如果制裁只冻结了被列名实体的资产，而没有覆盖同一控制下的新品牌，制裁的实际效果就会被稀释。英国方面会不会把 Enigmoss 也列入名单，报道里没有说，目前也看不到后续。还要提醒一句，这个案子的定性是制裁，不是刑事起诉；报道也没有说 Enigmoss 的运营是否已经停止。\n最后把三条线串起来。美国在把稳定币推进联邦牌照体系，时间表很紧：一月十八日，五个星期，两个机构分头把规则写完。奥地利在把重心从授权转到持续监督，明年的关键词是交易控制、市场行为和制裁执行。被英国制裁的 Cryptomus 用第五个名字和一套可替换的门面说明，制裁和许可之间的反复较量不会因为规则写完就结束。给从业者一句话：二零二七年之后，合规的重心在你的系统日志里，不在你的申请文件里。",
+ "shownotes": "# 美国稳定币牌照开放申请，只剩五个星期\n\n**一句话摘要**：GENIUS Act 一月十八日生效前，OCC 开放牌照与豁免申请、FDIC 配套终版规则落地；奥地利 FMA 宣布 2027 年从发牌转向持续监管；被英国制裁的 Cryptomus 换壳改名 Enigmoss。\n\n## 三条主线\n\n### 1. 美国：稳定币联邦牌照窗口打开，倒计时五周\n\n- 2026 年 12 月 14 日，美国货币监理署（OCC）公告开放稳定币牌照申请和豁免申请。据 Decrypt 同日报道，审计长 Jonathan Gould 领导的 OCC 当日开始收件，距 GENIUS Act 1 月 18 日生效约五周；The Block 报道称 OCC 正催促发行商在节前递交申请。\n- Cointelegraph 12 月 14 日报道：OCC 向现有稳定币发行商提供临时豁免，允许它们在法案生效后继续运营。\n- 2026 年 12 月 10 日，FDIC 发布合并终版规则，适用于参保的州立非成员银行与州立储蓄协会：银行通过子公司（获准支付稳定币发行商，PPSI）发行支付稳定币需经审批；FDIC 30 天内认定申请“基本完整”、120 天内作出决定，逾期视为完整或视为获批。规则涵盖审慎标准、托管、银行资本调整与存款保险澄清，并与 OCC 2026 年 10 月终版规则大体对齐（Legal 500、American Banker）。\n- American Banker 指出：收益类安排未被完全堵死，判定关键是收益不得“仅仅因持有、使用或保留支付稳定币”而支付；FDIC 主席 Travis Hill 称仍在考虑代币化存款是否需要额外指引。\n\n### 2. 奥地利：FMA 2027 年从发牌转向查牌\n\n- 据 Finance Magnates（经 TradingView 新闻，12 月 11 日）报道，奥地利金融市场管理局（FMA）在 2027 年重点中列出三项加密任务：监督已获授权加密资产服务商的持续合规、打击市场滥用、对无证展业采取行动；监督重点为交易控制、市场行为、制裁与反洗钱系统。\n- FMA 11 月数据：受监管的加密资产服务商截至 6 月底有 772 万个注册账户（2025 年底为 670 万），持有客户加密资产约 34 亿欧元。\n\n### 3. 制裁：Cryptomus 换名 Enigmoss，搭“可替换门面”\n\n- 2026 年 10 月 8 日，英国制裁 Cryptomus（曾用名 Xeltox Enterprises、Certa Payments），理由是为俄罗斯政府及其金融机构处理数十亿美元交易；其在英国银行的资产被冻结。\n- 据 Krebs on Security 12 月 11 日报道，Cryptomus 正将品牌过渡为 Enigmoss，为第五次“转世”；制裁后采用类僵尸网络结构，域名被查封或制裁时可迅速更换面向客户的门面与品牌。\n\n## 信息来源\n\n- 美国货币监理署（OCC）— GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests — 2026-12-14 — https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html\n- Decrypt — Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors — 2026-12-14 — https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors\n- The Block — OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers — 2026-12-14 — https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353\n- Cointelegraph — US regulator kicks off stablecoin licensing under new federal rules — 2026-12-14 — https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules\n- Legal 500 — FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers — 2026-12-11 — https://www.legal500.com/intelligence/united-states/finance-and-banking/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers\n- American Banker — FDIC finalizes GENIUS Act stablecoin rules — 2026-12-10 — https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules\n- Finance Magnates / TradingView News — Austria’s FMA Moves From Handing Out MiCA Licences to Policing Crypto Firms in 2027 — 2026-12-11 — https://www.tradingview.com/news/financemagnates:70f6c2776094b:0-austrian-regulator-targets-crypto-market-abuse-and-unlicensed-platforms-in-2027\n- Krebs on Security — Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model — 2026-12-11 — https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model",
+ "sources": [
+  {
+   "name": "美国货币监理署（OCC）",
+   "title": "GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests",
+   "date": "2026-12-14",
+   "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"
+  },
+  {
+   "name": "Decrypt",
+   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+   "date": "2026-12-14",
+   "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors"
+  },
+  {
+   "name": "The Block",
+   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "date": "2026-12-14",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+  },
+  {
+   "name": "Cointelegraph",
+   "title": "US regulator kicks off stablecoin licensing under new federal rules",
+   "date": "2026-12-14",
+   "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules"
+  },
+  {
+   "name": "Legal 500",
+   "title": "FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers",
+   "date": "2026-12-11",
+   "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers"
+  },
+  {
+   "name": "American Banker",
+   "title": "FDIC finalizes GENIUS Act stablecoin rules",
+   "date": "2026-12-10",
+   "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules"
+  },
+  {
+   "name": "Finance Magnates / TradingView News",
+   "title": "Austria’s FMA Moves From Handing Out MiCA Licences to Policing Crypto Firms in 2027",
+   "date": "2026-12-11",
+   "url": "https://www.tradingview.com/news/financemagnates:70f6c2776094b:0-austrian-regulator-targets-crypto-market-abuse-and-unlicensed-platforms-in-2027"
+  },
+  {
+   "name": "Krebs on Security",
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "date": "2026-12-11",
+   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model"
+  }
+ ],
+ "tags": [
+  "稳定币",
+  "GENIUS Act",
+  "反洗钱",
+  "跨境监管",
+  "制裁"
+ ],
+ "confidence": "medium",
+ "date": "2026-12-15",
+ "char_count": 2600,
+ "generated_at": "2026-12-15T08:42:23+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-15.mp3",
+ "duration_seconds": 602.2,
+ "duration_display": "10:02",
+ "bytes": 9635256,
+ "cover": "episodes/2026-12-15.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-15.html",
+ "episode_no": 14
+}
