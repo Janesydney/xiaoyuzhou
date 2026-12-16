@@ -1,0 +1,74 @@
+{
+ "title": "稳定币牌照倒计时：美国开闸，英国设上限",
+ "subtitle": "美国开放稳定币牌照申请，英国设四百亿英镑上限",
+ "summary": "美国稳定币法案进入五周倒计时，货币监理署开放牌照申请与临时豁免；英国央行公布英镑稳定币最终框架，保留四百亿英镑上限；Circle 向巴西央行提交 VASP 申请。",
+ "script": "各位好，今天是二零二六年十二月十七日，欢迎收听小宇宙。今天的三条线指向同一件事：稳定币正在进入发牌时代。美国货币监理署开始接收稳定币发行牌照申请，距离联邦稳定币法案生效只剩大约五周；英国央行公布了英镑稳定币的最终规则，保留四百亿英镑的发行上限；美元稳定币的发行商 Circle 则把虚拟资产服务提供商申请递到了巴西中央银行。下面一条一条说。\n\n先看美国。据 Decrypt 十二月十四日报道，美国货币监理署从当天，也就是星期一开始，正式接收稳定币发行机构的牌照申请，同时向现有发行机构提供临时豁免，让它们在法案生效前可以继续运营。按报道的说法，距离《GENIUS 法案》明年一月十八日的合规截止日，发行机构只剩下大约五周时间来递交材料。临时豁免相当于给存量机构一个缓冲期，不至于在法案生效那一刻突然失去身份；但豁免不是牌照，正式授权还得看材料。\n\n配套规则也在落地。据 Legal 500 十二月十一日报道，联邦存款保险公司在十二月十日发布了一份合并最终规则，用来落实《GENIUS 法案》，适用于受存款保险保障的州非成员银行和州储蓄协会，并在明年一月十八日与法案本身同日生效。这份规则把银行体系里发行稳定币的流程写清楚了：找哪个部门、交什么材料、等多久，都有了答案。\n\n规则的核心，是给银行开出一条通过子公司发行支付稳定币的审批通道。这类子公司被称为允许的支付稳定币发行机构，英文缩写叫 PPSI。银行需要用信函向联邦存款保险公司的相应区域办公室提交申请；监管机构有三十天时间认定申请是否实质完整，有一百二十天时间作出决定，任何一条期限没赶上，申请就被视为完整或者直接视为获批。规则还明确，附加条件不能超出《GENIUS 法案》第四条的要求。换句话说，期限设计对申请方是偏宽松的：只要监管没在期限内认定申请不完整或者作出决定，申请就会自动往前走；附加条件不能超过法案，也相当于给审批权划了一条边界。\n\n除此之外，规则还覆盖了这些发行机构的审慎标准、托管要求、银行资本调整和存款保险方面的处理，整体上与货币监理署今年十月发布的最终规则保持一致。\n\n这里要分清，货币监理署的牌照申请和联邦存款保险公司的子公司审批，是两条并行路径，不是二选一。受影响的不只是发行商自己，还有替它们做储备托管、做分销和做支付接入的合作方，这些合作方在合同和流程上也要跟着重新对齐。从报道看，美国给支付稳定币发行设定的是先批后发的路径。我的判断是，五周之后如果既没有牌照也没有拿到临时豁免，这些发行机构在联邦层面的合规空间会非常窄，时间表已经摆在这里，回旋余地不大。\n\n把两份文件放在一起看，美国的做法可以概括为一句话：把支付稳定币的发行纳入银行式的准入管理，用牌照、审慎标准和托管要求，把发行机构和它背后的储备资产一起管起来。我的判断是，这会直接影响发行机构的成本结构，储备托管、审计和合规团队的投入会变成刚性支出。对规模小的发行商来说，这笔投入不会因为发行规模小而按比例缩小，压力会更明显。\n\n接着看英国。据 The Block 和 Cointelegraph 十二月十五日的报道，英国央行公布了针对系统性英镑稳定币的最终规则安排。据 The Block 报道，英国央行保留了四百亿英镑的发行上限，同时维持严格的储备要求和赎回义务。据 Cointelegraph 同一天的报道，这个上限折算下来大约五百一十三亿美元，并提到发行方可以获得央行的流动性支持，但对储备资产产生的收益设有限制。这里要注意，这是最终规则，意味着框架已经定下来，接下来就看发行方怎么在框架内安排自己的业务。\n\n把两层信息放在一起看，英国央行的态度很清楚：愿意让英镑稳定币接入央行体系，但规模和收益都要管住。发行方换来的是合法身份和流动性通道，交出的是增长的天花板，还有一部分储备收益。报道没有进一步说明收益限制的具体比例，也没有列出储备资产的全部要求，这些细节目前尚未明确。最直接受影响的是打算发行英镑稳定币的支付机构和银行，以及围绕它们做储备管理、做赎回通道的服务商。银行和支付机构要不要进场、进场之后做多大，都得按这套框架重新算一遍账。\n\n英国这边还有一条执法消息值得放在一块看。据反洗钱认证机构 ACAMS 的网站十二月十二日报道，英国金融行为监管局对 Coinbase 处以三百五十万英镑罚款，理由是反洗钱缺陷，这也是该局针对加密货币平台的第一起执法行动。报道没有给出罚单的具体日期，也没有展开违规细节。罚款金额本身不算大，但第一起执法行动的信号更值得注意：牌照发出去之后，监管是会真的动手查的。\n\n还有一个细节值得留意。Cointelegraph 提到的是储备收益受到限制，The Block 强调的是储备要求和赎回义务，两份报道侧重点不同，指向的却是同一件事。我的判断是，监管不希望稳定币变成变相吸收存款、再把收益分给持有人的产品，同时要求发行方保留足够的储备和随时赎回的能力。\n\n和美国对比，两位监管者的节奏不一样。美国在赶一月十八日的法定截止日，先把牌照和豁免通道打开，给存量发行机构一个合法身份；英国则是把最终框架定下来，再用发行上限控住系统性风险。我的判断是，对跨境稳定币发行商来说，在一个市场拿牌、在另一个市场被限额，会成为未来几年的常态，发行和储备安排必须按辖区分开设计。同一套产品，在不同辖区可能要拆成不同的法人、不同的储备账户和不同的报告口径。\n\n第三条线在巴西。十二月十四日，Circle 在公司官网发布消息，宣布已向巴西中央银行提交虚拟资产服务提供商申请，也就是 VASP 申请，同时宣布在圣保罗设立新办公室。Circle 是美元稳定币 USDC 的发行商，在纽约证券交易所上市，它自称 USDC 是全球领先的受监管稳定币。\n\nVASP 这个词来自金融行动特别工作组，也就是 FATF 的标准。FATF 要求各国对虚拟资产服务提供商发牌或者注册，但形式各不相同。据一份十二月十日更新的行业指南梳理，迪拜发放 VASP 牌照；英国、英属维尔京群岛、萨尔瓦多和加拿大采用注册；欧盟在加密资产市场监管法规 MiCA 之下授权加密资产服务商；瑞士则要求 VASP 加入自律组织，接受反洗钱监督。也就是说，同样叫合规，各个市场发出的许可证，权限和门槛完全不同。对跨国发行商来说，每进一个市场，都得先弄清楚当地要的是牌照、注册还是别的形式。Circle 这次拿的是巴西央行哪一类授权，报道没有展开，审批需要多久，目前也没有公开的时间表。\n\n从 Circle 的新闻稿看，它把这次动作定位为深化在巴西的存在和对巴西的机构承诺，圣保罗办公室也一并宣布。我的判断是，申请和办公室一起宣布，传递的是长期经营的信号，而不是短期试探。还有一个细节，巴西央行收到的是虚拟资产服务提供商申请，但申请具体涵盖交易、转账还是托管，报道没有展开，只能等后续披露。\n\n影响面可以看两层。第一层是巴西本地的交易所和支付机构，它们将直接面对一个国际发行商的竞争；第二层是其他稳定币发行商，它们会观察 Circle 的这一步，再决定是否在主要新兴市场逐张拿牌。我的判断是，多拿一张牌照的意义，不只是市场准入，也是在和储备银行、合作银行打交道时，证明自己是受监管对手方的凭证，这在跨境业务里越来越重要。\n\n最后收一下。美国开闸，但只剩五周；英国开门，却加上了四百亿英镑的上限；Circle 把申请递到了巴西。再加上英国监管对 Coinbase 的首张罚单，三条线的共同点已经很清楚：牌照只是入场券，持牌之后每一步操作都在监管视野里。对合规和支付从业者来说，接下来真正要准备的不是跟进新闻，而是申请材料、储备安排和持续报告的能力。我的判断是，未来一年稳定币行业真正的瓶颈，不是产品和技术，而是牌照的数量和合规的容量。今天就到这里，我们明天见。",
+ "shownotes": "## 一句话摘要\n美国《GENIUS 法案》进入五周倒计时，联邦与英国监管同步给出稳定币规则安排，Circle 向巴西央行递交 VASP 申请。\n\n## 三条主线\n\n### 一、美国：稳定币牌照申请与临时豁免开闸\n- 据 Decrypt 12 月 14 日报道，OCC（美国货币监理署）当天（周一）开始接收稳定币发行机构牌照申请，并向存量发行机构提供临时豁免；距《GENIUS 法案》2027 年 1 月 18 日合规截止日约五周。\n- 据 Legal 500 12 月 11 日报道，FDIC（联邦存款保险公司）于 12 月 10 日发布合并最终规则，适用于受存款保险保障的州非成员银行和州储蓄协会，2027 年 1 月 18 日与法案同步生效。\n- 银行通过子公司发行支付稳定币（PPSI）须以信函向 FDIC 区域办公室申请：30 天内认定实质完整、120 天内裁决，逾期视为完整或获批；附加条件不得超出法案第四条；规则与 OCC 2026 年 10 月最终规则基本一致。\n\n### 二、英国：英镑稳定币最终框架保留 400 亿英镑上限\n- 12 月 15 日，The Block 报道英国央行最终框架保留 400 亿英镑发行上限，维持严格储备要求与赎回义务；Cointelegraph 同日报道上限折合约 513 亿美元，发行方可获央行流动性支持，但储备收益受限。\n- 背景：据 ACAMS 网站 12 月 12 日报道，FCA 对 Coinbase 罚款 350 万英镑（反洗钱缺陷），为该局针对加密平台的首起执法行动；报道未给出罚单日期与细节。\n\n### 三、Circle：向巴西央行提交 VASP 申请\n- 12 月 14 日 Circle 官网消息：已向巴西中央银行提交虚拟资产服务提供商（VASP）申请，并宣布圣保罗新办公室；Circle 为 USDC 发行商，纽交所上市。\n- 背景：FATF 要求各国对 VASP 发牌或注册，形式各异——迪拜发牌；英国、BVI、萨尔瓦多、加拿大采用注册；欧盟依 MiCA 授权；瑞士由 VASP 加入自律组织接受反洗钱监督。审批时间表未公开。\n\n## 信息来源\n- Decrypt — Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors — 2026-12-14 — https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors\n- Cointelegraph — US regulator kicks off stablecoin licensing under new federal rules — 2026-12-14 — https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules\n- Legal 500 — FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers — 2026-12-11 — https://www.legal500.com/intelligence/united-states/finance-and-banking/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers\n- The Block — Bank of England keeps £40 billion cap in final UK stablecoin framework — 2026-12-15 — https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499\n- Cointelegraph — Bank of England lays out final terms for sterling stablecoins — 2026-12-15 — https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins\n- ACAMS — FCA Fines Coinbase £3.5 Million for AML Failings — 2026-12-12 — https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings\n- Circle — VASP Application Submitted and New São Paulo Office Announced — 2026-12-14 — https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil\n- hartsiz.com — VASP license: VASP registration and licensing by country — 2026-12-10 — https://hartsiz.com/crypto/vasp-license",
+ "sources": [
+  {
+   "name": "Decrypt",
+   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+   "date": "2026-12-14",
+   "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors"
+  },
+  {
+   "name": "Cointelegraph",
+   "title": "US regulator kicks off stablecoin licensing under new federal rules",
+   "date": "2026-12-14",
+   "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules"
+  },
+  {
+   "name": "Legal 500",
+   "title": "FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers",
+   "date": "2026-12-11",
+   "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers"
+  },
+  {
+   "name": "The Block",
+   "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+   "date": "2026-12-15",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
+  },
+  {
+   "name": "Cointelegraph",
+   "title": "Bank of England lays out final terms for sterling stablecoins",
+   "date": "2026-12-15",
+   "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins"
+  },
+  {
+   "name": "ACAMS",
+   "title": "FCA Fines Coinbase £3.5 Million for AML Failings",
+   "date": "2026-12-12",
+   "url": "https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings"
+  },
+  {
+   "name": "Circle",
+   "title": "VASP Application Submitted and New São Paulo Office Announced",
+   "date": "2026-12-14",
+   "url": "https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil"
+  },
+  {
+   "name": "hartsiz.com",
+   "title": "VASP license: VASP registration and licensing by country",
+   "date": "2026-12-10",
+   "url": "https://hartsiz.com/crypto/vasp-license"
+  }
+ ],
+ "tags": [
+  "稳定币监管",
+  "GENIUS法案",
+  "VASP牌照"
+ ],
+ "confidence": "high",
+ "date": "2026-12-17",
+ "char_count": 2668,
+ "generated_at": "2026-12-16T20:02:19+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-17.mp3",
+ "duration_seconds": 620.6,
+ "duration_display": "10:20",
+ "bytes": 9930335,
+ "cover": "episodes/2026-12-17.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-17.html",
+ "episode_no": 16
+}
