@@ -1,0 +1,81 @@
+{
+ "title": "美国稳定币发行细则落定，英国反洗钱罚款翻倍",
+ "subtitle": "稳定币规则定稿，执法加码，发行方抢牌照",
+ "summary": "美国联邦存款保险公司敲定稳定币发行细则，英国反洗钱罚款翻倍，Circle 申请巴西虚拟资产服务牌照，三条线看加密合规从规则走向执行。",
+ "script": "今天是二零二六年十二月十八日，欢迎收听《小宇宙》。今天的三条线，分别是美国稳定币发行细则落地、英国反洗钱执法罚款翻倍，以及 Circle 在巴西申请虚拟资产服务牌照。这三条都不是单一罚单式的热闹，而是会改变合规动作的节点。简单说，规则在定稿，执法在加码，牌照在排队。\n\n先看美国。据法律媒体 Legal 500 十二月十一日报道，美国联邦存款保险公司，也就是 FDIC，在十二月十日发布了一项合并最终规则，用来落实 GENIUS 法案，适用对象是受存款保险的州非成员银行和州储蓄协会。这项规则和法案本身都将在二零二七年一月十八日生效。这里要强调，十二月的这份文件是最终规则，不是征求意见稿，所以时间表已经定下来了，不是还可以再讨论的草案。\n\n规则的核心，是给想通过子公司发行支付稳定币的银行定了一条审批路径。这类子公司被称为获准支付稳定币发行人。银行要向对应的 FDIC 区域办公室提交申请信。FDIC 有三十天时间认定申请材料基本完整，有一百二十天时间作出决定；如果错过其中任何一个期限，申请就视为材料完整，或者直接视为获批。规则还明确，附加条件不能超出 GENIUS 法案本身的要求。别把这份规则当成所有银行都适用，它的适用对象写得很清楚，是受存款保险的州非成员银行和州储蓄协会。说白了，银行不是自己直接发币，而是通过一家子公司来发，FDIC 管的是这家子公司能不能拿到许可、要满足什么审慎条件。\n\n除了审批流程，规则还覆盖审慎监管标准、托管要求、银行资本调整，以及存款保险方面的澄清。FDIC 总体上与货币监理署二零二六年十月的最终规则保持一致。另有律所的介绍把 GENIUS 法案下支付稳定币发行人的反洗钱和反恐融资合规重点，概括为交易监控、可疑活动报告，以及和储备有关的合规报告义务。换句话说，联邦层面围绕银行体系发行稳定币的规则拼图，正在逐步合拢。从十二月十日发布到一月十八日生效，中间只有一个多月，这个节奏也值得留意。当然，规则清楚不等于风险消失。银行政策研究所十二月十六日更新的一篇文章就指出，GENIUS 法案框架在消费者保护和金融稳定方面仍有四个根本性缺陷。\n\n我的判断是，这条规则最值得注意的不是门槛高低，而是把时间表写死了。三十天和一百二十天，加上逾期视为完整或视为获批，等于给申请人一个可预期的时间窗口，也给监管机构自己上了发条。对想进入支付稳定币业务的银行来说，现在要准备的不只是业务方案，还有能在三十天内被认定为基本完整的申请材料。素材没有说明这套规则对非银行发行人的影响，我们不做延伸。\n\n第二条线在英国。十二月十五日，英国政府网站发布了二零二五到二六年度反洗钱和反恐融资监管报告。报告前言说，政府启动了二零二六到二零二九年的经济犯罪计划，投入超过八亿英镑，一方面要利用公共和私营部门的能力，加强对洗钱、欺诈和腐败的应对，另一方面要让英国继续成为世界上最值得信赖的经商地之一，同时让犯罪分子和敌对方更难利用英国经济。报告还提到，已经推出改革，强化并简化二零一七年的反洗钱、反恐融资和资金转移法规。这是官方发布的年度报告，也是观察英国监管重点的一个窗口。要注意，这八亿英镑是经济犯罪计划的整体投入，不是单独给加密监管的预算。\n\n更具体的数字来自行业媒体。据金融机构新闻网站十二月十五日报道，英国财政部强调，二零二五到二六年度反洗钱执法罚款总额达到一亿两千八百万英镑，是上一年度五千九百五十万英镑的两倍多。这里要注意，这是年度执法统计，素材没有说明其中有多少直接来自加密业务，也没有按行业拆分，不能简单把它等同于加密罚单。\n\n另一个可以对照的案例是 Coinbase。据反洗钱认证协会网站十二月十七日报道，英国金融行为监管局对 Coinbase 开出三百五十万英镑罚单，原因是该公司多次违反向高风险客户提供服务的限制。报道没有说明这张罚单的具体开出日期，也没有披露更多违规细节。这里要区分机构：财政部强调的是年度执法统计，金融行为监管局是具体罚单的作出者，两者不是同一个主体。三百五十万英镑放在一亿两千八百万英镑的年度总额里只是一个零头，但它指向的违规类型很具体，就是向高风险客户提供服务。\n\n我的判断是，罚款总额达到上年的两倍多，传递的信号比单张罚单更强。它说明监管不只是在纸面上加要求，而是在用执法结果证明这些要求会被执行。报告把强化和简化放在一起讲，也说明监管不只是在加要求，还想把规则梳理得更清楚。高风险客户能不能接、怎么接，本来就是反洗钱工作里最难的取舍之一；对在英国展业或者想进入英国市场的加密企业来说，合规预算和客户风险分类不能再当成后台事项，这些都会是检查中很实在的问题。\n\n第三条线在巴西。十二月十四日，Circle 公司在圣保罗宣布，已经向巴西中央银行提交虚拟资产服务提供商牌照申请，同时宣布在圣保罗设立新办公室，用来支持当地不断增长的团队。Circle 是美元稳定币 USDC 的发行方，公司在纽约证券交易所上市；新闻稿还把 USDC 称为全球领先的受监管稳定币，这当然是公司自己的说法，我们照录，不代表监管认定。受理申请的是巴西中央银行，Circle 要拿的是虚拟资产服务提供商牌照，也就是在巴西作为受监管提供者服务客户的准入资格。\n\nCircle 在新闻稿里说，虚拟资产服务提供商牌照是在巴西作为受监管提供者服务客户的路径，反映了公司按照当地法规经营、与巴西监管机构和合作伙伴合作，把受监管、透明的数字美元基础设施带到巴西市场的承诺。公司没有在新闻稿里说明申请的提交日期，也没有说明审批需要多长时间。新闻稿的标题把这一步概括为深化在巴西的布局和对巴西的机构承诺。\n\n这里要强调，这是申请，不是牌照已经拿到。申请提交之后还要经过监管审查，素材没有披露审理时限，也没有说明如果获批，牌照会覆盖哪些具体业务。雅虎财经十二月十六日也以 Circle 申请巴西虚拟资产服务牌照为题作了报道。目前能确认的事实是，申请已经提交，圣保罗办公室已经宣布；素材中没有巴西中央银行的表态，目前只能以公司公告和媒体报道为准。对做合规和对外沟通的人来说，已申请和已持牌是两回事，不能混着说。\n\n我的判断是，Circle 的动作说明稳定币发行方正在把持牌经营当作进入主要市场的入场券。美国那边刚把银行子公司发行稳定币的审批流程定下来，巴西这边稳定币发行方直接去申请本地牌照，两条线指向同一个趋势：稳定币不再只是离岸发行和跨境流通的问题，而是要在各个市场回答监管准入的问题。对支付和稳定币公司来说，先确认牌照路径，再安排市场投入，可能会变成更常见的顺序。至于巴西牌照什么时候批、批下来能做什么，今天还没有答案。\n\n把三条线放在一起，我的判断是，加密合规的竞争点正在从规则文本转向执行能力。美国把稳定币发行审批写上了明确的时间表，英国用罚款数据展示执法强度，Circle 这样的发行方提前去主要市场申请牌照。对从业者来说，接下来要盯紧的是生效日、审批时限、执法口径，而不是新闻标题。\n\n最后补一条。据 Cointelegraph 十二月十七日报道，欧盟通过了第二十二轮对俄制裁方案，把与 A7 相关的加密支付网络列为目标，并禁止与吉尔吉斯斯坦境内的平台交易。制裁和牌照，正在从两个方向同时收紧加密通道。这里是《小宇宙》，明天见。",
+ "shownotes": "## 一句话摘要\n\n美国联邦存款保险公司敲定支付稳定币发行细则，英国年度反洗钱监管报告显示执法罚款翻倍，Circle 向巴西中央银行提交虚拟资产服务提供商牌照申请。三条线共同指向加密合规从规则文本走向执行与准入。\n\n## 主线一：FDIC 敲定 GENIUS 法案实施细则\n\n- 2026 年 12 月 10 日，美国联邦存款保险公司（FDIC）发布合并最终规则，适用于受存款保险的州非成员银行和州储蓄协会；规则与 GENIUS 法案均于 2027 年 1 月 18 日生效。\n- 银行若通过子公司发行支付稳定币，需向 FDIC 区域办公室提交申请；FDIC 有 30 天认定材料基本完整、120 天作出决定，逾期视为完整或获批；附加条件不得超出 GENIUS 法案要求。\n- 规则还覆盖审慎监管标准、托管要求、银行资本调整和存款保险澄清，并与货币监理署 2026 年 10 月最终规则总体一致。银行政策研究所 12 月 16 日更新的文章认为，GENIUS 法案框架在消费者保护和金融稳定方面仍有四个根本性缺陷。\n\n## 主线二：英国反洗钱执法罚款翻倍\n\n- 2026 年 12 月 15 日，英国政府发布 2025-26 年度反洗钱和反恐融资监管报告，提到 2026-29 年经济犯罪计划投入超过 8 亿英镑，并已推出强化和简化 2017 年反洗钱法规的改革。\n- 据金融机构新闻网站 12 月 15 日报道，英国财政部强调 2025-26 年度反洗钱执法罚款总额为 1.28 亿英镑，是上一年度 5950 万英镑的两倍多；该数字未按行业拆分。\n- 另据反洗钱认证协会网站 12 月 17 日报道，英国金融行为监管局因 Coinbase 多次违反向高风险客户提供服务的限制，对其罚款 350 万英镑；报道未说明罚单具体日期。\n\n## 主线三：Circle 申请巴西 VASP 牌照\n\n- 2026 年 12 月 14 日，Circle 宣布已向巴西中央银行提交虚拟资产服务提供商牌照申请，并在圣保罗设立新办公室，支持当地团队。\n- Circle 是美元稳定币 USDC 的发行方。新闻稿称该牌照是在巴西作为受监管提供者服务客户的路径，但未披露申请提交日期与审批时限。\n- 目前处于申请阶段，尚未获批；素材中没有巴西中央银行的表态。雅虎财经 12 月 16 日亦报道此事。\n\n## 其他提及\n\n- 据 Cointelegraph 12 月 17 日报道，欧盟通过第二十二轮对俄制裁方案，目标包括与 A7 相关的加密支付网络，并禁止与吉尔吉斯斯坦境内的平台交易。\n\n## 信息来源\n\n- Legal 500 — FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers — 2026-12-11 — https://www.legal500.com/intelligence/united-states/finance-and-banking/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers\n- GOV.UK — Anti-Money Laundering and Counter-Terrorist Financing Supervision Report 2025-26 — 2026-12-15 — https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2025-26/anti-money-laundering-and-counter-terrorist-financing-supervision-report-2025-26\n- Financial Institutions News — Treasury highlights doubled AML fines for 2025/26 — 2026-12-15 — https://www.financialinstitutionsnews.com/2026/12/15/treasury-highlights-doubled-aml-fines-for-2025-26\n- ACAMS — FCA Fines Coinbase £3.5 Million for AML Failings — 2026-12-17 — https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings\n- Circle — VASP Application Submitted and New Sǎo Paulo Office Announced — 2026-12-14 — https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil\n- Yahoo Finance — Circle applies for VASP licence in Brazil — 2026-12-16 — https://finance.yahoo.com/markets/crypto/articles/circle-applies-vasp-licence-brazil-130018209.html\n- Cointelegraph — EU adopts 22nd Russia sanctions package targeting crypto firms — 2026-12-17 — https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms\n- Bank Policy Institute — Unresolved Concerns — Built on Fault Lines: Four Sources of Instability in Stablecoins — 2026-12-16 — https://bpi.com/unresolved-concerns-built-on-fault-lines-four-sources-of-instability-in-stablecoins\n- IBL Law — Crypto KYC/AML Compliance Programs — 2026-12-11 — https://ibl.law/crypto-kyc-aml-compliance\n",
+ "sources": [
+  {
+   "name": "Legal 500",
+   "title": "FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers",
+   "date": "2026-12-11",
+   "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers"
+  },
+  {
+   "name": "GOV.UK",
+   "title": "Anti-Money Laundering and Counter-Terrorist Financing Supervision Report 2025-26",
+   "date": "2026-12-15",
+   "url": "https://www.gov.uk/government/publications/anti-money-laundering-and-countering-the-financing-of-terrorism-supervision-report-2025-26/anti-money-laundering-and-counter-terrorist-financing-supervision-report-2025-26"
+  },
+  {
+   "name": "Financial Institutions News",
+   "title": "Treasury highlights doubled AML fines for 2025/26",
+   "date": "2026-12-15",
+   "url": "https://www.financialinstitutionsnews.com/2026/12/15/treasury-highlights-doubled-aml-fines-for-2025-26"
+  },
+  {
+   "name": "ACAMS",
+   "title": "FCA Fines Coinbase £3.5 Million for AML Failings",
+   "date": "2026-12-17",
+   "url": "https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings"
+  },
+  {
+   "name": "Circle",
+   "title": "VASP Application Submitted and New Sǎo Paulo Office Announced",
+   "date": "2026-12-14",
+   "url": "https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Circle applies for VASP licence in Brazil",
+   "date": "2026-12-16",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/circle-applies-vasp-licence-brazil-130018209.html"
+  },
+  {
+   "name": "Cointelegraph",
+   "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "date": "2026-12-17",
+   "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms"
+  },
+  {
+   "name": "Bank Policy Institute",
+   "title": "Unresolved Concerns — Built on Fault Lines: Four Sources of Instability in Stablecoins",
+   "date": "2026-12-16",
+   "url": "https://bpi.com/unresolved-concerns-built-on-fault-lines-four-sources-of-instability-in-stablecoins"
+  },
+  {
+   "name": "IBL Law",
+   "title": "Crypto KYC/AML Compliance Programs",
+   "date": "2026-12-11",
+   "url": "https://ibl.law/crypto-kyc-aml-compliance"
+  }
+ ],
+ "tags": [
+  "稳定币监管",
+  "反洗钱",
+  "VASP 牌照",
+  "跨境合规"
+ ],
+ "confidence": "medium",
+ "date": "2026-12-18",
+ "char_count": 2560,
+ "generated_at": "2026-12-17T23:08:28+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-18.mp3",
+ "duration_seconds": 587.0,
+ "duration_display": "9:47",
+ "bytes": 9392003,
+ "cover": "episodes/2026-12-18.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-18.html",
+ "episode_no": 17
+}
