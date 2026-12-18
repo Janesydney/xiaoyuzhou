@@ -1,0 +1,76 @@
+{
+ "title": "布洛克接近十亿美元和解，稳定币牌照申请窗口开放",
+ "subtitle": "一张大罚单，一扇牌照窗口，一条犯罪主通道",
+ "summary": "布洛克以接近十亿美元和解，了结反洗钱指控；美国货币监理署开放稳定币牌照申请窗口，新法明年一月十八日生效；欧洲刑警组织警告，犯罪资金正在向泰达币集中。",
+ "script": "今天是二〇二六年十二月十九日，星期六，欢迎收听《小宇宙》。今天的三条线，其实都指向同一件事：稳定币正在被同时监管起来，既要有牌照，也要承担反洗钱责任。第一条，美国司法部让布洛克公司拿出九亿六千四百万美元，为现金应用的反洗钱失职买单。第二条，美国货币监理署开放了稳定币牌照的申请窗口，配套法律明年一月十八日生效。第三条，欧洲刑警组织发布年度威胁评估，说犯罪资金正在向泰达币集中。三件事发生在同一周，彼此并不孤立。我们先从罚单说起。\n\n十二月十七日和十八日，多家媒体报道了同一件事：布洛克公司与美国司法部达成和解，同意支付九亿六千四百万美元，媒体换算下来接近十亿美元，里面既包括罚款，也包括没收的利润。布洛克是现金应用的母公司，手里还有一套面向商户的收单系统。钱多当然扎眼，但真正值得琢磨的是检方用的词。按照报道，联邦检方的指控是，公司高管故意放松了反洗钱政策，目的就是做高销售额、做多开户数量。检方还专门提到比特币：布洛克明明知道犯罪分子在利用平台，却没有充分处理比特币交易带来的洗钱风险，而这些比特币交易，就发生在现金应用里。这就不是普通的合规纰漏了。系统漏报、模型失灵，通常还能解释成能力和资源问题；而故意为了增长去放松，在合规语言里几乎是最重的一种定性，因为它直接落到管理层的决策动机上。对合规从业者来说，这个案子有三件事值得对照：决定是谁做的，目的是什么，知道风险之后有没有动作。指控把三点都点到了。报道集中在十二月十七日和十八日，离年底只剩不到两周，执法节奏并没有因为假期放慢。对谁有约束？最直接的是现金应用和它背后的布洛克，账户层面会不会有变化，报道没有展开，和解的具体条款，比如要不要接受独立监督、要不要补做回溯审查，目前报道也没有说，只能等后续文件。对现金应用的用户来说，最实际的问题可能是平台会不会收紧比特币相关功能，目前没有任何报道给出答案。更远一层，是所有像布洛克这样，既做支付、又碰加密资产，还受多个部门同时注视的金融科技公司。支付和加密的边界这两年越来越模糊，一家公司可能同时是支付机构、比特币交易入口和商户服务商，每多一条业务线，就多一套反洗钱义务，但增长指标不会自动为这些义务让路。以前大家算的是合规要花多少钱，这一次的账单说明，另一边的数字可能是九亿多美元。我的判断是，这个案子的示范意义在于，它把反洗钱失职从成本问题变成了责任问题，董事会以后审增长方案，恐怕得把反洗钱团队的意见放进同一张表里。这是今天的第一条线。\n\n第二条线看华盛顿。十二月十四日，星期一，美国货币监理署署长乔纳森·古尔德宣布，开放稳定币发行机构的牌照申请窗口。据加密媒体报道，这一安排让发行机构在假期前进入赶工状态。为什么是现在？因为二〇二五年七月签署成法的《GENIUS 法案》，也就是通常说的天才法案，将在二〇二七年一月十八日正式生效。这部法律给美国的稳定币建立了一套新的、全面的联邦框架，发行、准入这些最基本的问题都要在里面找答案，具体细则则由各家监管机构在过去一年里分头准备。货币监理署就是国会指定的主要监管机构之一。就在同一天，另一家监管机构也有动作：据行业媒体十二月十四日报道，联邦存款保险公司董事会通过了实施这部法律的最终规则，给它监管的银行开了一条路，可以通过子公司发行支付稳定币；规则同时写明了申请成为发行机构的流程，以及获批之后要满足的审慎标准。这里要说清楚一个区别：货币监理署管的是牌照申请，联邦存款保险公司管的是它自己监管的银行怎么进场，两家不是一回事，但方向一致。两家机构在同一天释放信号，说明联邦层面的实施工作已经进入最后阶段。对谁有约束？想在美国做支付稳定币发行的银行和机构。时间点也很清楚：窗口现在打开，法律明年一月十八日生效，留给准备材料的时间只有一个月出头，中间还夹着圣诞和新年。真正的压力不只在条文，也在节奏：窗口开着，但假期里律师、审计和合作银行都在放假，实际能用的工作日比日历上少得多。具体要交哪些材料、审慎标准里的具体数字，目前公开报道没有展开，这里不做猜测。据律师事务所的解读，二〇二七年美国将进入稳定币发行的新阶段。我的判断是，牌照窗口的意义不只是多了一个审批通道，而是把稳定币发行从谁都能试试，变成谁能进名单；明年开始，合规能力会直接决定一家机构能不能发币。这是今天的第二条线。\n\n第三条线在欧洲。十二月十六日，欧洲刑警组织发布了年度《欧洲金融与经济犯罪威胁评估》，一份四十八页的报告。核心结论是，洗钱网络现在用稳定币来结算交易、存放犯罪资金，主要是泰达公司发行的美元稳定币，也就是大家常说的泰达币。报告把这个变化称为自二〇二四年以来犯罪金融领域最重要的转变之一。在它支持的部分案件里，涉案网络转移的泰达币价值高达数十亿美元，而且主要发生在波场链上。对比一下更有意思：二〇二四年，同样是这家机构的网络犯罪报告，点名的还是比特币。报告还给交易所和支付公司点了三个入口：虚拟银行账户，用盗用身份开设的交易所账户，以及点对点转账。为什么这三个入口危险？道理不复杂：虚拟银行账户隔了一层，盗用身份开的户让姓名失去意义，点对点转账又绕开了平台之间的信息传递，三者叠加，资金的真实发起人就藏起来了。这三样东西，恰好都落在现有反洗钱流程最薄弱的环节上：开户时的身份核验，虚拟账户的实际归属，还有平台自己撮合的点对点交易。报告另外提了一类新兴工具，就是接受加密资产的部分网络赌博平台，它们能帮人切断入金和出金之间的联系，特点是离岸、没有牌照、不透明；报告还引用了库拉索流出的数据。对谁有约束？表面上这份报告没有法律约束力，但它是欧盟执法机构每年给监管和行业看的风险地图，银行和交易所的合规部门基本都会照着它调阈值、调规则。对交易所和支付公司来说，这份报告的用处不在结论，而在入口清单，它把执法视角看到的风险点，直接翻译成了合规流程里可以逐项检查的内容。我的判断是，稳定币成了主通道，意味着链上分析的重点要从比特币转向稳定币和波场链，而报告点名的三个入口，每一项都该在明年的风险评估里单独列出来。这里再补一句我的看法：稳定币的账本是公开的，这既是犯罪分子选它的代价，也是执法者的机会，前提是分析工具跟得上。这是今天的第三条线。\n\n三条线放在一起看，图景其实很完整。布洛克的九亿六千四百万美元说明，当反洗钱失职被认定是故意，代价就是接近十亿美元级别；货币监理署的牌照窗口和联邦存款保险公司的最终规则说明，美国明年一月十八日之后，合规能力会变成稳定币行业的准入门票；欧洲刑警组织的报告则提醒，牌照不等于干净，稳定币正在成为犯罪资金的主要通道。牌照和罚单，其实是一枚硬币的两面，一边告诉你谁能做，一边告诉你做不好会怎样。这一周值得记下的不是三个孤立的头条，而是一条清晰的时间线：规则在生效，名单在收口，执法在加码。我的判断是，二〇二七年稳定币行业的竞争，不只比谁能拿到牌照，更比谁能把开户、虚拟账户和点对点转账这几道口子守住。牌照在前面开门，罚单在后面关门，中间留下来的空间，就是合规从业者接下来一年的工作。今天就聊到这里，我们明天见。",
+ "shownotes": "## 一句话摘要\n\n美国对布洛克开出九亿六千四百万美元反洗钱罚单，同周开放稳定币牌照申请窗口；欧洲刑警组织警告犯罪资金正向泰达币集中。\n\n## 三条主线\n\n### 1. 布洛克近十亿美元和解，反洗钱失职被定性为「故意」\n\n- 据 ABC News、The Block、Cointelegraph 等于 2026 年 12 月 17–18 日报道，Cash App 与 Square 母公司 Block Inc. 同意支付 9.64 亿美元（近 10 亿美元）罚款及没收利润，了结美国司法部指控。\n- 检方称公司高管「故意」放松反洗钱政策以推高销售额与开户量；并称 Block 明知犯罪分子在利用平台，仍未充分处理比特币交易带来的洗钱风险。\n- 影响对象：既做支付又涉加密资产的金融科技公司。合规失职从成本问题上升为管理层责任问题。和解具体条款及对用户的影响尚未披露。\n\n### 2. OCC 开放稳定币牌照窗口，GENIUS Act 下月生效\n\n- 2026 年 12 月 14 日（周一），美国货币监理署（OCC）署长 Jonathan Gould 宣布开放稳定币发行机构牌照申请窗口，令发行机构在假期前赶工。\n- GENIUS Act 于 2025 年 7 月 18 日签署成法，2027 年 1 月 18 日生效，建立联邦层面稳定币监管框架；OCC 是国会指定的主要监管机构之一。\n- 同日，据 fintech.global 12 月 14 日报道，FDIC 董事会通过实施该法的最终规则：受其监管的银行可通过子公司发行支付稳定币，规则写明申请流程与审慎标准。\n- 影响对象：拟在美发行支付稳定币的银行与机构。申请材料要求与审慎标准具体数字公开报道未展开。\n\n### 3. 欧洲刑警组织：洗钱网络转向稳定币，主要是 USDT\n\n- 2026 年 12 月 16 日发布年度《欧洲金融与经济犯罪威胁评估》（48 页）：洗钱网络用稳定币结算交易、存放犯罪资金，主要是 Tether 的 USDT，多发生于 Tron 链，部分案件金额达数十亿美元。\n- 报告称此为 2024 年以来犯罪金融领域最重要转变之一；2024 年该机构网络犯罪报告点名的是比特币。\n- 点名入口：虚拟 IBAN、以盗用身份开设的交易所账户、P2P 转账；另提及接受加密资产的在线赌博平台及库拉索泄露数据。\n\n## 信息来源\n\n- ABC News — Cash App operator Block Inc. fined nearly $1B for ignoring money laundering policies — 2026-12-18 — https://abcnews.com/Technology/wireStory/cash-app-operator-block-fined-1b-willfully-ignoring-139020637\n- The Block — Jack Dorsey's Block to pay $964 million to settle DOJ anti-money laundering charges — 2026-12-18 — https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074\n- Cointelegraph — Block agrees to $964M penalty over Cash App anti-money laundering failures — 2026-12-18 — https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures\n- MENAFN — Block Settles $964M Penalty For Cash App AML Compliance Failures — 2026-12-17 — https://menafn.com/1112135474/Block-Settles-964M-Penalty-For-Cash-App-AML-Compliance-Failures\n- The Block — OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers — 2026-12-14 — https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353\n- Seyfarth Shaw LLP — Stablecoin Issuance Officially Greenlit in the United States — 2026-12-16 — https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html\n- fintech.global — FDIC final rule opens stablecoin door for US banks — 2026-12-14 — https://fintech.global/2026/12/14/fdic-final-rule-opens-stablecoin-door-for-us-banks\n- Finance Magnates — Europol Says Money Launderers Now Lean on Tether's Stablecoin — 2026-12-17 — https://www.financemagnates.com/cryptocurrency/regulation/europol-says-money-launderers-now-lean-on-tethers-stablecoin\n- next.io — Europol cites Curaçao leaks in warning over money laundering — 2026-12-16 — https://next.io/news/news/europol-cites-curacao-leaks-crypto-money-laundering",
+ "sources": [
+  {
+   "name": "ABC News",
+   "title": "Cash App operator Block Inc. fined nearly $1B for ignoring money laundering policies",
+   "date": "2026-12-18",
+   "url": "https://abcnews.com/Technology/wireStory/cash-app-operator-block-fined-1b-willfully-ignoring-139020637"
+  },
+  {
+   "name": "The Block",
+   "title": "Jack Dorsey's Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "date": "2026-12-18",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+  },
+  {
+   "name": "Cointelegraph",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "date": "2026-12-18",
+   "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures"
+  },
+  {
+   "name": "The Block",
+   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "date": "2026-12-14",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+  },
+  {
+   "name": "Seyfarth Shaw LLP",
+   "title": "Stablecoin Issuance Officially Greenlit in the United States",
+   "date": "2026-12-16",
+   "url": "https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html"
+  },
+  {
+   "name": "fintech.global",
+   "title": "FDIC final rule opens stablecoin door for US banks",
+   "date": "2026-12-14",
+   "url": "https://fintech.global/2026/12/14/fdic-final-rule-opens-stablecoin-door-for-us-banks"
+  },
+  {
+   "name": "Finance Magnates",
+   "title": "Europol Says Money Launderers Now Lean on Tether's Stablecoin",
+   "date": "2026-12-17",
+   "url": "https://www.financemagnates.com/cryptocurrency/regulation/europol-says-money-launderers-now-lean-on-tethers-stablecoin"
+  },
+  {
+   "name": "next.io",
+   "title": "Europol cites Curaçao leaks in warning over money laundering",
+   "date": "2026-12-16",
+   "url": "https://next.io/news/news/europol-cites-curacao-leaks-crypto-money-laundering"
+  }
+ ],
+ "tags": [
+  "反洗钱",
+  "稳定币",
+  "GENIUS Act",
+  "执法处罚",
+  "欧洲刑警组织"
+ ],
+ "confidence": "medium",
+ "date": "2026-12-19",
+ "char_count": 2614,
+ "generated_at": "2026-12-18T22:23:15+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-19.mp3",
+ "duration_seconds": 583.7,
+ "duration_display": "9:43",
+ "bytes": 9340176,
+ "cover": "episodes/2026-12-19.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-19.html",
+ "episode_no": 18
+}

@@ -10,7 +10,7 @@
   <description>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</description>
   <language>zh-cn</language>
   <copyright>© 2026 Web2.5_Compliance</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:00:00 +0000</lastBuildDate>
   <itunes:author>Web2.5_Compliance</itunes:author>
   <itunes:subtitle>稳定币、跨境支付与反洗钱的每日监管解读</itunes:subtitle>
   <itunes:summary>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</itunes:summary>
@@ -20,6 +20,53 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>no</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>布洛克接近十亿美元和解，稳定币牌照申请窗口开放</title>
+    <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-19.html</link>
+    <guid isPermaLink="false">xiaoyuzhou-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
+    <description>布洛克以接近十亿美元和解，了结反洗钱指控；美国货币监理署开放稳定币牌照申请窗口，新法明年一月十八日生效；欧洲刑警组织警告，犯罪资金正在向泰达币集中。</description>
+    <content:encoded><![CDATA[<h3>一句话摘要</h3>
+<p>美国对布洛克开出九亿六千四百万美元反洗钱罚单，同周开放稳定币牌照申请窗口；欧洲刑警组织警告犯罪资金正向泰达币集中。</p>
+<h3>三条主线</h3>
+<h4>1. 布洛克近十亿美元和解，反洗钱失职被定性为「故意」</h4>
+<ul>
+<li>据 ABC News、The Block、Cointelegraph 等于 2026 年 12 月 17–18 日报道，Cash App 与 Square 母公司 Block Inc. 同意支付 9.64 亿美元（近 10 亿美元）罚款及没收利润，了结美国司法部指控。</li>
+<li>检方称公司高管「故意」放松反洗钱政策以推高销售额与开户量；并称 Block 明知犯罪分子在利用平台，仍未充分处理比特币交易带来的洗钱风险。</li>
+<li>影响对象：既做支付又涉加密资产的金融科技公司。合规失职从成本问题上升为管理层责任问题。和解具体条款及对用户的影响尚未披露。</li>
+</ul>
+<h4>2. OCC 开放稳定币牌照窗口，GENIUS Act 下月生效</h4>
+<ul>
+<li>2026 年 12 月 14 日（周一），美国货币监理署（OCC）署长 Jonathan Gould 宣布开放稳定币发行机构牌照申请窗口，令发行机构在假期前赶工。</li>
+<li>GENIUS Act 于 2025 年 7 月 18 日签署成法，2027 年 1 月 18 日生效，建立联邦层面稳定币监管框架；OCC 是国会指定的主要监管机构之一。</li>
+<li>同日，据 fintech.global 12 月 14 日报道，FDIC 董事会通过实施该法的最终规则：受其监管的银行可通过子公司发行支付稳定币，规则写明申请流程与审慎标准。</li>
+<li>影响对象：拟在美发行支付稳定币的银行与机构。申请材料要求与审慎标准具体数字公开报道未展开。</li>
+</ul>
+<h4>3. 欧洲刑警组织：洗钱网络转向稳定币，主要是 USDT</h4>
+<ul>
+<li>2026 年 12 月 16 日发布年度《欧洲金融与经济犯罪威胁评估》（48 页）：洗钱网络用稳定币结算交易、存放犯罪资金，主要是 Tether 的 USDT，多发生于 Tron 链，部分案件金额达数十亿美元。</li>
+<li>报告称此为 2024 年以来犯罪金融领域最重要转变之一；2024 年该机构网络犯罪报告点名的是比特币。</li>
+<li>点名入口：虚拟 IBAN、以盗用身份开设的交易所账户、P2P 转账；另提及接受加密资产的在线赌博平台及库拉索泄露数据。</li>
+</ul>
+<h3>信息来源</h3>
+<ul>
+<li>ABC News — Cash App operator Block Inc. fined nearly $1B for ignoring money laundering policies — 2026-12-18 — <a href="https://abcnews.com/Technology/wireStory/cash-app-operator-block-fined-1b-willfully-ignoring-139020637">https://abcnews.com/Technology/wireStory/cash-app-operator-block-fined-1b-willfully-ignoring-139020637</a></li>
+<li>The Block — Jack Dorsey&#x27;s Block to pay $964 million to settle DOJ anti-money laundering charges — 2026-12-18 — <a href="https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074">https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074</a></li>
+<li>Cointelegraph — Block agrees to $964M penalty over Cash App anti-money laundering failures — 2026-12-18 — <a href="https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures">https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures</a></li>
+<li>MENAFN — Block Settles $964M Penalty For Cash App AML Compliance Failures — 2026-12-17 — <a href="https://menafn.com/1112135474/Block-Settles-964M-Penalty-For-Cash-App-AML-Compliance-Failures">https://menafn.com/1112135474/Block-Settles-964M-Penalty-For-Cash-App-AML-Compliance-Failures</a></li>
+<li>The Block — OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers — 2026-12-14 — <a href="https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353">https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353</a></li>
+<li>Seyfarth Shaw LLP — Stablecoin Issuance Officially Greenlit in the United States — 2026-12-16 — <a href="https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html">https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html</a></li>
+<li>fintech.global — FDIC final rule opens stablecoin door for US banks — 2026-12-14 — <a href="https://fintech.global/2026/12/14/fdic-final-rule-opens-stablecoin-door-for-us-banks">https://fintech.global/2026/12/14/fdic-final-rule-opens-stablecoin-door-for-us-banks</a></li>
+<li>Finance Magnates — Europol Says Money Launderers Now Lean on Tether&#x27;s Stablecoin — 2026-12-17 — <a href="https://www.financemagnates.com/cryptocurrency/regulation/europol-says-money-launderers-now-lean-on-tethers-stablecoin">https://www.financemagnates.com/cryptocurrency/regulation/europol-says-money-launderers-now-lean-on-tethers-stablecoin</a></li>
+<li>next.io — Europol cites Curaçao leaks in warning over money laundering — 2026-12-16 — <a href="https://next.io/news/news/europol-cites-curacao-leaks-crypto-money-laundering">https://next.io/news/news/europol-cites-curacao-leaks-crypto-money-laundering</a></li>
+</ul>]]></content:encoded>
+    <enclosure url="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-19.mp3" length="9340176" type="audio/mpeg"/>
+    <itunes:duration>583.7</itunes:duration>
+    <itunes:author>Web2.5_Compliance</itunes:author>
+    <itunes:summary>布洛克以接近十亿美元和解，了结反洗钱指控；美国货币监理署开放稳定币牌照申请窗口，新法明年一月十八日生效；欧洲刑警组织警告，犯罪资金正在向泰达币集中。</itunes:summary>
+    <itunes:image href="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-19.png"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>美国稳定币发行细则落定，英国反洗钱罚款翻倍</title>
     <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-18.html</link>
