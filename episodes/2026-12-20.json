@@ -1,0 +1,70 @@
+{
+ "title": "九亿六千万美元罚单：合规不再看打勾",
+ "subtitle": "Block 认罚逾九亿六千万美元，合规进入看效果的时代",
+ "summary": "美国司法部对 Block 开出逾九亿六千万美元罚单，英国 FCA 首罚加密平台 Coinbase 关联公司，FATF 发布关键原则要终结打勾式合规。",
+ "script": "今天是二零二六年十二月二十日，星期日，欢迎收听小宇宙。今天的三条线，指向同一个方向：合规不再看打勾。所谓打勾式合规，就是表格填满、流程走完，但风险并没有降下来。先看美国，司法部对移动支付平台 Block 开出超过九亿六千万美元的罚单，指控它没有维持有效的反洗钱程序。再看英国，金融行为监管局第一次对加密平台采取执法行动，罚的是 Coinbase 的英国关联公司，三百五十万英镑，原因是它反复违反高风险客户的准入限制。最后看规则，金融行动特别工作组发布关键原则，明确要用针对最严重威胁的工作，取代没有效果的打勾式合规。三条线一条在美国，一条在英国，一条在全球，但问的是同一个问题：你的合规到底有没有用。\n\n先看美国。十二月十七日，美国司法部宣布，移动支付平台 Cash App 的运营方 Block 公司，也就是以前的 Square，承认刑事违反银行保密法。检方的说法是，Block 明知故犯，没有维持一套足以防止 Cash App 被用于洗钱的有效反洗钱程序，而这些违规让不法分子在平台上进行了大范围的非法活动。司法部在新闻稿里把 Cash App 称为全球最大的移动支付平台之一。处理方式是三年暂缓起诉协议：检方暂停起诉，Block 在这三年里全面整改合规。这类协议的一般逻辑是，整改到位就不再起诉，整改不到位，检方可以恢复追究。罚单总额超过九亿六千四百万美元，其中两亿美元是刑事罚金，七亿六千四百多万美元是没收金额，报道还说总额里包含了对之前已缴罚款的抵扣。据美国媒体报道，涉案行为发生在二零一九年十一月到二零二三年三月之间，控制失效持续了多年，包括它的比特币业务。报道点出的失效环节有两个：账户验证和交易监控。还有一个数字值得记住，大约四亿两千四百万美元的比特币点对点交易量，流经了已经中止或关闭的账户。另据加密媒体报道，Block 正在申请联邦银行牌照，方向是比特币托管和稳定币结算，目前公开报道没有说明整改和牌照申请之间是否有关联。我的判断是，这个案子的看点不在金额，而在定性。检方用的词是明知故犯和未能维持有效程序，追的是程序有没有真正运转，而不是有没有程序。看这类案子，我习惯看三点：罚多少、定性是什么、整改期多长，这三样它都齐了。对支付和钱包公司来说，被点名的账户验证和交易监控，就是监管眼里程序有没有效的两个落点。对正在做反洗钱自查的机构来说，这个案子值得对照的也是这两点：账户验证是不是只在开户时做一次，交易监控是不是覆盖了比特币这类业务。三年暂缓起诉期，本质上是一段被盯着整改的缓冲期，合规团队接下来三年的工作会被放在放大镜下。和解之后，Block 对高风险账户的清理和补做客户身份核实，可能比罚单本身更快地改变普通用户的体验，这一点值得继续观察。\n\n第二条线在英国。据反洗钱专业机构 ACAMS 官网十二月十七日报道，英国金融行为监管局本周四宣布，对 Coinbase 的英国关联公司 CB Payments Limited 罚款三百五十万英镑，理由是它反复违反关于向高风险客户提供服务的限制。报道特别指出，这是金融行为监管局第一次对加密货币平台采取执法行动，第一次这三个字，比三百五十万英镑这个数字更值得记住。这里要把主体说清楚。Coinbase 是美国交易量最大的虚拟资产交易所，而这家被罚的公司是它的英国分支，本身并不为客户促成加密货币交易，角色是网关，也就是 Coinbase 集团内其他实体的客户，通过它来交易数字代币。换句话说，被罚的不是交易所本体，而是集团面向英国市场和英国监管的那道门。把客户入口和交易环节分给不同实体，是大型集团常见的安排，但监管这次把责任落回了入口这一端。问题要追溯到二零二零年十月。当时监管局就它反洗钱系统和控制的薄弱环节，进行了密集沟通，随后双方达成一份自愿要求：在完成整改之前，公司不得接纳新的高风险客户，报道举的例子是位于反洗钱制度薄弱国家的个人。据报道，它反复违反了这份限制，于是有了这张罚单。另外值得注意的是，这次执法的依据是一份二零二零年签下的自愿要求，也就是说，监管手里不一定需要新的规则，一份旧承诺的执行情况就足以开出罚单。从二零二零年十月到本周，六年多时间，限制一直挂在那里，罚单才落地，报道没有就此展开更多细节。我的判断是，这个案子给多实体架构的加密集团提了个醒：集团可以用不同实体分担业务，但不能分担责任。哪家实体接触客户、做准入、当网关，那道门就是它的责任。集团内部分工越细，监管越会问清楚每一家实体各自负责哪一段客户关系。对在多国持牌的交易所来说，英国这张罚单的信号是，监管会沿着客户路径去找责任主体，而不是只看牌照挂在谁名下。如果你是负责集团合规的人，下一步值得检查的，是各实体之间的高风险客户名单和准入权限，有没有在系统里真正打通。\n\n第三条线回到规则本身。据金融科技行业媒体十二月十四日报道，金融行动特别工作组发布了一套关键原则，目标是让基于风险的方法在实践里真正起作用。报道说，目的是用针对反洗钱、反恐怖融资和反扩散融资领域最严重威胁的工作，取代没有效果的打勾式合规。通俗讲，基于风险就是资源跟着风险走，这句话工作组强调了很多年，这次的落点是让它从口号变成可以检查的实践。这套原则来自工作组第一次战略对话，对话十二月一日到二日在得克萨斯州达拉斯举行，超过九十位高级代表参加，分别来自监管机构、金融情报机构、政策制定机构、银行、其他金融机构和公民社会。需要说明的是，目前公开报道只讲了原则的方向和对话的规模，没有展开具体条款，所以哪些操作层面的要求会调整，目前尚未明确，后续要看工作组公布的完整文本。同一周，工作组还发布了墨西哥的互评估报告，评估方法是看十一项直接目标，成效评级分成高、较高、中等、低四档，这类互评估，正是把原则转化成各成员国压力的通道。另有一家法律行业媒体的分析提到，今年九月，工作组发布过一份关于游戏和博彩领域洗钱风险的报告，提出的问题是，一个数字平台从什么时候开始，在做法律已经监管的职能；报道还提到，南非储备银行正在转向按支付机构实际做什么来监管，而不是按它属于哪类机构来监管。我的判断是，把这些和前面两张罚单放在一起看，三条线其实是同一条。标准制定者在改评价口径，执法者在用罚单给这个口径做注脚。过去监管问的是你有没有反洗钱程序、有没有做客户尽职调查；现在问的是你的程序有没有按风险分配资源、有没有拦下该拦的交易。对合规从业者，这意味着汇报方式也要变：少讲覆盖率和培训人次，多讲风险排序、警报质量和拦截结果，并且拿得出数据。如果监管真的按结果评价，那么能证明结果的记录，比如风险评估为什么这样排序、警报为什么关闭，价值会上升。对银行和支付机构，和高风险客户打交道的决策依据，也要从有没有表格，变成有没有证据。\n\n最后给一句判断。今天的三条线，一条来自全球标准制定者，两条来自美国和英国的执法者，方向一致：形式合规的窗口正在收窄。Block 的九亿六千多万美元和 Coinbase 关联公司的三百五十万英镑，金额差了不止一个数量级，但逻辑相同，都是有没有按风险配置资源，有没有真的拦住坏人。对从业者，我的建议是把合规预算和人力往高风险客户、高风险交易上挪，并且留下能证明效果的数据，因为接下来监管看的，是结果。如果要用一句话概括今天的节目，监管开始为效果买单，而不是为流程买单。以上事实都来自公开报道和官方新闻稿，具体以监管文件为准。明天见。",
+ "shownotes": "# 小宇宙 · 2026-12-20\n\n**一句话摘要**：合规评价从「有没有程序」转向「程序有没有效」——Block 认罚逾 9.64 亿美元，FCA 首罚加密平台，FATF 发布关键原则要终结打勾式合规。\n\n## 三条主线\n\n### 一、Block 与 Cash App：逾 9.64 亿美元罚单，三年暂缓起诉\n- 2026-12-17，美国司法部宣布 Block（原 Square，Cash App 运营方）承认明知故犯未维持有效反洗钱程序，违反《银行保密法》，进入三年暂缓起诉协议。\n- 总额逾 9.64 亿美元：2 亿美元刑事罚金 + 约 7.644 亿美元没收（报道称含此前已缴罚款抵扣）。\n- 涉案行为期间 2019-11 至 2023-03；失效点：账户验证、交易监控；约 4.24 亿美元 P2P 比特币交易量流经已中止或关闭账户。\n- Block 正申请联邦银行牌照，方向为比特币托管与稳定币结算。\n\n### 二、FCA 首罚加密平台：Coinbase 英国关联公司 CB Payments 被罚 350 万英镑\n- 2026-12-17 报道：FCA 首次对加密货币平台采取执法行动，罚 CBPL 350 万英镑，理由为反复违反高风险客户服务限制。\n- CBPL 是 Coinbase 集团的英国网关，本身不促成加密交易；2020-10 与 FCA 达成「自愿要求」，整改完成前不得接纳新高风险客户（如位于反洗钱制度薄弱国家的个人），其后反复违反。\n- Coinbase 为按交易量计美国最大的虚拟资产交易所。\n\n### 三、FATF 关键原则：终结「打勾式合规」\n- 2026-12-14 报道：FATF 发布 Key Principles，目标是让风险为本方法真正落地，以针对最严重威胁的反洗钱、反恐怖融资、反扩散融资工作取代无效打勾式合规。\n- 源自首次 FATF 战略对话（2026-12-01 至 02，得克萨斯州达拉斯），90 多位高级代表来自监管机构、金融情报机构、政策制定机构、银行、其他金融机构与公民社会。\n- 具体条款尚未公开；同周发布墨西哥互评估报告（11 项直接目标，高/较高/中等/低四档）；2026-09 曾发布游戏与博彩领域洗钱风险报告；南非储备银行转向按支付机构实际活动监管。\n\n## 信息来源\n- U.S. Department of Justice — Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App — 2026-12-17 — https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted\n- MENAFN — Block To Pay $964M Penalty After Cash App AML Compliance Failures — 2026-12-17 — https://menafn.com/1112135422/Block-To-Pay-964M-Penalty-After-Cash-App-AML-Compliance-Failures\n- The Cryptonomist — Block Cash App Settlement Prompts $964M Penalties and Compliance Overhaul — 2026-12-18 — https://en.cryptonomist.ch/2026/12/18/block-cash-app-settlement\n- ACAMS — FCA Fines Coinbase £3.5 Million for AML Failings — 2026-12-17 — https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings\n- fintech.global — FATF moves to end box-ticking AML compliance — 2026-12-14 — https://fintech.global/2026/12/14/fatf-moves-to-end-box-ticking-aml-compliance\n- FATF — FATF/GAFILAT Mutual Evaluation Report of Mexico 2026 — 2026-12-17 — https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html\n- Legal 500 — Grand Theft AML: Why The FATF Is Watching Gaming Platforms — 2026-12-13 — https://www.legal500.com/intelligence/south-africa/finance-and-banking/grand-theft-aml-why-the-fatf-is-watching-gaming-platforms\n\n注：Block 罚单以美国司法部新闻稿为准；FCA 罚单细节来自 ACAMS 报道；FATF 原则内容来自 fintech.global 报道，具体条款尚未公开。",
+ "sources": [
+  {
+   "name": "U.S. Department of Justice",
+   "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "date": "2026-12-17",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+  },
+  {
+   "name": "MENAFN",
+   "title": "Block To Pay $964M Penalty After Cash App AML Compliance Failures",
+   "date": "2026-12-17",
+   "url": "https://menafn.com/1112135422/Block-To-Pay-964M-Penalty-After-Cash-App-AML-Compliance-Failures"
+  },
+  {
+   "name": "The Cryptonomist",
+   "title": "Block Cash App Settlement Prompts $964M Penalties and Compliance Overhaul",
+   "date": "2026-12-18",
+   "url": "https://en.cryptonomist.ch/2026/12/18/block-cash-app-settlement"
+  },
+  {
+   "name": "ACAMS",
+   "title": "FCA Fines Coinbase £3.5 Million for AML Failings",
+   "date": "2026-12-17",
+   "url": "https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings"
+  },
+  {
+   "name": "fintech.global",
+   "title": "FATF moves to end box-ticking AML compliance",
+   "date": "2026-12-14",
+   "url": "https://fintech.global/2026/12/14/fatf-moves-to-end-box-ticking-aml-compliance"
+  },
+  {
+   "name": "FATF",
+   "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+   "date": "2026-12-17",
+   "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html"
+  },
+  {
+   "name": "Legal 500",
+   "title": "Grand Theft AML: Why The FATF Is Watching Gaming Platforms",
+   "date": "2026-12-13",
+   "url": "https://www.legal500.com/intelligence/south-africa/finance-and-banking/grand-theft-aml-why-the-fatf-is-watching-gaming-platforms"
+  }
+ ],
+ "tags": [
+  "反洗钱",
+  "FATF",
+  "执法处罚",
+  "加密监管",
+  "银行保密法"
+ ],
+ "confidence": "high",
+ "date": "2026-12-20",
+ "char_count": 2625,
+ "generated_at": "2026-12-19T21:54:39+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-20.mp3",
+ "duration_seconds": 598.5,
+ "duration_display": "9:58",
+ "bytes": 9575905,
+ "cover": "episodes/2026-12-20.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-20.html",
+ "episode_no": 19
+}
