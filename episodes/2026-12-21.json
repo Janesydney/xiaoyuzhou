@@ -1,0 +1,77 @@
+{
+ "title": "Block九亿六千万美元和解，英国稳定币新规定稿",
+ "subtitle": "两条反洗钱执法落地，英国系统性稳定币核心规则定稿",
+ "summary": "Block就Cash App反洗钱失职和解9.64亿美元，英国FCA首罚加密平台，英格兰银行发布英镑系统性稳定币最终政策声明与操作守则。",
+ "script": "今天是二零二六年十二月二十一日，星期一，欢迎收听《小宇宙》。今天三条线，两条执法，一条规则。第一条，支付公司 Block 旗下 Cash App 的反洗钱失职案以九亿多美元和解收场，公司承认故意失职；第二条，英国金融行为监管局对 Coinbase 的英国实体开出三百五十万英镑罚单，这是该局第一次对加密平台执法；第三条，英格兰银行十二月十五日发布英镑计价系统性稳定币的最终政策声明和操作守则，英国稳定币规则的核心部分就此定稿。三件事节奏不同：规则走的是定稿，执法走的是落地。主线只有一句：加密资产的反洗钱，正在从原则要求，变成可以标价的成本。\n\n先看第一条。据 MENAFN 十二月十七日转载的报道，以及金融时报十二月十八日的消息，纽约南区联邦检察官办公室公布了与 Block 的和解。Block 是 Cash App 的母公司。美国司法部认定，从二零一九年十一月到二零二三年三月，Block 故意未能维持一套有效的反洗钱计划。和解总额九亿六千四百四十万美元，由两部分组成：两亿美元是刑事罚金，七亿六千四百四十万美元是没收款，指控依据的是《银行保密法》。司法部说，案子的核心，是 Block 如何处理与 Cash App 加密相关服务联系在一起的非法活动风险，包括未能阻止那些用于儿童性剥削和人口贩运的资金交易。和解还附带一份为期三年的暂缓起诉协议，要求公司进行合规改革。金融时报补充说，九亿多美元的总额里，包含一笔两亿美元的抵扣，对应的是公司在二零二五年已经支付过的监管款项；报道没有说明这笔抵扣具体冲抵哪一部分，所以名义总额与实际新增支出之间可能还有差别。Block 的回应是，公司已经加大了合规投入，并将继续加强控制。这里有两个词值得记住：一是故意，二是有效。故意说的是主观状态，有效说的是制度必须真的在运转，而不是写在文件里。\n\n我的判断有两点。第一，比金额更重要的是故意这个定性，它会成为后续民事索赔和私人诉讼的现成论据。第二，三年暂缓起诉协议意味着整改并没有被认定为完成，这三年里合规再出问题，重新被起诉的门是开着的。再看范围：这次处罚指向的是加密相关服务这一层，也就是法币与加密资产之间的入口和通道。对任何做这类业务的支付公司、钱包和交易所来说，合规不能再只盯传统支付通道，入口这一层的客户识别和交易监控，同样会被用刑事标准来审视。这是一次明确的定价。\n\n第二条，把视线移到伦敦。据反洗钱行业组织 ACAMS 十二月十七日的报道，英国金融行为监管局对 Coinbase 的英国关联公司 CB Payments 开出三百五十万英镑罚单，这是监管局第一次对加密平台采取执法行动。被罚主体的角色需要说清楚。按监管局的说法，CB Payments 自己不为客户撮合加密货币交易，而是充当一个门户：客户通过 Coinbase 集团内其他实体交易数字代币，但要从它这里进出。监管局说，这家公司多次违反了向高风险客户提供服务的限制，高风险客户包括身处反洗钱制度薄弱国家的个人。时间线才是重点：早在二零二零年十月，CB Payments 就已经和监管局达成一份自愿要求，承诺在整改完成前不再接纳新的高风险客户。监管局说，这份自愿要求是在双方就反洗钱系统和控制的弱点进行大量沟通之后达成的。从签下自愿要求到这张罚单，中间隔了六年多，认定的是多次违反。也就是说，这张罚单不是发现了新问题，而是旧的承诺没有守住。\n\n我的判断也是两点。第一，三百五十万英镑在金额上不算重，但第一次执法这个事实本身，分量比金额大，说明监管的关注已经从沟通走到处罚；在此之前，监管局对这家公司用的手段是自愿要求，而不是处罚。第二，自愿要求这种安排，是监管给持牌机构的前置纠偏机会，签了字就变成有约束力的义务，后续的多次违反才是加重情节的来源。还有一个容易被忽略的细节：被罚的是 Coinbase 的英国关联公司，不是无名小平台。对在英国展业的交易平台来说，这张罚单值得逐条对照自己签过的整改承诺；监管先给机会、再动处罚的路径，已经呈现出可预期的节奏。\n\n第三条，看规则。据 Global Regulation Tomorrow 的报道，十二月十五日，英格兰银行发布英镑计价系统性稳定币的最终政策声明，同时发布操作守则。按英格兰银行自己的说明，政策声明给出最终的监管立场和背后的理据，操作守则把立场落成发行人必须满足的具体要求；两份文件一起，完成了它对系统性稳定币发行人监管框架的核心要求，也构成英国稳定币整体监管制度的一部分。请注意范围：这套规则管的是英镑计价的系统性稳定币发行人，不是所有稳定币发行人；至于合格稳定币发行人的规则，走的是金融行为监管局的另一条线。发行人将同时接受英格兰银行和金融行为监管局监管，两家机构在适当的地方对齐了要求，同时保留各自的法定目标，所以操作守则和监管局的最终规则有一部分重叠。报道还梳理说，金融行为监管局针对英国合格稳定币发行人的最终规则，今年早些时候已经发布，而这次的文件是对今年六月政策声明和咨询的收尾。对从业者来说，这次的关键词是最终：规则不再停留在草案或者征求意见阶段；据这篇报道的梳理，两份文件合在一起，是理解英国稳定币最终政策框架的主要依据。\n\n这条线约束三类人。第一类，是想在英镑市场发行系统性稳定币的机构，核心要求已经定稿，接下来要做的是对照操作守则逐条自查，因为守则就是把政策立场变成可执行要求的那份文件。第二类，是在英国持有、兑付或使用这类稳定币的支付和交易平台，因为双监管意味着两套规则都要满足。第三类，是其他司法辖区的监管者，英国把规则写清楚，等于给出了一个可以对照的样本。我的判断是，重叠的要求不是可以讨价还价的空间，而是成本取上限：两家监管都合规，才算合规；而对齐的部分，则降低了同一件事被解释成两套口径的风险。对潜在发行人来说，越早按最终文本做差距分析，越少在定稿之后返工。\n\n最后收一下。两条执法，一套规则，其实指向同一个变化：加密资产的反洗钱，正在从有没有制度，转向制度能不能被证明有效。再补一条背景。据 Orrick 律师事务所十二月十四日的报道，金融行动特别工作组十二月一日发布了对美国的互评估报告：报告说美国体系成熟且能力强，在十一项直接成效目标中九项达到高或较高水平，四十项技术建议中三十项被评为合规或大体合规，但受益所有权和把关人方面的长期缺口仍在，美国因此被列入强化跟进。我的判断是，这条背景正好把前两条执法串起来：框架不是问题，出问题的是把关人环节，而执法是补这个环节的手段。另外补一个时间坐标：据美国律师事务所 Seyfarth 十二月十六日的更新，美国的稳定币法案将在二零二七年一月十八日生效，货币监理署十二月十四日已经发布相关公告；同一天，银行政策研究所的分析认为，这部法律在消费者保护和金融稳定方面仍有四个方面的根本缺陷没有得到充分关注。未来十二个月，合规投入会越来越集中在两处：一是牌照和托管这类基础设施，二是能够留下证据的监控系统。谁这两件事做得扎实，合规就是壁垒；谁还把反洗钱当成一次性的注册手续，代价只会越来越高。好，今天就到这里，我们明天见。",
+ "shownotes": "**一句话摘要**：Block 就 Cash App 反洗钱失职达成 9.644 亿美元和解；英国 FCA 首次对加密平台开出 350 万英镑罚单；英格兰银行发布英镑系统性稳定币最终政策声明与操作守则。\n\n**三条主线**\n\n1. **Block / Cash App 反洗钱和解**：据 MENAFN 报道，纽约南区联邦检察官办公室公布和解。Block 承认 2019 年 11 月至 2023 年 3 月故意未能维持有效反洗钱计划，违反《银行保密法》。合计 9.644 亿美元：2 亿美元刑事罚金加 7.644 亿美元没收款，另附三年暂缓起诉协议。司法部指其未能阻止与 Cash App 加密相关服务有关的儿童性剥削和人口贩运资金交易。据金融时报，总额含 2 亿美元对 2025 年已缴监管款项的抵扣。\n\n2. **FCA 首次对加密平台执法**：据 ACAMS，FCA 对 Coinbase 英国关联公司 CB Payments 罚款 350 万英镑，因其多次违反向高风险客户提供服务的限制。该公司自 2020 年 10 月起受自愿要求约束，整改完成前不得接纳新的高风险客户，包括身处反洗钱制度薄弱国家的个人。\n\n3. **英国稳定币规则定稿**：12 月 15 日，英格兰银行发布英镑计价系统性稳定币最终政策声明与操作守则，完成其对系统性稳定币发行人监管框架的核心要求。发行人将同时受英格兰银行与 FCA 监管，两家要求已对齐且存在部分重叠。FCA 针对英国合格稳定币发行人的最终规则已于今年早些时候发布。\n\n**背景补充**\n\n- FATF 12 月 1 日发布对美国互评估报告，将美国列入强化跟进；报告肯定美国体系成熟且能力强，但指出受益所有权与把关人方面长期缺口（据 Orrick / JD Supra，12 月 14 日）。\n- 美国稳定币法案将于 2027 年 1 月 18 日生效，OCC 已于 12 月 14 日发布相关公告（据 Seyfarth，12 月 16 日）；银行政策研究所同日的分析认为该法仍有四方面根本缺陷。\n\n**信息来源**\n\n- MENAFN — Block Settles $964M Penalty For Cash App AML Compliance Failures — 2026-12-17 — https://menafn.com/1112135474/Block-Settles-964M-Penalty-For-Cash-App-AML-Compliance-Failures\n- Digg — Cash App owner Block agrees to $964 million US money-laundering settlement, FT reports — 2026-12-18 — https://digg.com/world-business/diaqi8sb\n- ACAMS — FCA Fines Coinbase £3.5 Million for AML Failings — 2026-12-17 — https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings\n- Global Regulation Tomorrow — UK stablecoin regime: Bank of England publishes final policy statement and Code of Practice — 2026-12-16 — https://www.regulationtomorrow.com/2026/12/uk-stablecoin-regime-bank-of-england-publishes-final-policy-statement-and-code-of-practice\n- Bank of England — Final sterling-denominated systemic stablecoins policy statement and Code of Practice — 2026-12-15 — https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice\n- Orrick, Herrington & Sutcliffe LLP / JD Supra — FATF places U.S. in enhanced follow-up over beneficial ownership and gatekeeper gaps — 2026-12-14 — https://www.jdsupra.com/legalnews/fatf-places-u-s-in-enhanced-follow-up-6805635\n- Seyfarth Shaw LLP — Stablecoin Issuance Officially Greenlit in the United States — 2026-12-16 — https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html\n- Bank Policy Institute — Unresolved Concerns — Built on Fault Lines: Four Sources of Instability in Stablecoins — 2026-12-16 — https://bpi.com/unresolved-concerns-built-on-fault-lines-four-sources-of-instability-in-stablecoins",
+ "sources": [
+  {
+   "name": "MENAFN",
+   "title": "Block Settles $964M Penalty For Cash App AML Compliance Failures",
+   "date": "2026-12-17",
+   "url": "https://menafn.com/1112135474/Block-Settles-964M-Penalty-For-Cash-App-AML-Compliance-Failures"
+  },
+  {
+   "name": "Digg (转引 Financial Times)",
+   "title": "Cash App owner Block agrees to $964 million US money-laundering settlement, FT reports",
+   "date": "2026-12-18",
+   "url": "https://digg.com/world-business/diaqi8sb"
+  },
+  {
+   "name": "ACAMS",
+   "title": "FCA Fines Coinbase £3.5 Million for AML Failings",
+   "date": "2026-12-17",
+   "url": "https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings"
+  },
+  {
+   "name": "Global Regulation Tomorrow",
+   "title": "UK stablecoin regime: Bank of England publishes final policy statement and Code of Practice",
+   "date": "2026-12-16",
+   "url": "https://www.regulationtomorrow.com/2026/12/uk-stablecoin-regime-bank-of-england-publishes-final-policy-statement-and-code-of-practice"
+  },
+  {
+   "name": "Bank of England",
+   "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+   "date": "2026-12-15",
+   "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+  },
+  {
+   "name": "Orrick, Herrington & Sutcliffe LLP / JD Supra",
+   "title": "FATF places U.S. in enhanced follow-up over beneficial ownership and gatekeeper gaps",
+   "date": "2026-12-14",
+   "url": "https://www.jdsupra.com/legalnews/fatf-places-u-s-in-enhanced-follow-up-6805635"
+  },
+  {
+   "name": "Seyfarth Shaw LLP",
+   "title": "Stablecoin Issuance Officially Greenlit in the United States",
+   "date": "2026-12-16",
+   "url": "https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html"
+  },
+  {
+   "name": "Bank Policy Institute",
+   "title": "Unresolved Concerns — Built on Fault Lines: Four Sources of Instability in Stablecoins",
+   "date": "2026-12-16",
+   "url": "https://bpi.com/unresolved-concerns-built-on-fault-lines-four-sources-of-instability-in-stablecoins"
+  }
+ ],
+ "tags": [
+  "反洗钱执法",
+  "稳定币监管",
+  "英国",
+  "美国",
+  "加密合规",
+  "FATF"
+ ],
+ "confidence": "medium",
+ "date": "2026-12-21",
+ "char_count": 2468,
+ "generated_at": "2026-12-20T20:07:05+08:00",
+ "item_count": 28,
+ "audio_file": "episodes/2026-12-21.mp3",
+ "duration_seconds": 566.2,
+ "duration_display": "9:26",
+ "bytes": 9060144,
+ "cover": "episodes/2026-12-21.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-21.html",
+ "episode_no": 20
+}
