@@ -1,0 +1,64 @@
+{
+ "title": "稳定币牌照窗口打开，Block认罚九亿六千万",
+ "subtitle": "发牌、罚单、风险报告：三件事看加密合规落地",
+ "summary": "美国货币监理署打开稳定币牌照窗口，Block为反洗钱失职认罚约9.6亿美元，欧盟反洗钱管理局发布加密资产风险报告。发牌、执法、风险评估三条线，看合规如何落地。",
+ "script": "今天是二零二六年十二月二十二日，星期二，欢迎收听《小宇宙》。上周，加密资产合规领域有三件事，刚好可以串成一条线。十二月十四日，美国货币监理署打开了稳定币发行人的牌照申请窗口，联邦稳定币法案还有不到一个月就生效。十二月十七日，美国司法部宣布，运营移动支付平台 Cash App 的布洛克公司为反洗钱失职认罚九亿六千多万美元。十二月十五日，欧盟反洗钱和反恐融资管理局发布加密资产行业风险报告，说现在的优先任务，是让新的监管框架被有效、一致地执行。一边发牌，一边开罚单，一边敲警钟。\n\n先说发牌。据 The Block 十二月十四日报道，美国货币监理署面向稳定币发行人的牌照申请窗口已经打开。货币监理署署长乔纳森·古尔德当天表了态，报道把这件事形容为发行人的“假期前的冲刺”，意思是大家要赶在圣诞假期前推进申请。“冲刺”两个字的意思很直白：申请这件事已经不是要不要做，而是谁先动手、谁先排上队。这个窗口为什么开得这么急？因为《美国稳定币国家创新引导与建立法案》，也就是《GENIUS 法案》，将在二零二七年一月十八日生效。这部法律在二零二五年七月十八日签署，为稳定币建立了一套全面的联邦监管框架。据 Seyfarth 律师事务所的解读，国会选定了货币监理署作为稳定币相关活动的主要监管者之一，该所把这件事称为美国稳定币发行的正式放行。而 The Block 也提到，过去一年，联邦机构一直在为实施这部法律做准备。换句话说，监管侧的准备工作不是现在才开始，而是已经铺了一年。\n\n这条规则的实质变化是什么？稳定币有了联邦层面的成文框架，而货币监理署成为国会选定的主要监管者之一，发行人要面对的是一个明确的联邦入口。以前讨论稳定币，争的是它算什么、归谁管；现在至少在美国联邦层面有了答案。对谁有约束？一是想在美国发行稳定币的公司，二是打算把稳定币业务纳入版图的支付机构和银行，三是所有要挑选合作方的机构，因为它们需要确认对方到底有没有牌照。第三类经常被忽略，却最实际：你未必自己申请牌照，可合作方有没有牌照，会直接决定你的业务还能不能做下去。\n\n我的判断是，牌照窗口打开只是起跑线。真正的考验有两点：一是货币监理署审核牌照的节奏和标准是否清晰、可预期；二是发行人在储备资产、赎回安排和反洗钱上能不能过关。这三项没有一项能靠临时抱佛脚补上，尤其是反洗钱。对合规从业者来说，从现在到明年一月十八日，是观察监管者尺度的窗口期，不是可以松口气的时候。窗口期看什么？看第一批申请怎么被审，看监管者反复强调什么，这些比条文本身更能告诉你明年的检查会怎么问。\n\n第二件事，开罚单。十二月十七日，美国司法部发布新闻稿，宣布对布洛克公司，也就是原来的 Square 公司，提起刑事指控，指控它违反《银行保密法》，故意不维持一套有效的反洗钱程序，而这套程序本该合理地防止 Cash App 被用来洗钱。布洛克承认了刑事违规，并签下为期三年的暂缓起诉协议。美国司法部说，这些违规让不法分子得以在 Cash App 上进行大范围的非法活动。注意这个角度，司法部盯的不是某一起具体案件，而是程序本身有没有发挥作用。\n\n金额是这次最受关注的部分。综合美国司法部的新闻稿和媒体报道，布洛克要支付合计九亿六千四百四十万美元，其中两亿美元是刑事罚款，七亿六千四百四十万美元是没收。罚款和没收是两笔性质不同的钱，一个是对行为的惩罚，一个是把非法所得收回去。有报道引述纽约南区联邦检察官办公室的说法指出，这笔和解针对的是二零一九年十一月到二零二三年三月期间的行为，焦点是 Cash App 加密货币相关服务如何处理非法活动风险。三年多的跨度本身就说明，问题不是偶发，而是长期存在。\n\n对谁有约束？首先是布洛克自己，三年暂缓起诉协议意味着这段时间它要在监督下完成整改，再出问题代价只会更大。但更值得从业者注意的，是信号意义。Cash App 不是一家典型意义上的加密交易所，它是全球最大的移动支付平台之一，用户用它来转账和支付。司法部把反洗钱执法打到支付平台的加密业务上，说明支付加加密这个组合，是执法机构重点盯防的领域，不是可以挂一挂的边角业务。很多支付机构觉得加密只是小板块，收入占比不高，但执法看的是风险，不是收入占比。\n\n我的判断是，这个案子说明，反洗钱合规最怕的不是没有制度，而是制度形同虚设。司法部用的词是“故意不维持有效程序”，这几个字分量很重。“故意”把责任从疏忽推到了主观层面，“有效”把标准从有没有推到了管不管用。程序写了不等于做了，做了不等于有效。这笔罚单的数字之所以大，是因为检方认定的违规行为持续了三年多，而且被大量利用。给所有做加密相关支付业务的公司提个醒：下一次检查看的不会只是你有没有合规手册，而是你的程序有没有真的拦住事情。合规不是写给人看的，是拿来挡风险的。\n\n第三件事，敲警钟。这次的主角是欧盟反洗钱和反恐融资管理局，圈内一般叫它 AMLA。据 Global Regulation Tomorrow 的梳理，报告在十二月十五日发布，全称是二零二六年欧盟加密资产行业洗钱和恐怖融资主题风险报告。报告的信息来源，一部分是发给各成员国金融情报机构和监管者的问卷，一部分是监管和金融情报方面的证据，再加上区块链分析。报告的目的是做一次全欧范围的分析，看清加密资产行业的主要威胁和薄弱环节，判断风险正在怎么演变，并找出哪些地方还需要加强预防、发现和处置。问卷、证据加链上分析，等于把监管者看到的情况和链上数据对起来看，比单纯引用案例更有说服力。\n\n报告的核心结论有几条。第一，欺诈是识别出的最普遍的威胁，报告认为，这部分反映出检测更复杂的金融犯罪手法本身存在难度。第二，各成员国的监管实践仍然差异很大。第三，非法行为者会利用跨境结构、碎片化的情报、各国能力不均衡以及技术依赖。这三条其实是一条链：欺诈手法变复杂，单一国家的监管者看不清全貌，非法行为者就钻跨境和情报碎片化的空子。报告说，持续存在的风险和“能力差距”还在，优先任务已经变成一件事：确保新的加密资产框架在整个欧盟范围内被有效、一致地执行。\n\n这份报告的分量在哪里？欧盟反洗钱和反恐融资管理局不直接发牌照，但它是欧盟层面的反洗钱主管机构，汇总各国监管者和金融情报机构的信息，判断风险在哪里聚集。对在欧盟展业、或者打算在欧盟拿牌照的交易所、托管方和稳定币发行人来说，这份报告等于提前画出了监管者明年的关注清单：跨境安排、情报共享、技术依赖，以及各国执法尺度能不能拉平。可以把它当成开卷考试的提纲，不告诉你具体题目，但告诉你复习范围在哪。\n\n我的判断是，欧盟的问题不是没有规则，而是规则落地参差不齐。新的加密资产框架已经出台，但报告自己承认，成员国的监管实践差异仍然很大。翻译成从业者的语言就是：同一套规则，在一个成员国和另一个成员国，可能得到不同的解释。对打算在欧盟拿牌照的人来说，去哪一国申请、当地监管者执行得多严，是未来一年最实际的问题。选错了地方，不是拿不到牌照，而是拿到了也未必跑得顺。\n\n最后给一句判断。把这三件事放在同一周看，逻辑很清楚：美国在给稳定币发牌照，同时用近十亿美元的罚单提醒持牌机构，反洗钱不是纸面文章；欧盟没有发新牌，但用一份风险报告告诉市场，规则已经就位，接下来看执行。发牌决定谁能进场，执法决定谁要出局，风险评估决定监管者下一步查哪里。三件事方向不同，落点却一致：监管的重心正在从立法转向执行。对从业者来说，三件事指向同一句话：别把合规当成成本，它是牌照的另一半。明天见。",
+ "shownotes": "# 《小宇宙》2026-12-22 节目笔记\n\n**一句话摘要**：同一周里，美国货币监理署打开稳定币牌照窗口，《GENIUS 法案》生效在即；美国司法部以近 9.644 亿美元了结 Block 旗下 Cash App 的反洗钱违规；欧盟 AMLA 发布 2026 年加密资产洗钱与恐怖融资风险报告，强调执行一致性。\n\n## 主线一：美国稳定币牌照窗口打开（12 月 14 日）\n- 据 The Block 12 月 14 日报道，美国货币监理署（OCC）面向稳定币发行人的牌照申请窗口已经打开；OCC 署长乔纳森·古尔德当天表态，报道称发行人要赶在圣诞假期前推进申请。\n- 《GENIUS 法案》（美国稳定币国家创新引导与建立法案）：2025 年 7 月 18 日签署，2027 年 1 月 18 日生效，建立联邦稳定币监管框架。\n- 据 Seyfarth 律师事务所解读，OCC 是国会选定的稳定币相关活动主要监管者之一，联邦机构过去一年一直在为实施该法做准备。\n\n## 主线二：Block 认罚 9.644 亿美元（12 月 17 日）\n- 美国司法部 12 月 17 日新闻稿：Block Inc.（原 Square）就违反《银行保密法》、故意不维持有效的反洗钱程序认罪，签署为期三年的暂缓起诉协议。\n- 合计 9.644 亿美元：刑事罚款 2 亿美元，没收 7.644 亿美元。\n- 据媒体报道引述纽约南区联邦检察官办公室：相关行为发生在 2019 年 11 月至 2023 年 3 月，涉及 Cash App 加密货币相关服务的非法活动风险。\n\n## 主线三：欧盟 AMLA 2026 加密资产主题风险报告（12 月 15 日发布）\n- 欧盟反洗钱和反恐融资管理局（AMLA）发布 2026 年欧盟加密资产行业洗钱和恐怖融资主题风险报告，信息来源包括各国金融情报机构与监管者问卷、监管与金融情报证据、区块链分析。\n- 主要结论：欺诈是最普遍的威胁；各成员国监管实践差异较大；非法行为者利用跨境结构、情报碎片化、各国能力不均衡和技术依赖。\n- 优先任务：确保新的加密资产框架在欧盟范围内被有效、一致地执行。\n\n## 信息来源\n- The Block — OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers — 2026-12-14 — https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353\n- Seyfarth Shaw LLP — Stablecoin Issuance Officially Greenlit in the United States — 2026-12-16 — https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html\n- U.S. Department of Justice — Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App — 2026-12-17 — https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted\n- MENAFN — Block Settles $964M Penalty For Cash App AML Compliance Failures — 2026-12-17 — https://menafn.com/1112135474/Block-Settles-964M-Penalty-For-Cash-App-AML-Compliance-Failures\n- AMLA — AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector — 2026-12-16 — https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en\n- Global Regulation Tomorrow — AMLA thematic risk report - ML/TF threats and vulnerabilities in the EU crypto-asset sector — 2026-12-16 — https://www.regulationtomorrow.com/2026/12/amla-thematic-risk-report-ml-tf-threats-and-vulnerabilities-in-the-eu-crypto-asset-sector",
+ "sources": [
+  {
+   "name": "The Block",
+   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "date": "2026-12-14",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+  },
+  {
+   "name": "Seyfarth Shaw LLP",
+   "title": "Stablecoin Issuance Officially Greenlit in the United States",
+   "date": "2026-12-16",
+   "url": "https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html"
+  },
+  {
+   "name": "U.S. Department of Justice",
+   "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "date": "2026-12-17",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+  },
+  {
+   "name": "MENAFN",
+   "title": "Block Settles $964M Penalty For Cash App AML Compliance Failures",
+   "date": "2026-12-17",
+   "url": "https://menafn.com/1112135474/Block-Settles-964M-Penalty-For-Cash-App-AML-Compliance-Failures"
+  },
+  {
+   "name": "AMLA",
+   "title": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
+   "date": "2026-12-16",
+   "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en"
+  },
+  {
+   "name": "Global Regulation Tomorrow",
+   "title": "AMLA thematic risk report - ML/TF threats and vulnerabilities in the EU crypto-asset sector",
+   "date": "2026-12-16",
+   "url": "https://www.regulationtomorrow.com/2026/12/amla-thematic-risk-report-ml-tf-threats-and-vulnerabilities-in-the-eu-crypto-asset-sector"
+  }
+ ],
+ "tags": [
+  "稳定币",
+  "GENIUS法案",
+  "反洗钱",
+  "执法处罚",
+  "欧盟AMLA"
+ ],
+ "confidence": "high",
+ "date": "2026-12-22",
+ "char_count": 2654,
+ "generated_at": "2026-12-21T20:04:30+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-22.mp3",
+ "duration_seconds": 606.0,
+ "duration_display": "10:06",
+ "bytes": 9696278,
+ "cover": "episodes/2026-12-22.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-22.html",
+ "episode_no": 21
+}
