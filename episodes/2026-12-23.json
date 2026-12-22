@@ -1,0 +1,76 @@
+{
+ "title": "近十亿美元罚单落地：加密合规进入执行期",
+ "subtitle": "一张刑事和解罚单，一份稳定币细则，一份欧盟执行评估",
+ "summary": "美国司法部对 Block 开出九亿六千四百四十万美元罚单，FDIC 稳定币发行细则明年一月十八日生效，AMLA 发布欧盟加密资产洗钱风险报告。",
+ "script": "今天是二零二六年十二月二十三日，欢迎收听小宇宙。今天三条线。第一条是执法，美国司法部对 Cash App 的母公司 Block 开出将近十亿美元罚单，英国金融行为监管局同一天对 Coinbase 的英国子公司罚款三百五十万英镑。第二条是规则，美国联邦存款保险公司发布了稳定币发行细则的最终规则。第三条是监管评估，欧盟反洗钱和反恐融资管理局发布了加密资产领域的专题风险报告。\n\n先看执法。十二月十七日，美国司法部宣布，Block 公司承认违反银行保密法，理由是它故意没有维持一套能够合理防止洗钱的有效反洗钱项目。按照司法部新闻稿的说法，这些违规让不法分子在 Cash App 上进行了大范围的非法活动。Block 同意支付九亿六千四百四十万美元，并签署三年期暂缓起诉协议。据媒体报道，这笔钱里，两亿美元是刑事罚金，七亿六千四百四十万美元是没收金额。检方指控的行为发生在二零一九年十一月到二零二三年三月之间。据媒体报道，检方说公司高管为了提升销售和开户量，故意放松反洗钱政策，这发生在大流行之前的几个月，并一直持续到之后好几年。请注意故意这两个字。反洗钱合规失灵，通常是疏漏，最多是管理不力；但一旦被认定为故意，检方要证明的就不是某一笔交易漏报，而是公司层面知道风险，却选择把控制放松。也正因为如此，司法部把这定性为刑事违规，并签了三年期暂缓起诉协议。这个协议一般意味着，接下来这几年，公司要在一双盯着它的眼睛底下完成整改；协议一旦被违反，检方可以重新起诉。我的判断是，这个案子的信号价值，比九亿六千四百万美元这个数字更大。它在告诉所有支付机构，增长指标和反洗钱控制发生冲突时，公司怎么选，监管和检方会翻旧账。合规做得好不好，最后会落到谁承担责任这件事上。\n\n同一天，英国也有一张罚单。十二月十七日，据 ACAMS 报道，英国金融行为监管局对 Coinbase 的英国子公司 CB Payments 罚款三百五十万英镑，这是它第一次对加密货币平台采取执法行动。Coinbase 是以交易量计的美国最大虚拟资产交易所，被罚的英国分支本身不直接为客户处理加密交易，但它是 Coinbase 集团其他实体客户的入口。二零二零年十月，它在与监管机构进行大量沟通之后，因为反洗钱系统和控制存在缺陷，达成了一份自愿要求，承诺在完成整改之前不接收新的高风险客户，比如位于反洗钱制度薄弱国家的个人。监管机构说，它多次违反了这项限制。这里的看点是，这张罚单罚的不是一次新的漏洞，而是对既有承诺的反复违背。我的判断是，对集团化运作的加密企业来说，风险常常不在持牌主体本身，而在那些不直接碰交易、却负责引流的关联实体；而且第一次执法的对象选的是 Coinbase 体系，象征意义很明确：再大的集团，入口实体也跑不掉。\n\n再看规则落地。据 Cooley 旗下 Finsights 在十二月二十一日的解读，美国联邦存款保险公司在十二月十日批准了一份最终规则，落实《指导并建立美国稳定币国家创新法案》，也就是 GENIUS 法案的部分要求。这份规则回答的是，由联邦存款保险公司监管的银行，如何通过子公司申请并取得批准来发行支付型稳定币，以及这些子公司的业务活动、储备、资本、风险管理、赎回，还有相关的托管和保管服务要满足什么条件。规则将在二零二七年一月十八日生效。据报道，它由此前两份提案合并定稿，其中一份是二零二五年十二月提出的提案；现在是最终规则，不再是征求意见稿。这一步很关键。法案解决的是有没有法律依据，最终规则解决的是监管机构怎么审、银行怎么报、子公司日常怎么被检查。从申请审批，到储备怎么摆，到赎回怎么做，再到托管和保管，规则把一家银行系稳定币发行人的生命周期基本串了起来。换句话说，法案回答的是银行系机构能不能发支付型稳定币，这份最终规则回答的是，要发，得长成什么样。对想走这条路的银行来说，规则给出的不是选择题，而是一张时间表。\n\n为什么值得关注？因为它把稳定币监管从立法语言变成了可执行的检查项。储备、资本、风险管理、赎回、托管，这五个词，每一个背后都是一套文件、流程和现场检查。对谁有约束？至少从这份规则看，是联邦存款保险公司监管的银行，以及它们设立的发行子公司。对银行来说，这是明确路径，也是明确成本。想发币，先要有一家获批的子公司，再要有符合要求的储备和资本，还要把赎回和托管安排写清楚。对做合规的人来说，二零二七年一月十八日之前，申请材料和持续合规安排要提前准备，因为生效之后，监管看的不是意愿，而是记录。我的判断是，银行系稳定币的竞争门槛，会从产品能力转向合规能力。从前拼的是谁的场景多、谁的客户多；往后还得拼谁的牌照结构干净、谁的储备经得起查、谁的赎回流程不出岔子。\n\n最后看欧盟的评估。十二月十六日，欧盟反洗钱和反恐融资管理局发布了二零二六年加密资产领域洗钱和恐怖融资专题风险报告。它是一份覆盖整个欧盟加密资产行业的专题报告，依据包括成员国监管机构和金融情报机构的输入，再加上区块链分析和其他来源。报告说，欺诈是目前识别出的最普遍的威胁，部分原因是更复杂的金融犯罪手法越来越难被发现。报告还指出，各成员国的监管实践仍然差异很大，不法分子则利用跨境架构、碎片化的情报、各国能力不均以及技术依赖。报告同时提到持续存在的风险和能力缺口。核心结论是，新的加密资产框架已经出台，现在的优先事项，是确保它在整个欧盟被有效、一致地执行。这几句话放在一起读，意思很清楚：不是没有规则，而是规则有没有被执行到同一个水位。对在欧盟展业的加密企业来说，这份报告相当于监管者把关注点公开排了序。\n\n我的判断是，这份报告不是一张新罚单，它讲的是执行上的温差。同一条规则，由不同成员国的监管者来落实，力度和手段都会不一样。对跨境经营的加密企业，这意味着不能只盯着发牌国，还要准备好在任何一个成员国被拿同一把尺子衡量。报告提到欺诈最普遍，这也提醒合规团队，交易监控的重点应该往前移，从资金来源审查，移到欺诈模式的识别。一致性这个词，说起来抽象，落到企业身上就是同一类客户，在哪个国家被用哪把尺子量；尺子不齐，合规资源就会被往最松的地方挪，而这正是报告要解决的问题。对反洗钱从业者来说，未来两年真正要准备的，不是再背一遍框架条文，而是能不能向监管说明：你的客户是谁，你的风险在哪里，你的控制有没有真的拦住东西。\n\n给一句判断。今天这三条线，其实是同一件事的三个切面，加密资金合规进入了执行期。罚单打的是故意和违背承诺，规则把稳定币的银行路径写成了可执行的条款，风险报告则把注意力从立法转向执行的一致性。对从业者来说，接下来分胜负的不是谁先拿到牌照，而是拿到之后，客户是谁、储备在哪里、监管来问的时候拿得出什么。顺便说一句，Bitget 在十二月十八日获得迪拜虚拟资产监管局的完整牌照，十二月二十一日又拿到奥地利监管批准，这条牌照线我们改天单独聊。今天就到这里，明天见。",
+ "shownotes": "# 小宇宙｜2026-12-23：近十亿美元罚单落地，加密合规进入执行期\n\n**一句话摘要**：Block 就“故意”违反《银行保密法》认罪并支付 9.644 亿美元；FDIC 稳定币发行最终规则 2027 年 1 月 18 日生效；AMLA 指欧盟加密资产反洗钱框架重在有效、一致执行。\n\n## 三条主线\n\n### 1. 执法：Block 9.644 亿美元和解，FCA 首次对加密平台开罚\n\n- **Block**：2026-12-17，美国司法部宣布 Block（Cash App 与 Square 母公司）承认故意未维持有效反洗钱项目、违反《银行保密法》，签署三年期暂缓起诉协议。\n- **金额**：合计 9.644 亿美元——2 亿美元刑事罚金 + 7.644 亿美元没收（据 MENAFN 援引纽约南区联邦检察官办公室）。\n- **时间与指控**：检方指控行为发生在 2019 年 11 月至 2023 年 3 月；据媒体报道，高管被指为提升销售与开户量而放松反洗钱政策。\n- **Coinbase 英国子公司**：同日，据 ACAMS 报道，FCA 对 CB Payments 罚款 350 万英镑，为 FCA 首次对加密平台执法。CB Payments 2020 年 10 月因反洗钱系统与控制缺陷与 FCA 达成自愿要求（整改期间不得接收新的高风险客户），被指多次违反。\n\n### 2. 规则：FDIC 稳定币发行最终规则\n\n- 2026-12-10，FDIC 批准最终规则，落实 GENIUS Act 部分要求：FDIC 监管银行如何通过子公司申请并获批发行支付型稳定币，以及子公司的业务、储备、资本、风险管理、赎回、托管与保管要求。\n- 2027-01-18 生效；合并并定稿此前两份提案（其中一份为 2025 年 12 月提案）。\n- 来源：Cooley Finsights 2026-12-21 解读。\n\n### 3. 风险评估：AMLA 2026 加密资产 ML/TF 报告\n\n- 2026-12-16 发布；依据成员国监管者与金融情报机构输入、区块链分析等。\n- 欺诈为最普遍威胁；成员国监管实践差异大；不法分子利用跨境架构、碎片化情报、能力不均与技术依赖；存在持续风险与能力缺口。\n- 结论：新加密资产框架已出台，优先事项是确保在整个欧盟被有效、一致地执行。\n\n## 其他短线\n\n- **Bitget**：2026-12-18 获迪拜 VARA 完整 VASP 牌照，拟以迪拜为中东非扩张枢纽；2026-12-21 获奥地利监管批准，计划完成 passporting 后在欧洲经济区推出交易服务。\n\n## 信息来源\n\n- 美国司法部 — Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App — 2026-12-17 — https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted\n- MENAFN — Block To Pay $964M Penalty After Cash App AML Compliance Failures — 2026-12-17 — https://menafn.com/1112135422/Block-To-Pay-964M-Penalty-After-Cash-App-AML-Compliance-Failures\n- The Economic Times — Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies — 2026-12-18 — https://m.economictimes.com/tech/technology/cash-app-operator-block-inc-fined-nearly-1b-for-willfully-ignoring-money-laundering-policies/articleshow/136837802.cms\n- ACAMS — FCA Fines Coinbase £3.5 Million for AML Failings — 2026-12-17 — https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings\n- Cooley Finsights — FDIC Finalizes Genius Act Rule for Bank Stablecoin Issuers and Custodians — 2026-12-21 — https://finsights.cooley.com/fdic-finalizes-genius-act-rule-for-bank-stablecoin-issuers-and-custodians\n- AMLA — AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector — 2026-12-16 — https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en\n- NewsCord — Bitget Secures Full Dubai License For Crypto Exchange Services — 2026-12-18 — https://newscord.org/article/bitget-secures-full-dubai-license-for-crypto-exchange-services--Story_20261218_BitgetsecuresDubaili9a1f714b\n- Cointelegraph — Bitget secures MiCA license in Austria, eyes European expansion — 2026-12-21 — https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
+ "sources": [
+  {
+   "name": "美国司法部",
+   "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "date": "2026-12-17",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+  },
+  {
+   "name": "MENAFN",
+   "title": "Block To Pay $964M Penalty After Cash App AML Compliance Failures",
+   "date": "2026-12-17",
+   "url": "https://menafn.com/1112135422/Block-To-Pay-964M-Penalty-After-Cash-App-AML-Compliance-Failures"
+  },
+  {
+   "name": "The Economic Times",
+   "title": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
+   "date": "2026-12-18",
+   "url": "https://m.economictimes.com/tech/technology/cash-app-operator-block-inc-fined-nearly-1b-for-willfully-ignoring-money-laundering-policies/articleshow/136837802.cms"
+  },
+  {
+   "name": "ACAMS",
+   "title": "FCA Fines Coinbase £3.5 Million for AML Failings",
+   "date": "2026-12-17",
+   "url": "https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings"
+  },
+  {
+   "name": "Cooley Finsights",
+   "title": "FDIC Finalizes Genius Act Rule for Bank Stablecoin Issuers and Custodians",
+   "date": "2026-12-21",
+   "url": "https://finsights.cooley.com/fdic-finalizes-genius-act-rule-for-bank-stablecoin-issuers-and-custodians"
+  },
+  {
+   "name": "AMLA",
+   "title": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
+   "date": "2026-12-16",
+   "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en"
+  },
+  {
+   "name": "NewsCord",
+   "title": "Bitget Secures Full Dubai License For Crypto Exchange Services",
+   "date": "2026-12-18",
+   "url": "https://newscord.org/article/bitget-secures-full-dubai-license-for-crypto-exchange-services--Story_20261218_BitgetsecuresDubaili9a1f714b"
+  },
+  {
+   "name": "Cointelegraph",
+   "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+   "date": "2026-12-21",
+   "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion"
+  }
+ ],
+ "tags": [
+  "反洗钱",
+  "稳定币监管",
+  "执法处罚",
+  "欧盟",
+  "银行保密法"
+ ],
+ "confidence": "high",
+ "date": "2026-12-23",
+ "char_count": 2431,
+ "generated_at": "2026-12-22T21:38:16+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-23.mp3",
+ "duration_seconds": 558.8,
+ "duration_display": "9:18",
+ "bytes": 8941025,
+ "cover": "episodes/2026-12-23.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-23.html",
+ "episode_no": 22
+}
