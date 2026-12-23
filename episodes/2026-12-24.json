@@ -1,0 +1,106 @@
+{
+ "title": "Block近十亿美元罚单：承认故意放松反洗钱",
+ "subtitle": "Block认罚近十亿美元，稳定币细则倒计时，英国首例加密罚单",
+ "summary": "美国司法部对Block开出9.64亿美元罚单；美国稳定币法案细则落地在即；英国FCA开出首张加密平台罚单。",
+ "script": "各位好，欢迎收听《小宇宙》，今天是二零二六年十二月二十四日。今天选的三条线，都跟钱怎么进出有关。第一条，美国司法部公布，支付平台现金应用的母公司 Block 承认故意违反银行保密法，认罚九亿六千四百万美元，签下三年延期起诉协议。第二条，美国稳定币立法进入落地阶段，货币监理署和联邦存款保险公司先后把最终规则摆上桌面，明年一月十八号生效。第三条，英国金融行为监管局开出第一张针对加密平台的罚单，三百五十万英镑，罚的是 Coinbase 的英国关联公司。我们一条一条拆。\n\n先说 Block。十二月十七号，美国司法部公布了对 Block 公司的指控和和解安排。Block 是移动支付平台现金应用的运营方，前身叫 Square。司法部的说法是，Block 故意没有维持一套有效的反洗钱程序，这套程序本应合理地防止现金应用被用来洗钱，结果导致不法分子在这个平台上进行了大范围的非法活动。Block 承认了违反银行保密法的刑事违法，并且签了一份为期三年的延期起诉协议，同意支付九亿六千四百万美元。按美国媒体报道，这笔钱包括罚款和被没收的利润，总额接近十亿美元。\n\n具体说，司法部走的是两条腿，一边对 Block 提出指控，一边和它签下为期三年的延期起诉协议。所谓延期起诉，通俗讲就是检方先把起诉挂起来，留一个观察期，公司在这期间按协议履行义务。对一家上市公司来说，这种安排意味着不用先走完刑事审判，但违规事实已经白纸黑字固定下来。Block 承认的是刑事违法，不是交钱了事。\n\n这里最值得注意的不是金额，而是司法部用的词，故意。按多家媒体的报道，指控文件显示，在新冠疫情暴发前的几个月，以及之后的数年里，Block 的高管为了冲销售、冲开户数，主动放松了反洗钱政策。也就是说，这不是系统没做好，而是有人做了取舍，把增长放在了合规前面。银行保密法下的反洗钱程序要求，本来就不是让机构自己看着办的。\n\n我的判断是，这个案子对两类人最有参考价值。一类是做支付和钱包的机构，尤其是那些同时有线下收单、移动转账和加密资产入口的集团，Block 就是这种混合体，一边是做收单的 Square，一边是现金应用。另一类是董事会和高级管理层，因为这次被写进事实里的，是高管的决策，而不是某个基层员工的疏漏。九亿六千多万美元，加上三年延期起诉，等于告诉市场，故意两个字一旦成立，代价是按十亿美元来算的。至于现金应用上的比特币用户，从我看到的报道看，没有提到账户或资产层面的处置，这一块我会继续跟。\n\n第二条线在英国。同样是十二月十七号，英国金融行为监管局公开了对 Coinbase 英国关联公司 CB Payments 的处罚，罚款三百五十万英镑。据反洗钱行业媒体报道，这是英国监管机构第一次对加密平台采取执法行动。Coinbase 按交易量算是美国最大的虚拟资产交易所，这次被罚的英国公司是它在伦敦的关联方。这家公司比较特殊，它不直接替客户处理加密资产交易，而是在整个集团内部扮演一个网关角色，客户通过集团其他实体交易数字代币，资金进出要经过它。可以把它理解成英国客户走进 Coinbase 的第一道门，高风险客户能不能进、哪些国家的客户要挡在外面，本来就是在这里把关的。\n\n事情要从二零二零年十月说起。当时监管局对这家公司的反洗钱系统和控制有重大关切，跟它达成了一个自愿协议，要求在整改期间不得接纳新的高风险客户，比如位于反洗钱制度薄弱国家的个人。换句话说，监管给它划了一条线，先把窟窿补上再谈增长。但监管局认定，这家公司反复违反了这些限制。监管局用的词是反复，说明这不是一次两次的疏忽，而是在一段时间里持续发生。罚单金额不算高，三百五十万英镑，可性质很明确，一是首例，二是针对的是签了协议之后还在违规，属于带着约束再犯。\n\n我的判断是，这个案子给在英国展业的加密交易平台提了个醒。过去不少集团的做法是，用一个英国实体做客户接触面，实际交易放到集团其他实体去做，监管看到的是前者，风险却来自整个集团。这次罚的正是这个网关，等于把集团内部的角色也纳入了追责范围。还有一点，自愿协议不是避风港，签了之后的每一次开口子，都可能被回溯计算。对做跨境展业的交易所来说，英国这张三百五十万英镑的罚单，信号价值比金额本身大。\n\n第三条线回到美国，讲稳定币。所谓支付稳定币，简单说就是私人机构发行的数字美元，靠分布式账本在互联网上转移，能走多远只受互联网边界的限制。先把时间摆清楚，美国稳定币国家创新法案，也就是业内常说的天才法案，是去年七月签署的联邦法律，正式生效日是明年一月十八号。过去几周，各监管机构都在赶在生效前把实施细则定下来。\n\n先是美国联邦存款保险公司，十二月十号批准了最终规则，规定受它监管的银行如何申请通过子公司发行支付稳定币，并对这些子公司的活动、储备、资本、风险管理、赎回，以及托管和保管服务定出要求。这条规则从明年一月十八号生效。据律所分析，它把之前的两份提案合并并最终定稿，其中一份是二零二五年十二月提出的。接着是美国货币监理署，它是国会指定来监管稳定币相关活动的主要机构之一，十二月十四号公布了实施天才法案的最终规则，到十二月二十二号又专门发了一份公告，讲其中的运营后备要求。按公告，支付稳定币发行方必须持有相当于十二个月总费用的资金，作为运营后备。公告同时说，监管机构会持续观察这个新兴行业，需要的时候会调整监管和监督框架，并提到已经注意到围绕这项要求计算方式的某些问题。\n\n我的判断是，十二个月总费用这一条，是这批细则里最硬的。它不看你储备里有多少美债，而是要求发行方额外备好一年的运营开销，这直接抬高门槛，把缺少资本实力的发行方挡在门外。州一级也在动，伊利诺伊州金融与专业监管局近日通过了数字资产与消费者保护法的实施细则。不过银行业政策研究所提醒，大家谈稳定币，多集中在对银行存款、货币政策和美元角色的影响上，但法律和运营结构带来的消费者保护和金融稳定风险同样严重，文章列了四个根本性缺陷，认为政策制定者和市场还没有给予足够关注，并且已经根据货币监理署和联邦存款保险公司的最终规则更新了分析。\n\n为什么各方这么在意细则？因为稳定币正在被当作跨境支付的新管道。据美国一家经济研究机构的文章测算，全球汇款每年超过六千五百亿美元，一笔典型汇款的手续费和汇率加价加起来大约百分之六，一年就是大约四百亿美元；按同一篇文章的说法，同样一笔钱用稳定币转，成本不到一美分，几秒钟到账，两端都不需要银行账户。管道便宜到这个程度，监管就必须回答两个问题，发行方出问题的时候谁兜底，储备和运营的钱放在哪里。管道铺得越快，检查井盖的人就得多。\n\n最后给一句判断。今天这三条线放在一起看，方向是一致的，监管不再只看牌照上写的是谁，而是看真实的角色和真实的动作。Block 的案子问高管有没有故意放水，英国的案子看集团里那个网关，美国的稳定币细则看发行方兜里有没有一年的生活费。还有两件事值得下周继续跟，欧盟十二月十七号通过的第二十二轮对俄制裁，把六十三家俄罗斯银行和金融机构追加进限制名单，还把矛头对准协助规避制裁的第三国加密和支付服务商，KuCoin 被点名，吉尔吉斯斯坦成为新一轮第三国加密禁令的适用对象，据聚合媒体报道，币安已经开始封锁与 KuCoin 相关的交易；另外，Bitget 这几天同时拿下迪拜的完整虚拟资产服务牌照和奥地利金融市场管理局的加密资产市场法规授权，中东和欧洲的牌照竞赛还会继续。这里是《小宇宙》，我们下期见。",
+ "shownotes": "**一句话摘要**：美国司法部对 Block 开出 9.64 亿美元反洗钱罚单；GENIUS Act 落地细则敲定，稳定币发行门槛清晰化；英国 FCA 对 Coinbase 英国关联公司开出首张加密平台罚单。\n\n**三条主线**\n\n1. **Block：9.64 亿美元罚单与三年延期起诉协议**\n   - 12 月 17 日，美国司法部指控 Cash App 运营方 Block Inc.（原 Square）故意未维持有效反洗钱程序，导致平台被用于大范围非法活动。\n   - Block 承认违反《银行保密法》的刑事违法，签署三年延期起诉协议，同意支付 9.64 亿美元；美国媒体报道称这笔钱包括罚款和被没收的利润。\n   - 报道指出，疫情前数月及此后数年，高管为提升销售与开户数主动放松反洗钱政策。\n\n2. **英国 FCA：首例加密平台执法，罚 Coinbase 关联方 350 万英镑**\n   - 12 月 17 日，FCA 对 Coinbase 英国关联公司 CB Payments Limited 罚款 350 万英镑，指其反复违反高风险客户服务限制。\n   - CBPL 不直接处理加密货币交易，而是 Coinbase 集团内客户交易的“网关”。\n   - 2020 年 10 月，因反洗钱系统与控制缺陷，CBPL 与 FCA 达成自愿协议，整改期间不得接纳新的高风险客户，例如位于反洗钱制度薄弱国家的个人。\n\n3. **GENIUS Act 落地：支付稳定币发行方须备 12 个月总费用**\n   - GENIUS Act 于 2025 年 7 月签署，2027 年 1 月 18 日生效。\n   - 12 月 22 日 OCC 公告：最终规则包含运营后备要求，支付稳定币发行方必须持有相当于 12 个月总费用的资金；OCC 将持续观察行业并在需要时调整监管框架。\n   - 12 月 10 日 FDIC 批准最终规则（2027 年 1 月 18 日生效），规定 FDIC 监管银行通过子公司发行支付稳定币的申请程序及对活动、储备、资本、风险管理、赎回、托管与保管的要求。\n   - 伊利诺伊州金融与专业监管局近日通过《数字资产与消费者保护法》实施细则；银行政策研究所认为框架仍有四方面根本性缺陷。\n\n**延伸关注**\n- 欧盟 12 月 17 日通过第 22 轮对俄制裁：金融限制扩至 63 家俄罗斯银行与金融机构，涵盖第三国加密与支付服务商，KuCoin 被点名，吉尔吉斯斯坦适用第三国加密禁令；据聚合媒体报道，币安已封锁与 KuCoin 相关的交易。\n- Bitget：迪拜 VARA 于 12 月 16 日批出完整 VASP 牌照；Bitget EU GmbH 获奥地利 FMA 的 MiCA 授权（12 月 21 日），将在维也纳设欧洲总部并招聘 80 人以上。\n\n**信息来源**\n- U.S. Department of Justice — Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App — 2026-12-17 — https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted\n- ABC News — Cash App operator Block Inc. fined nearly $1B for ignoring money laundering policies — 2026-12-17 — https://abcnews.com/Technology/wireStory/cash-app-operator-block-fined-1b-willfully-ignoring-139020637\n- ACAMS — FCA Fines Coinbase £3.5 Million for AML Failings — 2026-12-17 — https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings\n- Office of the Comptroller of the Currency — GENIUS Act: Operational Backstop Requirement (Bulletin 2026-67) — 2026-12-22 — https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html\n- Cooley Finsights — FDIC Finalizes Genius Act Rule for Bank Stablecoin Issuers and Custodians — 2026-12-21 — https://finsights.cooley.com/fdic-finalizes-genius-act-rule-for-bank-stablecoin-issuers-and-custodians\n- Seyfarth Shaw LLP — Stablecoin Issuance Officially Greenlit in the United States — 2026-12-16 — https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html\n- Bank Policy Institute — Unresolved Concerns — Built on Fault Lines: Four Sources of Instability in Stablecoins — 2026-12-16 — https://bpi.com/unresolved-concerns-built-on-fault-lines-four-sources-of-instability-in-stablecoins\n- American Institute for Economic Research — Stablecoins, Explained — 2026-12-17 — https://aier.org/article/stablecoins-explained\n- JD Supra — Illinois regulator finalizes Digital Assets and Consumer Protection Act rules — 2026-12-22 — https://www.jdsupra.com/legalnews/illinois-regulator-finalizes-digital-2823187\n- TRM Labs — EU's 22nd Sanctions Package Targets Crypto Businesses, including KuCoin, and Applies Its Third-Country Crypto Ban to Kyrgyzstan — 2026-12-17 — https://www.trmlabs.com/resources/blog/eu-s-22nd-sanctions-package-targets-crypto-businesses-including-kucoin-and-applies-its-third\n- Crypto.news — Bitget secures Dubai crypto license to establish MENA hub — 2026-12-18 — https://crypto.news/bitget-dubai-vara-license-mena-innovation-hub\n- Coinpedia — Bitget Secure EU MiCA License, While Binance Faces EU Deadline — 2026-12-21 — https://coinpedia.org/news/bitget-secure-eu-mica-license-while-binance-faces-eu-deadline/amp\n- NewsCord — Binance Blocks Transactions With KuCoin Under EU Russia Sanctions — 2026-12-18 — https://newscord.org/article/binance-blocks-transactions-with-kucoin-under-eu-russia-sanctions--Story_20261218_BinancerestrictsKuCoc39d3b91",
+ "sources": [
+  {
+   "name": "U.S. Department of Justice",
+   "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "date": "2026-12-17",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+  },
+  {
+   "name": "ABC News",
+   "title": "Cash App operator Block Inc. fined nearly $1B for ignoring money laundering policies",
+   "date": "2026-12-17",
+   "url": "https://abcnews.com/Technology/wireStory/cash-app-operator-block-fined-1b-willfully-ignoring-139020637"
+  },
+  {
+   "name": "ACAMS",
+   "title": "FCA Fines Coinbase £3.5 Million for AML Failings",
+   "date": "2026-12-17",
+   "url": "https://www.acams.org/en/news/fca-fines-coinbase-3-5-million-for-aml-failings"
+  },
+  {
+   "name": "Office of the Comptroller of the Currency",
+   "title": "GENIUS Act: Operational Backstop Requirement (Bulletin 2026-67)",
+   "date": "2026-12-22",
+   "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html"
+  },
+  {
+   "name": "Cooley Finsights",
+   "title": "FDIC Finalizes Genius Act Rule for Bank Stablecoin Issuers and Custodians",
+   "date": "2026-12-21",
+   "url": "https://finsights.cooley.com/fdic-finalizes-genius-act-rule-for-bank-stablecoin-issuers-and-custodians"
+  },
+  {
+   "name": "Seyfarth Shaw LLP",
+   "title": "Stablecoin Issuance Officially Greenlit in the United States",
+   "date": "2026-12-16",
+   "url": "https://www.seyfarth.com/news-insights/stablecoin-issuance-officially-greenlit-in-the-united-states.html"
+  },
+  {
+   "name": "Bank Policy Institute",
+   "title": "Unresolved Concerns — Built on Fault Lines: Four Sources of Instability in Stablecoins",
+   "date": "2026-12-16",
+   "url": "https://bpi.com/unresolved-concerns-built-on-fault-lines-four-sources-of-instability-in-stablecoins"
+  },
+  {
+   "name": "American Institute for Economic Research",
+   "title": "Stablecoins, Explained",
+   "date": "2026-12-17",
+   "url": "https://aier.org/article/stablecoins-explained"
+  },
+  {
+   "name": "JD Supra",
+   "title": "Illinois regulator finalizes Digital Assets and Consumer Protection Act rules",
+   "date": "2026-12-22",
+   "url": "https://www.jdsupra.com/legalnews/illinois-regulator-finalizes-digital-2823187"
+  },
+  {
+   "name": "TRM Labs",
+   "title": "EU's 22nd Sanctions Package Targets Crypto Businesses, including KuCoin, and Applies Its Third-Country Crypto Ban to Kyrgyzstan",
+   "date": "2026-12-17",
+   "url": "https://www.trmlabs.com/resources/blog/eu-s-22nd-sanctions-package-targets-crypto-businesses-including-kucoin-and-applies-its-third"
+  },
+  {
+   "name": "Crypto.news",
+   "title": "Bitget secures Dubai crypto license to establish MENA hub",
+   "date": "2026-12-18",
+   "url": "https://crypto.news/bitget-dubai-vara-license-mena-innovation-hub"
+  },
+  {
+   "name": "Coinpedia",
+   "title": "Bitget Secure EU MiCA License, While Binance Faces EU Deadline",
+   "date": "2026-12-21",
+   "url": "https://coinpedia.org/news/bitget-secure-eu-mica-license-while-binance-faces-eu-deadline/amp"
+  },
+  {
+   "name": "NewsCord",
+   "title": "Binance Blocks Transactions With KuCoin Under EU Russia Sanctions",
+   "date": "2026-12-18",
+   "url": "https://newscord.org/article/binance-blocks-transactions-with-kucoin-under-eu-russia-sanctions--Story_20261218_BinancerestrictsKuCoc39d3b91"
+  }
+ ],
+ "tags": [
+  "反洗钱",
+  "稳定币",
+  "GENIUS Act",
+  "加密牌照",
+  "执法处罚"
+ ],
+ "confidence": "high",
+ "date": "2026-12-24",
+ "char_count": 2638,
+ "generated_at": "2026-12-23T20:07:06+08:00",
+ "item_count": 26,
+ "audio_file": "episodes/2026-12-24.mp3",
+ "duration_seconds": 597.9,
+ "duration_display": "9:57",
+ "bytes": 9567546,
+ "cover": "episodes/2026-12-24.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-24.html",
+ "episode_no": 23
+}
