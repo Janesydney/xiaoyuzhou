@@ -1,0 +1,101 @@
+{
+ "title": "美国稳定币牌照窗口打开，支付巨头认罚近十亿美元",
+ "subtitle": "稳定币法案进入倒计时，牌照与罚单同时落地",
+ "summary": "美国货币监理署开放稳定币牌照申请、财政部敲定州级准入原则；Block 因反洗钱失职认罚九亿六千四百四十万美元；塞舌尔、迪拜、欧盟年底集中发牌。",
+ "script": "各位好，欢迎收听《小宇宙》，今天是二零二六年十二月二十五日。今天的三条线，可以串成一条主线：美国稳定币的监管框架，在年底进入最后的倒计时。第一条，美国货币监理署已经打开稳定币牌照的申请窗口，财政部也在本周把州一级的准入标准定了下来。第二条，支付公司 Block 因为反洗钱失职，同意向美国司法部支付九亿六千四百四十万美元罚金。第三条，从塞舌尔到迪拜再到欧盟，交易所的牌照在十二月中旬集中放榜。\n\n先说美国。美国稳定币的联邦立法，全称直译是《指导与建立美国稳定币国家创新法案》，业界一般直接叫它《天才法案》。这部法案在二零二五年七月十八日签署成法。据美国一家律所十二月二十三日的分析，距离法案生效只剩大约一个月，文章指向的生效日期是一月十八日。也就是说，几乎所有落地动作都压在这最后几周里。\n\n第一个动作来自货币监理署。它在今年十月二十一日发布了最终实施规则，又在十二月十四日宣布开始受理支付稳定币的牌照申请和豁免申请，同时发布了一本新的许可手册，专门讲支付稳定币这一块。这是一张联邦层面的准入牌照，窗口一开，排队的人就可以正式递交材料了。为什么货币监理署和财政部要分开看？因为这部法案给规模较小的发行人留了联邦和州两条准入路径，货币监理署受理联邦申请，财政部那边认定哪些州的制度够格。\n\n第二个动作来自财政部。据美国银行家协会旗下刊物十二月二十三日的报道，财政部当天最终敲定了一项规则：判断一个州的稳定币监管制度与联邦制度是否“实质相似”，委员会要考虑哪些因素、按什么原则来定。按法案设计，合并未偿还发行规模低于一百亿美元的发行人，可以在联邦监管和州监管之间二选一，前提是这个州的制度被认定与联邦实质相似。做这个判断的机构叫稳定币认证审查委员会，由三个人组成：财政部长、美联储主席或者负责监管的副主席、以及联邦存款保险公司主席。新规则回答的就是这三个人看什么、怎么判断。\n\n把两件事放在一起：一边开放牌照申请，一边给州级监管定标准，美国稳定币发行人的完整准入路径算是成形了。影响的是所有想在美国发行支付稳定币的银行、金融科技公司和持牌机构。我的判断是，真正的分水岭不是一月十八日生效的那天，而是十二月十四日打开的申请窗口，谁先把材料递上去，谁在过渡期里就有主动权。\n\n把视野拉远一点，稳定币的合规时间表在二零二六年年底基本对齐了。欧盟加密资产市场法规的过渡期已经在今年七月一日结束，据报道，Circle 已经获得授权，而没有拿到授权的 USDT 被欧盟主要交易所下架；今年四月，香港向汇丰和 Anchorpoint 发出了首批稳定币发行人牌照；加拿大的稳定币法案在四月走完立法；英国的制度排在二零二七年十月。据支付行业媒体 The Paypers 的综述，对银行、商户和支付服务商来说，合规已经不是一个未来的话题，而是一张带着日期的截止表。同一篇综述也提醒，美国参议院层面的市场结构立法折戟，整套规则书还远没有合上。\n\n第二条线，看执法的另一端。美国司法部十二月十七日发布通报：支付公司 Block，也就是 Cash App 的运营方、前身叫 Square，承认犯有故意违反《银行保密法》的刑事违规，并签下三年期的暂缓起诉协议，同意支付九亿六千四百四十万美元罚金。Cash App 是全球规模最大的移动支付平台之一，这份和解把它反洗钱体系的问题摆到了台面上。\n\n司法部说得很具体：Block 故意没有维持一个合理设计的、能有效防止 Cash App 被用于洗钱的反洗钱项目。违规行为发生在二零一九年十一月到二零二三年三月之间。这段时期，公司移除了此前用来管理欺诈风险的关键控制，客户身份识别流于形式，交易监控也不充分。检方指出，这些薄弱的控制让不法分子能以极低的验证要求开出数十万个账户，被用来做欺诈、人口贩运和非法比特币交易。这里的关键词是故意：不是能力不够，而是控制明明有，却被拆掉了。\n\n这里要提醒一个时间差：这是二零二六年十二月宣布的罚单，针对的是二零一九年到二零二三年之间的行为，不是正在发生的事。而且这也不是 Block 第一次为反洗钱问题付钱。据行业博客的回顾，二零二五年一月，四十八个州监管机构曾就相关问题对它开出八千万美元罚款。看这次的处理结构：三年期暂缓起诉，公司承认违规、支付罚金，检方把追诉挂起，看它三年里能不能守住协议和整改要求；有分析认为，这属于加密合规常态化的成本，而不是对加密业务本身的否定。按那篇文章的说法，Block 的比特币业务照常运营，只是处在更严格的监督之下。\n\n对同行来说，我的判断是，将近十亿美元的价码，买的是一个清晰的教训：主动拆掉风控、放松身份核验、让监控形同虚设，这三件事叠加起来，代价就是刑事责任加天价罚单。做消费者支付又碰加密买卖的机构，这是最直接的参照。\n\n第三条线，看牌照在全球范围内的密集发放。十二月这十来天里，三个地方、三套制度，各自发出了关键的一张牌。\n\n塞舌尔金融服务管理局十二月十八日发布公告，确认十二月十七日发出了本国《虚拟资产服务提供商法》二零二四年版下的首批两张牌照，获得者是 Bybit 和 eToro 的本地实体。这部法律二零二四年九月一日就已生效，曾经允许在二零二四年十二月三十一日前提交完整申请的存量机构按过渡安排继续营业。也就是说，从法律生效到真正发出第一批牌照，走了超过两年。据跟踪机构的记录，这是该法下第一次完整的发牌决定，此前所有运营都挂在过渡条款之下。这批牌照的分量在于，它把一个过去靠过渡安排运转的离岸市场，正式切换到了持牌经营的轨道上。\n\n再看迪拜。加密货币交易所 WhiteBIT 宣布，迪拜虚拟资产监管局在二零二六年十二月，向它的阿联酋实体颁发了虚拟资产服务提供商牌照，登记信息显示持牌方是 WB Fintech Development FZE，可以做迪拜境内的加密交易服务。公司还单独递交了一张托管牌照的申请，想把交易之外的托管环节也接过来。按公司自己的说法，它在全球有一千多万用户、五千五百多家机构客户，并计划二零二七年初在迪拜设立本地办公室、针对阿联酋市场推出专属的平台和服务，前提是满足牌照条件、通过准备情况检查。\n\n再看欧盟。据十二月二十一日的报道，交易所 Bitget 宣布其欧洲子公司获得了奥地利金融市场监管局批准的欧盟加密资产市场法规授权，报道说批准覆盖了五项加密服务；同一篇报道提到，另一家大型交易所 Binance 在四个欧洲市场只剩下十天时间来处理自己的监管地位。一边是新牌照落地，一边是到期拿不到授权就得退出，欧盟这一轮牌照竞赛的淘汰赛，在年底正式开打。三个地方放在一起看，塞舌尔给的是离岸展业的底牌，迪拜给的是区域枢纽的入场券，欧盟授权决定的则是能不能继续服务欧洲客户。\n\n还有一个背景值得放在一起听。据报道，金融行动特别工作组同样在十二月公布了美国的互评估报告：十一个直接结果里有九个被评为高或较高成效，但非金融行业的监管和受益所有权这两项评级偏低，美国因此被列入加强跟进名单；报告引用的二零二六年美国洗钱风险评估，把欺诈列为最大、增长最快的非法收益来源。把这份评估和 Block 的罚单放在一起看，监管者眼里的短板，和罚单打到的痛点，是同一处。\n\n最后收一下。三条线放在一起，我的判断是：二零二六年年底这一波动作，是在给二零二七年铺路。美国那边，货币监理署开出申请窗口、财政部定下州级标准，等着一月法案生效；离岸中心用首批牌照换合规信誉；而 Block 的罚单提醒所有人，牌照只是入场券，反洗钱控制才是续命的东西。规则从来不是最难的部分，难的是开闸之后，谁经得起查。这里是《小宇宙》，我们明天见。",
+ "shownotes": "# 《小宇宙》2026-12-25 节目笔记\n\n**一句话摘要**\n美国稳定币准入框架进入生效倒计时：货币监理署开放牌照申请、财政部敲定州级“实质相似”标准；Block 因 Cash App 反洗钱失职认罚约 9.64 亿美元；塞舌尔、迪拜、欧盟在 12 月中旬密集发牌。\n\n**主线一 · 美国稳定币：牌照窗口与州级标准同时落定**\n- 《天才法案》2025 年 7 月 18 日签署成法；据 King & Spalding 分析，距生效约一个月，指向生效日 2027 年 1 月 18 日。\n- 货币监理署 2026 年 10 月 21 日发布最终实施规则，12 月 14 日宣布开始受理支付稳定币牌照申请与豁免申请，并发布支付稳定币相关许可手册。\n- 财政部 12 月 23 日敲定州级制度“实质相似”认定原则：合并未偿还发行规模低于 100 亿美元的发行人可在联邦与州框架间二选一；稳定币认证审查委员会由财政部长、美联储主席或负责监管的副主席、FDIC 主席组成。\n- 全球时间表：MiCA 过渡期 2026 年 7 月 1 日结束；香港 2026 年 4 月向汇丰、Anchorpoint 发出首批稳定币发行人牌照；加拿大 4 月通过稳定币法案；英国新制度 2027 年 10 月上线。\n\n**主线二 · Block：9.644 亿美元罚单与三年暂缓起诉**\n- 美国司法部 2026 年 12 月 17 日通报：Block（原 Square，Cash App 运营方）承认故意违反《银行保密法》的刑事违规，签署三年期暂缓起诉协议，支付 9.644 亿美元。\n- 违规发生于 2019 年 11 月至 2023 年 3 月：移除欺诈风险控制、客户身份识别失效、交易监控不足，数十万个账户以极低验证要求开立，被用于欺诈、贩运与非法比特币交易。\n- 背景：据 FereAI 回顾，2025 年 1 月，48 个州监管机构曾就 BSA/AML 问题对其罚款 8000 万美元。\n- 据 FereAI 分析：和解结构为暂缓起诉而非定罪，比特币业务在更严格监督下继续运营。\n\n**主线三 · 全球牌照：塞舌尔首批、迪拜 VARA、欧盟 MiCA**\n- 塞舌尔金融服务管理局 12 月 17 日向 Bybit、eToro 本地实体发出《虚拟资产服务提供商法 2024》下首批两张牌照（12 月 18 日公告）；法律 2024 年 9 月 1 日生效，完整申请截止日为 2024 年 12 月 31 日。\n- 迪拜 VARA 2026 年 12 月向 WhiteBIT 阿联酋实体 WB Fintech Development FZE 发出交易服务牌照；公司另递交托管牌照申请，计划 2027 年初设本地办公室。\n- 据 12 月 21 日报道，Bitget 欧洲子公司获奥地利 FMA 的 MiCA 授权（覆盖五项加密服务）；Binance 在四个欧洲市场仅剩 10 天处理监管地位。\n\n**背景 · FATF 美国互评估（2026 年 12 月）**\n- 11 个直接结果中 9 个评为高或较高成效；非金融行业监管与受益所有权两项评级偏低，美国被列入加强跟进名单；2026 年美国洗钱风险评估将欺诈列为最大、增长最快的非法收益来源。\n\n**我的判断**\n2026 年底的密集动作是在给 2027 年 1 月 18 日铺路：牌照与门槛同时到位，离岸中心拿首批牌照换信誉，罚单则在提醒牌照只是入场券。\n\n**信息来源**\n- 美国司法部 — Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App — 2026-12-17 — https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted\n- King & Spalding — The OCC Finalizes Its Stablecoin Rulebook and Opens the Licensing Window: What Banks, Fintechs, and Investors Need to Know Before January 18, 2027 — 2026-12-23 — https://www.kslaw.com/insights/articles/the-occ-finalizes-its-stablecoin-rulebook-and-opens-the-licensing-window-what-banks,-fintechs\n- ABA Banking Journal — Treasury finalizes rule for stablecoin state regulatory regimes — 2026-12-23 — https://bankingjournal.aba.com/2026/12/treasury-finalizes-rule-for-stablecoin-state-regulatory-regimes\n- The Paypers — Rules, deadlines, and compliance | Stablecoins overview — 2026-12-18 — https://thepaypers.com/crypto-web3-and-cbdc/expert-views/stablecoins-overview-regulation-and-what-it-means-for-the-industry\n- Orochi Network — Stablecoin Rules 2026: GENIUS Act MiCA and Asia Explained — 2026-12-18 — https://orochi.network/blog/2026-stablecoin-regulatory-expectations-the-future-of-global-payments\n- Tangem — Block fined $964M for Cash App AML violations — 2026-12-18 — https://tangem.com/en/news/regulation/54722-block-fined-964m-for-cash-app-aml-violations\n- FereAI — Will Block's fine hurt crypto adoption? — 2026-12-18 — https://www.fereai.xyz/share/0b480ea3-a2c1-4014-afd8-67557870c4c4/will-block-s-fine-hurt-crypto-adoption-2026-dec-18-0b480ea3\n- VASPTracker — Seychelles FSA Grants First VASP Licences to Bybit and eToro — 2026-12-19 — https://vasptracker.com/en/news/2026-12-19-seychelles-fsa-issues-first-two-vasp-licences-to-bybit-and-etoro\n- The Paypers — WhiteBIT secures VARA licence for Dubai exchange — 2026-12-22 — https://thepaypers.com/crypto-web3-and-cbdc/news/whitebit-secures-vara-licence-for-crypto-exchange-services-in-dubai\n- TradingView / Coinpedia — Bitget Secure EU MiCA License, While Binance Faces EU Deadline — 2026-12-21 — https://www.tradingview.com/news/coinpedia:abf487f6c094b:0-bitget-secure-eu-mica-license-while-binance-faces-eu-deadline\n- Facephi Observatory — FATF mutual evaluation of the United States: 5 fraud cases that ended in money laundering — 2026-12-18 — https://facephi.com/observatory/en/fatf-mutual-evaluation-of-the-united-states-5-fraud-cases-that-ended-in-money-laundering\n- DLA Piper — Canada's stablecoin framework takes shape: draft regulations, Budget 2026 and what commentators are saying — 2026-12-23 — https://www.dlapiper.com/en/insights/publications/2026/12/canadas-stablecoin-framework-takes-shape",
+ "sources": [
+  {
+   "name": "美国司法部",
+   "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "date": "2026-12-17",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+  },
+  {
+   "name": "King & Spalding",
+   "title": "The OCC Finalizes Its Stablecoin Rulebook and Opens the Licensing Window: What Banks, Fintechs, and Investors Need to Know Before January 18, 2027",
+   "date": "2026-12-23",
+   "url": "https://www.kslaw.com/insights/articles/the-occ-finalizes-its-stablecoin-rulebook-and-opens-the-licensing-window-what-banks,-fintechs"
+  },
+  {
+   "name": "ABA Banking Journal",
+   "title": "Treasury finalizes rule for stablecoin state regulatory regimes",
+   "date": "2026-12-23",
+   "url": "https://bankingjournal.aba.com/2026/12/treasury-finalizes-rule-for-stablecoin-state-regulatory-regimes"
+  },
+  {
+   "name": "The Paypers",
+   "title": "Rules, deadlines, and compliance | Stablecoins overview",
+   "date": "2026-12-18",
+   "url": "https://thepaypers.com/crypto-web3-and-cbdc/expert-views/stablecoins-overview-regulation-and-what-it-means-for-the-industry"
+  },
+  {
+   "name": "Orochi Network",
+   "title": "Stablecoin Rules 2026: GENIUS Act MiCA and Asia Explained",
+   "date": "2026-12-18",
+   "url": "https://orochi.network/blog/2026-stablecoin-regulatory-expectations-the-future-of-global-payments"
+  },
+  {
+   "name": "Tangem",
+   "title": "Block fined $964M for Cash App AML violations",
+   "date": "2026-12-18",
+   "url": "https://tangem.com/en/news/regulation/54722-block-fined-964m-for-cash-app-aml-violations"
+  },
+  {
+   "name": "FereAI",
+   "title": "Will Block's fine hurt crypto adoption?",
+   "date": "2026-12-18",
+   "url": "https://www.fereai.xyz/share/0b480ea3-a2c1-4014-afd8-67557870c4c4/will-block-s-fine-hurt-crypto-adoption-2026-dec-18-0b480ea3"
+  },
+  {
+   "name": "VASPTracker",
+   "title": "Seychelles FSA Grants First VASP Licences to Bybit and eToro",
+   "date": "2026-12-19",
+   "url": "https://vasptracker.com/en/news/2026-12-19-seychelles-fsa-issues-first-two-vasp-licences-to-bybit-and-etoro"
+  },
+  {
+   "name": "The Paypers",
+   "title": "WhiteBIT secures VARA licence for Dubai exchange",
+   "date": "2026-12-22",
+   "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/whitebit-secures-vara-licence-for-crypto-exchange-services-in-dubai"
+  },
+  {
+   "name": "TradingView / Coinpedia",
+   "title": "Bitget Secure EU MiCA License, While Binance Faces EU Deadline",
+   "date": "2026-12-21",
+   "url": "https://www.tradingview.com/news/coinpedia:abf487f6c094b:0-bitget-secure-eu-mica-license-while-binance-faces-eu-deadline"
+  },
+  {
+   "name": "Facephi Observatory",
+   "title": "FATF mutual evaluation of the United States: 5 fraud cases that ended in money laundering",
+   "date": "2026-12-18",
+   "url": "https://facephi.com/observatory/en/fatf-mutual-evaluation-of-the-united-states-5-fraud-cases-that-ended-in-money-laundering"
+  },
+  {
+   "name": "DLA Piper",
+   "title": "Canada's stablecoin framework takes shape: draft regulations, Budget 2026 and what commentators are saying",
+   "date": "2026-12-23",
+   "url": "https://www.dlapiper.com/en/insights/publications/2026/12/canadas-stablecoin-framework-takes-shape"
+  }
+ ],
+ "tags": [
+  "美国稳定币",
+  "GENIUS法案",
+  "反洗钱执法",
+  "VASP牌照",
+  "MiCA",
+  "迪拜VARA"
+ ],
+ "confidence": "high",
+ "date": "2026-12-25",
+ "char_count": 2659,
+ "generated_at": "2026-12-24T22:00:15+08:00",
+ "item_count": 32,
+ "audio_file": "episodes/2026-12-25.mp3",
+ "duration_seconds": 603.3,
+ "duration_display": "10:03",
+ "bytes": 9653228,
+ "cover": "episodes/2026-12-25.png",
+ "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-25.html",
+ "episode_no": 24
+}
