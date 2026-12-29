@@ -10,7 +10,7 @@
   <description>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</description>
   <language>zh-cn</language>
   <copyright>© 2026 Web2.5_Compliance</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0000</lastBuildDate>
   <itunes:author>Web2.5_Compliance</itunes:author>
   <itunes:subtitle>稳定币、跨境支付与反洗钱的每日监管解读</itunes:subtitle>
   <itunes:summary>每天十分钟，拆解 Web3 与加密资产领域最值得关注的监管、牌照、反洗钱与跨境资金合规变化。不追热点，只讲清楚一件事：规则怎么变，钱往哪走。</itunes:summary>
@@ -20,6 +20,62 @@
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>no</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>美国稳定币细则落地，州级监管开闸</title>
+    <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-30.html</link>
+    <guid isPermaLink="false">xiaoyuzhou-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+    <description>美国财政部发布稳定币最终规则，百亿美元以下发行人可选州级监管；越南发出首张加密交易所牌照；韩国与香港同日曝光反洗钱罚单，合规进入执行期。</description>
+    <content:encoded><![CDATA[<h2>《小宇宙》2026-12-30 节目笔记</h2>
+<p><strong>一句话摘要</strong>：美国财政部发布 GENIUS 法案最终规则，为百亿美元以下稳定币发行人开出州级监管通道；越南发出首张加密交易所牌照；韩国与香港同日曝光反洗钱罚单，加密合规进入执行期。</p>
+<h3>主线一：美国 GENIUS 法案最终规则，州级监管通道开闸</h3>
+<ul>
+<li>美国财政部于 2026 年 12 月 23 日发布 GENIUS 法案最终规则：尚未清偿的支付稳定币总余额不超过 100 亿美元的发行人，满足条件后可选州级监管。</li>
+<li>州级监管框架须通过联邦认证并与联邦标准高度一致；规则给出 12 个月过渡期，联邦在过渡期内审查各州规则；据媒体解读，过渡期安全港要求发行人已获州级批准且在 2026 年 12 月 1 日前已完成发行。</li>
+<li>背景：据行业媒体梳理，银行监管机构的稳定币规则将于 2027 年 1 月 18 日生效；《CLARITY 法案》9 月在参议院程序性投票以 49 比 50 未过 60 票门槛。</li>
+<li>数据：Stripe 指南引用 Allium 报告称，2026 年稳定币支付交易量同比增长 45%；跨境支付行业指南估算稳定币轨道费用约 0.1%–0.5%，传统电汇 2%–7%。</li>
+</ul>
+<h3>主线二：越南发出首张加密交易所牌照，亚洲与离岸牌照潮延续</h3>
+<ul>
+<li>2026 年 12 月 28 日，越南批准本国首张加密货币交易所牌照，获牌方为 Sacom Crypto Asset Exchange（SCEX）。</li>
+<li>据 Cointelegraph 报道，国内投资者通过未持牌平台交易可能面临处罚，报道将其与首牌发出后的六个月时间点并列，具体执法形式尚未明确。</li>
+<li>区域背景：The Block 12 月 24 日年度回顾——香港 4 月发出首批稳定币牌照（汇丰、Anchorpoint，后者为渣打、Animoca Brands、香港电讯合资），8 月汇丰推出港元 RedCoin、Anchorpoint 启动机构分阶段推出；新加坡就支付服务法修订咨询；韩国公布框架草案。</li>
+<li>香港 11 月 20 日刊宪《虚拟资产服务立法修订条例草案》，拟新增交易、咨询、管理、托管四类服务监管——仍处草案阶段；WhiteBIT 12 月获迪拜 VARA 交易所服务牌照；Bybit 塞舌尔实体 12 月 17 日获 VASP 牌照。</li>
+</ul>
+<h3>主线三：罚单集中曝光——韩国、香港、荷兰</h3>
+<ul>
+<li>韩国：Digital Asset 12 月 29 日分析 KoFIU 反洗钱执法案例汇编，100 起重大案件中加密企业被罚约 6300 万美元（840 亿韩元），占罚款总额 85%；案例汇编覆盖 7 个行业，含 26 起银行案件、14 起专业信贷金融/外汇/电子金融案件。</li>
+<li>香港：HKMA 对 RD Wallet Technologies 罚款 140 万港元，违规期间为 2023 年 11 月至 2025 年 3 月，涉及反洗钱与反恐怖融资控制缺陷。</li>
+<li>荷兰：DNB 12 月下旬披露对 Crypto.com 约 290 万欧元罚款（2026 年 10 月作出），因 2020 年 5 月至 2022 年 11 月未完成反洗钱注册即服务荷兰客户；在 200 万欧元基础罚金上加罚 85 万欧元。</li>
+<li>规则背景：FATF 2026 年 7 月更新确认，109 个回应辖区中 91 个已正式通过虚拟资产旅行规则立法。</li>
+</ul>
+<h3>信息来源</h3>
+<ul>
+<li>KuCoin / Conflux — US Stablecoin Issuers Can Now Choose State-Level Regulation Path — 2026-12-24 — <a href="https://www.kucoin.com/news/flash/us-stablecoin-issuers-can-now-choose-state-level-regulation-path">https://www.kucoin.com/news/flash/us-stablecoin-issuers-can-now-choose-state-level-regulation-path</a></li>
+<li>The Cryptonomist — Genius Act Stablecoin Regulation: Key State Oversight Rules — 2026-12-24 — <a href="https://en.cryptonomist.ch/2026/12/24/genius-act-stablecoin-regulation">https://en.cryptonomist.ch/2026/12/24/genius-act-stablecoin-regulation</a></li>
+<li>MINRK — Crypto Regulation News: What Changes in 2027 — 2026-12-26 — <a href="https://minrk.com/article/crypto-regulation-news-what-changes-in-2027">https://minrk.com/article/crypto-regulation-news-what-changes-in-2027</a></li>
+<li>Stripe — The Fintech Guide to Stablecoin Regulation and Compliance — 2026-12-25 — <a href="https://stripe.com/nl-be/guides/fintech-guide-to-stablecoin-regulation-and-compliance">https://stripe.com/nl-be/guides/fintech-guide-to-stablecoin-regulation-and-compliance</a></li>
+<li>YuSMP — Blockchain Cross-Border Payments Guide — 2026-12-26 — <a href="https://yusmpgroup.com/blog/blockchain-cross-border-payments">https://yusmpgroup.com/blog/blockchain-cross-border-payments</a></li>
+<li>The Block — Vietnam grants SCEX its first crypto exchange license as regulated market takes shape — 2026-12-28 — <a href="https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936">https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936</a></li>
+<li>Cointelegraph — Vietnam grants first crypto exchange license to SCEX — 2026-12-28 — <a href="https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex">https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex</a></li>
+<li>The Block — Asia&#x27;s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage — 2026-12-24 — <a href="https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121">https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121</a></li>
+<li>Mempool Brief — Hong Kong Issues First Stablecoin Licenses to HSBC and Anchorpoint — 2026-12-24 — <a href="https://mempoolbrief.com/articles/hong-kong-issues-first-stablecoin-licenses-to-hsbc-and-anchorpoint">https://mempoolbrief.com/articles/hong-kong-issues-first-stablecoin-licenses-to-hsbc-and-anchorpoint</a></li>
+<li>Manimama — Hong Kong Crypto Regulation: 2026 Virtual Asset Bill — 2026-12-25 — <a href="https://manimama.eu/hong-kong-virtual-asset-bill-2026">https://manimama.eu/hong-kong-virtual-asset-bill-2026</a></li>
+<li>The Paypers — WhiteBIT secures VARA licence for Dubai exchange — 2026-12-23 — <a href="https://thepaypers.com/crypto-web3-and-cbdc/news/whitebit-secures-vara-licence-for-crypto-exchange-services-in-dubai">https://thepaypers.com/crypto-web3-and-cbdc/news/whitebit-secures-vara-licence-for-crypto-exchange-services-in-dubai</a></li>
+<li>FinanceFeeds — Bybit Secures Seychelles VASP Licence Among First Two — 2026-12-28 — <a href="https://financefeeds.com/bybit-seychelles-vasp-licence">https://financefeeds.com/bybit-seychelles-vasp-licence</a></li>
+<li>Digital Asset — South Korean Crypto Firms Fined $63 Million for Anti-Money Laundering Violations — 2026-12-29 — <a href="https://www.digitalasset.works/news/articleView.html?idxno=45237">https://www.digitalasset.works/news/articleView.html?idxno=45237</a></li>
+<li>crypto.news — Hong Kong fines RD Wallet HK$1.4 million over anti-money laundering failures — 2026-12-29 — <a href="https://crypto.news/hong-kong-fines-rd-wallet-aml-violations">https://crypto.news/hong-kong-fines-rd-wallet-aml-violations</a></li>
+<li>ACAMS — Crypto.com Lands €2.9 Million AML Penalty in the Netherlands — 2026-12-23 — <a href="https://www.acams.org/en/news/crypto-com-lands-e2-85-million-aml-penalty-in-the-netherlands">https://www.acams.org/en/news/crypto-com-lands-e2-85-million-aml-penalty-in-the-netherlands</a></li>
+<li>FinanceFeeds — Token Platform Identity Checks: CAPTCHA Triggers, KYC Tiers, and Residency Rules — 2026-12-24 — <a href="https://financefeeds.com/token-platform-identity-checks">https://financefeeds.com/token-platform-identity-checks</a></li>
+</ul>
+<p>注：本期节目所有事实均以上述公开报道为限，未获报道确认的细节在口播稿中已标注不确定性。</p>]]></content:encoded>
+    <enclosure url="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-30.mp3" length="11065930" type="audio/mpeg"/>
+    <itunes:duration>691.6</itunes:duration>
+    <itunes:author>Web2.5_Compliance</itunes:author>
+    <itunes:summary>美国财政部发布稳定币最终规则，百亿美元以下发行人可选州级监管；越南发出首张加密交易所牌照；韩国与香港同日曝光反洗钱罚单，合规进入执行期。</itunes:summary>
+    <itunes:image href="https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-30.png"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>美国落定稳定币州级细则，香港发牌扩围</title>
     <link>https://janesydney.github.io/xiaoyuzhou/episodes/2026-12-29.html</link>
