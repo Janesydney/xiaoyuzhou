@@ -190,5 +190,6 @@
  "bytes": 10605757,
  "cover": "episodes/2026-review.png",
  "url": "https://janesydney.github.io/xiaoyuzhou/episodes/2026-review.html",
- "episode_no": 30
+ "episode_no": 30,
+ "custom_cover": true
 }
